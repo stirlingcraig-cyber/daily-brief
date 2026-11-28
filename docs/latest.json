@@ -1,18 +1,19 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-11-28T15:28:01.677601+00:00",
+  "generated_utc": "2026-11-28T17:12:30.791416+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 469 items from 13 of 13 sources; 90 matched a perspective and were grouped into 86 distinct issues.",
-    "Top list ratings: High 1, Elevated 9 (9 threats, 1 watch items).",
+    "Scanned 469 items from 13 of 13 sources; 95 matched a perspective and were grouped into 91 distinct issues.",
+    "Top list ratings: High 2, Elevated 8 (10 threats, 0 watch items).",
     "Perspective mix: Social 9, Technical 2, Cultural 1.",
-    "Rising topics versus recent days: election, housing, migra*, religio*, outbreak.",
+    "Rising topics versus recent days: election, migra*, housing, displace*, religio*, outbreak.",
     "Most widely reported: \"Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says\" (2 sources)."
   ],
   "rising_terms": [
     "election",
-    "housing",
     "migra*",
+    "housing",
+    "displace*",
     "religio*",
     "outbreak"
   ],
@@ -34,6 +35,30 @@
   "issues": [
     {
       "rank": 1,
+      "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-11-28T15:20:13+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (tradition); Technical (outage); severity wording: outage, disruption.",
+      "finding": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in New York City after severe storms brought heavy rain, winds and flooding that disrupted travel across the country. Bands...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
       "score": 7.0,
       "rating": "High",
@@ -57,7 +82,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
       "score": 6.5,
       "rating": "Elevated",
@@ -86,7 +111,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
       "score": 6.5,
       "rating": "Elevated",
@@ -109,7 +134,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Spain to vote in election that could put far right in power for first time since Franco",
       "score": 6.5,
       "rating": "Elevated",
@@ -132,7 +157,76 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-27T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace); severity wording: kill, attack; rising versus recent days: displace*.",
+      "finding": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168893"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-11-28T16:00:44+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (climate, displace, migra); severity wording: crisis; rising versus recent days: displace*, migra*.",
+      "finding": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+          "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-11-28T15:59:08+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (strike); severity wording: deadly, kill.",
+      "finding": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
       "score": 5.5,
       "rating": "Elevated",
@@ -165,7 +259,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
       "score": 5.5,
       "rating": "Elevated",
@@ -186,107 +280,14 @@
           "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
         }
       ]
-    },
-    {
-      "rank": 7,
-      "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-11-28T13:31:11+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); severity wording: collapse; rising versus recent days: election.",
-      "finding": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Victoria...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
-          "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-11-28T13:19:17+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (war); severity wording: kill, war.",
-      "finding": "Volodomyr Zelenskyy says Vladmir Putin is \"an aggressor and a killer,\" comparing him to Adolf Hitler and arguing he cannot be President Trump's friend.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-          "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-11-28T12:56:53+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: war, crisis.",
-      "finding": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-          "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Tech's outage problem needs maintenance, not conspiracy theories",
-      "score": 5.0,
-      "rating": "Elevated",
-      "type": "Watch",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "The Register"
-      ],
-      "latest_utc": "2026-11-26T17:09:00+00:00",
-      "rationale": "Reported by 1 source (The Register); perspectives: Cultural (conspiracy); Technical (outage); severity wording: outage.",
-      "finding": "Forrester warns that shiny new services rest on brittle systems as organizations skimp on resilience",
-      "links": [
-        {
-          "source": "The Register",
-          "title": "Tech's outage problem needs maintenance, not conspiracy theories",
-          "url": "https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 9 advancement stories from 12 of 12 technology sources, grouped into 9 distinct developments.",
-      "Top list ratings: Notable 4, Emerging 5; stages: Research 7, Launch 2.",
-      "Field mix: Materials & Science 3, Space 3, AI & Computing 2, Chips & Hardware 2, Energy & Climate 1, Robotics & Mobility 1, Connectivity 1.",
+      "Found 8 advancement stories from 12 of 12 technology sources, grouped into 8 distinct developments.",
+      "Top list ratings: Notable 3, Emerging 5; stages: Research 6, Launch 2.",
+      "Field mix: Materials & Science 3, Space 3, AI & Computing 2, Chips & Hardware 1, Energy & Climate 1, Robotics & Mobility 1, Connectivity 1.",
       "No topics rising sharply versus recent days."
     ],
     "rising_terms": [],
@@ -378,29 +379,6 @@
       },
       {
         "rank": 4,
-        "title": "Are photon-powered AR glasses on the horizon?",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-11-26T16:00:03+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); progress signals: first, more efficient; stage: Research.",
-        "finding": "One of the first computers at the University of Pittsburgh, a tape-driven IBM 7090 mainframe, took up nearly an entire room. As computers evolved, their components were integrated onto a single chip—a leap made possible by nanoscale structures that control electricity. Those chips then shrank, became more efficient...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Are photon-powered AR glasses on the horizon?",
-            "url": "https://techxplore.com/news/2026-11-photon-powered-ar-glasses-horizon.html"
-          }
-        ]
-      },
-      {
-        "rank": 5,
         "title": "Frozen language model helps predict materials properties with roughly 95% less training time",
         "score": 5.5,
         "rating": "Emerging",
@@ -424,7 +402,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "title": "Wind power boom risks leaving developing countries dependent on foreign technology",
         "score": 4.5,
         "rating": "Emerging",
@@ -448,7 +426,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "title": "What can Britain learn from China's metro revolution?",
         "score": 4.0,
         "rating": "Emerging",
@@ -471,7 +449,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "title": "Artemis III Astronaut Andre Douglas Visits VAB",
         "score": 4.0,
         "rating": "Emerging",
@@ -494,7 +472,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 8,
         "title": "APOD: 2026 November 27 – The Moon Watchers",
         "score": 4.0,
         "rating": "Emerging",
