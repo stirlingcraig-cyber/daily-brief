@@ -1,19 +1,18 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-11-29T15:29:38.550313+00:00",
+  "generated_utc": "2026-11-29T17:10:53.456800+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
     "Scanned 468 items from 13 of 13 sources; 79 matched a perspective and were grouped into 75 distinct issues.",
-    "Top list ratings: High 4, Elevated 6 (10 threats, 0 watch items).",
-    "Perspective mix: Social 9, Cultural 5, Technical 2.",
-    "Rising topics versus recent days: election, displace*, poverty, inflation.",
-    "Most widely reported: \"Switzerland votes to ease strict arms export rules, exit polls suggest\" (2 sources)."
+    "Top list ratings: High 3, Elevated 7 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Cultural 3, Technical 3.",
+    "Rising topics versus recent days: election, displace*, poverty.",
+    "Most widely reported: \"Switzerland votes to ease strict arms export rules\" (2 sources)."
   ],
   "rising_terms": [
     "election",
     "displace*",
-    "poverty",
-    "inflation"
+    "poverty"
   ],
   "feed_status": {
     "BBC World": "ok (24 items)",
@@ -33,7 +32,7 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+      "title": "Switzerland votes to ease strict arms export rules",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
@@ -47,52 +46,22 @@
       ],
       "latest_utc": "2026-11-29T14:09:46+00:00",
       "rationale": "Reported by 2 sources (BBC World, DW (Germany)); perspectives: Cultural (tradition); Social (conflict, war); severity wording: war.",
-      "finding": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "finding": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
       "links": [
         {
           "source": "BBC World",
-          "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "title": "Switzerland votes to ease strict arms export rules",
           "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "DW (Germany)",
-          "title": "Switzerland votes to ease weapons export rules — exit polls",
-          "url": "https://www.dw.com/en/switzerland-votes-to-ease-weapons-export-rules-exit-polls/a-80089598?maca=en-rss-en-all-1573-rdf"
+          "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
+          "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera",
-        "France 24"
-      ],
-      "latest_utc": "2026-11-29T10:27:14+00:00",
-      "rationale": "Reported by 2 sources (Al Jazeera, France 24); perspectives: Cultural (media); Social (strike); severity wording: attack.",
-      "finding": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to what they said was Riyadh's attack on a port under their control.",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-          "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
       "score": 7.0,
       "rating": "High",
@@ -116,7 +85,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
       "score": 7.0,
       "rating": "High",
@@ -136,6 +105,35 @@
           "source": "The Guardian World",
           "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
           "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "More than 50 dead after military air strikes in Myanmar, including on market and wedding",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-11-29T10:21:17+00:00",
+      "rationale": "Reported by 2 sources (France 24, The Guardian World); perspectives: Social (strike, war); severity wording: kill, dead, war.",
+      "finding": "More than 50 people have been confirmed dead after military air strikes hit several different locations, including a market and a wedding. The head of a funeral organisation said the army had targeted civilians intentionally.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "More than 50 dead after military air strikes in Myanmar, including on market and wedding",
+          "url": "https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
         }
       ]
     },
@@ -193,6 +191,30 @@
     },
     {
       "rank": 7,
+      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-11-29T15:47:03+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (education); Technical (cyber, hack); severity wording: attack.",
+      "finding": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
       "score": 6.0,
       "rating": "Elevated",
@@ -217,7 +239,30 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "title": "Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-11-29T16:19:22+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (strike); severity wording: deadly, kill.",
+      "finding": "Russia says its air defenses downed over 1,000 Ukrainian drones for a second straight night as deadly strikes hit Zaporizhzhia, Odesa and Kharkiv.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue",
+          "url": "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
       "score": 5.5,
       "rating": "Elevated",
@@ -236,52 +281,6 @@
           "source": "France 24",
           "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
           "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-11-29T13:14:03+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (displace, war); severity wording: war; rising versus recent days: displace*.",
-      "finding": "Thousands of Sudanese have gone missing in a war that has divided the country.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-          "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-11-29T13:00:11+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); severity wording: warning, shortage.",
-      "finding": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the country as social...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
-          "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages"
         }
       ]
     }
