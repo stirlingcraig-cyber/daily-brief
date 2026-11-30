@@ -1,0 +1,541 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-11-30T19:05:56.555196+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 470 items from 13 of 13 sources; 96 matched a perspective and were grouped into 92 distinct issues.",
+    "Top list ratings: High 4, Elevated 6 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 4, Cultural 3.",
+    "Rising topics versus recent days: election, conspiracy, crime, culture.",
+    "Most widely reported: \"Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’\" (2 sources)."
+  ],
+  "rising_terms": [
+    "election",
+    "conspiracy",
+    "crime",
+    "culture"
+  ],
+  "feed_status": {
+    "BBC World": "ok (26 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (144 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-11-30T12:03:53+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), The Guardian World); perspectives: Social (crime, violence, war); severity wording: deadly, kill, war; rising versus recent days: crime.",
+      "finding": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+          "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "BBC World"
+      ],
+      "latest_utc": "2026-11-30T14:28:39+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (press freedom); Social (strike); Technical (infrastructure); severity wording: critical, attack.",
+      "finding": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (crime); Technical (artificial intelligence); severity wording: exploit; rising versus recent days: crime.",
+      "finding": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168900"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, displace); Technical (ai); severity wording: emergency, escalat.",
+      "finding": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168898"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-11-28T20:40:49+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (culture); severity wording: kill; rising versus recent days: culture.",
+      "finding": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (strike, war); Technical (ai); severity wording: war.",
+      "finding": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in...",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168899"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-11-30T17:50:11+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (conflict, war); severity wording: war, crisis.",
+      "finding": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+          "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-11-30T17:27:52+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (election, housing); severity wording: crisis; rising versus recent days: election.",
+      "finding": "Spain's People's Party win with Vox could spark a right-wing wave across the European Union, as analysts cite immigration and a deep housing crisis.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
+          "url": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-11-30T16:04:22+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); severity wording: collapse; rising versus recent days: election.",
+      "finding": "Centre-right politician to lead minority government after key party in left-leaning bloc switches sides Europe live – latest updates Ulf Kristersson has been re-elected as Sweden’s prime minister to lead a new right-leaning minority government after a key party in a left-leaning bloc switched sides following the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "NPR World"
+      ],
+      "latest_utc": "2026-11-30T15:52:50+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Cultural (speech); severity wording: kill.",
+      "finding": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+      "links": [
+        {
+          "source": "NPR World",
+          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 18 advancement stories from 12 of 12 technology sources, grouped into 18 distinct developments.",
+      "Top list ratings: Notable 9, Emerging 1; stages: Research 6, Launch 3, Development 1.",
+      "Field mix: Materials & Science 5, AI & Computing 3, Space 3, Chips & Hardware 1, Robotics & Mobility 1, Health & Biotech 1, Energy & Climate 1.",
+      "Rising topics versus recent days: material, language model, laser."
+    ],
+    "rising_terms": [
+      "material",
+      "language model",
+      "laser"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Laser process improves both current flow and stability in oxide transistors",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-11-30T15:00:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (memory, semiconductor, transistor); Materials & Science (laser, material); progress signals: achieve, develop, new, advance; stage: Research; rising versus recent days: laser, material.",
+        "finding": "A research team led by professor Hyuk-Jun Kwon of the Department of Electrical Engineering and Computer Science at DGIST has developed a laser-based technology that simultaneously improves the performance and stability of oxide semiconductors. Using a single laser process, the team successfully achieved precise...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Laser process improves both current flow and stability in oxide transistors",
+            "url": "https://techxplore.com/news/2026-11-laser-current-stability-oxide-transistors.html"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-11-29T13:07:19+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material, microscop); Robotics & Mobility (aircraft); progress signals: breakthrough, achieve; stage: Research; rising versus recent days: material.",
+        "finding": "Microscopic vibrations hidden beneath airplane wings could hold the key to dramatically reducing aircraft fuel consumption. Researchers have achieved two major breakthroughs that allow specially engineered materials to suppress the development of turbulence across larger surfaces and a wider range of frequencies. The...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-11-29T11:26:47+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Materials & Science (material); progress signals: breakthrough, new, advance; stage: Research; rising versus recent days: material.",
+        "finding": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech",
+          "Materials & Science"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-11-30T17:00:00+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Health & Biotech (drug); Materials & Science (material); progress signals: discover, new; stage: Research; rising versus recent days: material.",
+        "finding": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+            "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "High-temperature magnetization dynamics open a new route to HDD materials design",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-11-30T13:10:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (alloy, laser, material); progress signals: record, new; stage: Research; rising versus recent days: laser, material.",
+        "finding": "NIMS, in collaboration with WD, has quantitatively evaluated the high-temperature magnetization dynamics of iron-platinum (FePt) alloy thin films, a key material for heat-assisted magnetic recording (HAMR), using an all-optical time-resolved measurement technique with femtosecond laser pulses. The researchers found...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "High-temperature magnetization dynamics open a new route to HDD materials design",
+            "url": "https://techxplore.com/news/2026-11-high-temperature-magnetization-dynamics-route.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-11-30T08:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai, chatbot, language model); progress signals: first, new; stage: Development; rising versus recent days: language model.",
+        "finding": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+            "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-11-30T00:00:00+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Space (orbit, rocket, spacex); progress signals: first, launch; stage: Launch.",
+        "finding": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+            "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-11-29T20:17:39+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, orbit, space station); progress signals: launch, demonstrat, successful; stage: Launch.",
+        "finding": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+            "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-11-29T12:55:28+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (mars); progress signals: record, discover, new; stage: Research.",
+        "finding": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice....",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-11-30T16:42:41+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: Energy & Climate (battery); progress signals: launch; stage: Launch.",
+        "finding": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps. While accessing and removing the battery from the version of the Switch 2 that launched last year required special tools and a battle […]",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+            "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,21 +1,22 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-11-29T17:10:53.456800+00:00",
+  "generated_utc": "2026-11-30T19:05:56.555196+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 468 items from 13 of 13 sources; 79 matched a perspective and were grouped into 75 distinct issues.",
-    "Top list ratings: High 3, Elevated 7 (10 threats, 0 watch items).",
-    "Perspective mix: Social 10, Cultural 3, Technical 3.",
-    "Rising topics versus recent days: election, displace*, poverty.",
-    "Most widely reported: \"Switzerland votes to ease strict arms export rules\" (2 sources)."
+    "Scanned 470 items from 13 of 13 sources; 96 matched a perspective and were grouped into 92 distinct issues.",
+    "Top list ratings: High 4, Elevated 6 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 4, Cultural 3.",
+    "Rising topics versus recent days: election, conspiracy, crime, culture.",
+    "Most widely reported: \"Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’\" (2 sources)."
   ],
   "rising_terms": [
     "election",
-    "displace*",
-    "poverty"
+    "conspiracy",
+    "crime",
+    "culture"
   ],
   "feed_status": {
-    "BBC World": "ok (24 items)",
+    "BBC World": "ok (26 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -32,215 +33,179 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Switzerland votes to ease strict arms export rules",
-      "score": 7.0,
+      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "score": 7.5,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
         "Social"
       ],
       "sources": [
-        "BBC World",
-        "DW (Germany)"
+        "DW (Germany)",
+        "The Guardian World"
       ],
-      "latest_utc": "2026-11-29T14:09:46+00:00",
-      "rationale": "Reported by 2 sources (BBC World, DW (Germany)); perspectives: Cultural (tradition); Social (conflict, war); severity wording: war.",
-      "finding": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "latest_utc": "2026-11-30T12:03:53+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), The Guardian World); perspectives: Social (crime, violence, war); severity wording: deadly, kill, war; rising versus recent days: crime.",
+      "finding": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "Switzerland votes to ease strict arms export rules",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          "source": "The Guardian World",
+          "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
         },
         {
           "source": "DW (Germany)",
-          "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
-          "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf"
+          "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+          "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
+        "Cultural",
         "Social",
         "Technical"
       ],
       "sources": [
-        "Al Jazeera"
+        "BBC World"
       ],
-      "latest_utc": "2026-11-29T12:05:31+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); Technical (satellite); severity wording: attack, war.",
-      "finding": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+      "latest_utc": "2026-11-30T14:28:39+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (press freedom); Social (strike); Technical (infrastructure); severity wording: critical, attack.",
+      "finding": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss"
+          "source": "BBC World",
+          "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
-        "Social"
+        "Social",
+        "Technical"
       ],
       "sources": [
-        "The Guardian World"
+        "UN News"
       ],
-      "latest_utc": "2026-11-29T12:00:09+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (election, war); severity wording: war; rising versus recent days: election.",
-      "finding": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plot A new political nonprofit that aims to recruit “future statesmen” during what it calls America’s “cold civil war” is led by a former Heritage Foundation chief of staff who...",
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (crime); Technical (artificial intelligence); severity wording: exploit; rising versus recent days: crime.",
+      "finding": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
-          "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation"
+          "source": "UN News",
+          "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168900"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "More than 50 dead after military air strikes in Myanmar, including on market and wedding",
-      "score": 6.5,
-      "rating": "Elevated",
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "score": 7.0,
+      "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Social"
+        "Social",
+        "Technical"
       ],
       "sources": [
-        "France 24",
-        "The Guardian World"
+        "UN News"
       ],
-      "latest_utc": "2026-11-29T10:21:17+00:00",
-      "rationale": "Reported by 2 sources (France 24, The Guardian World); perspectives: Social (strike, war); severity wording: kill, dead, war.",
-      "finding": "More than 50 people have been confirmed dead after military air strikes hit several different locations, including a market and a wedding. The head of a funeral organisation said the army had targeted civilians intentionally.",
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, displace); Technical (ai); severity wording: emergency, escalat.",
+      "finding": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
       "links": [
         {
-          "source": "France 24",
-          "title": "More than 50 dead after military air strikes in Myanmar, including on market and wedding",
-          "url": "https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-          "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+          "source": "UN News",
+          "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168898"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Social"
+        "Cultural"
       ],
       "sources": [
-        "BBC World",
         "The Guardian World"
       ],
-      "latest_utc": "2026-11-28T12:14:49+00:00",
-      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (strike, war); severity wording: kill, attack, war.",
-      "finding": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF said Israel had directly struck the clinic, despite the fact...",
+      "latest_utc": "2026-11-28T20:40:49+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (culture); severity wording: kill; rising versus recent days: culture.",
+      "finding": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
-        },
-        {
-          "source": "BBC World",
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Spain voting in election that could put far right in power for first time since Franco",
-      "score": 6.5,
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (strike, war); Technical (ai); severity wording: war.",
+      "finding": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in...",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168899"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+      "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
         "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "Al Jazeera"
       ],
-      "latest_utc": "2026-11-29T10:34:59+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election, housing); severity wording: crisis, emergency; rising versus recent days: election.",
-      "finding": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in...",
+      "latest_utc": "2026-11-30T17:50:11+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (conflict, war); severity wording: war, crisis.",
+      "finding": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Spain voting in election that could put far right in power for first time since Franco",
-          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-      "score": 6.0,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-11-29T15:47:03+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (education); Technical (cyber, hack); severity wording: attack.",
-      "finding": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+          "source": "Al Jazeera",
+          "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+          "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
-      "score": 6.0,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-11-28T22:44:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (media); Social (strike); Technical (infrastructure); severity wording: critical.",
-      "finding": "As Russian strikes continue, the Ukrainian authorities have announced restrictions on media outlets reporting on damage to critical infrastructure.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
-          "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue",
+      "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
       "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -250,20 +215,20 @@
       "sources": [
         "Fox News World"
       ],
-      "latest_utc": "2026-11-29T16:19:22+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (strike); severity wording: deadly, kill.",
-      "finding": "Russia says its air defenses downed over 1,000 Ukrainian drones for a second straight night as deadly strikes hit Zaporizhzhia, Odesa and Kharkiv.",
+      "latest_utc": "2026-11-30T17:27:52+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (election, housing); severity wording: crisis; rising versus recent days: election.",
+      "finding": "Spain's People's Party win with Vox could spark a right-wing wave across the European Union, as analysts cite immigration and a deep housing crisis.",
       "links": [
         {
           "source": "Fox News World",
-          "title": "Russia and Ukraine trade massive drone barrages, killing 4 as US peace talks continue",
-          "url": "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue"
+          "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
+          "url": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles"
         }
       ]
     },
     {
-      "rank": 10,
-      "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+      "rank": 9,
+      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
       "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -271,16 +236,39 @@
         "Social"
       ],
       "sources": [
-        "France 24"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-11-29T15:10:56+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike); severity wording: deadly, kill, attack.",
-      "finding": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles and Kyiv presses on with its drone attack strategy.",
+      "latest_utc": "2026-11-30T16:04:22+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); severity wording: collapse; rising versus recent days: election.",
+      "finding": "Centre-right politician to lead minority government after key party in left-leaning bloc switches sides Europe live – latest updates Ulf Kristersson has been re-elected as Sweden’s prime minister to lead a new right-leaning minority government after a key party in a left-leaning bloc switched sides following the...",
       "links": [
         {
-          "source": "France 24",
-          "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-          "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
+          "source": "The Guardian World",
+          "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "NPR World"
+      ],
+      "latest_utc": "2026-11-30T15:52:50+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Cultural (speech); severity wording: kill.",
+      "finding": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+      "links": [
+        {
+          "source": "NPR World",
+          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
         }
       ]
     }
@@ -288,12 +276,16 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 7 advancement stories from 12 of 12 technology sources, grouped into 7 distinct developments.",
-      "Top list ratings: Notable 3, Emerging 4; stages: Research 6, Approval 1.",
-      "Field mix: AI & Computing 4, Materials & Science 3, Robotics & Mobility 2, Space 1, Connectivity 1.",
-      "No topics rising sharply versus recent days."
+      "Found 18 advancement stories from 12 of 12 technology sources, grouped into 18 distinct developments.",
+      "Top list ratings: Notable 9, Emerging 1; stages: Research 6, Launch 3, Development 1.",
+      "Field mix: Materials & Science 5, AI & Computing 3, Space 3, Chips & Hardware 1, Robotics & Mobility 1, Health & Biotech 1, Energy & Climate 1.",
+      "Rising topics versus recent days: material, language model, laser."
     ],
-    "rising_terms": [],
+    "rising_terms": [
+      "material",
+      "language model",
+      "laser"
+    ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
       "IEEE Spectrum": "ok (30 items)",
@@ -311,8 +303,32 @@
     "items": [
       {
         "rank": 1,
+        "title": "Laser process improves both current flow and stability in oxide transistors",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-11-30T15:00:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (memory, semiconductor, transistor); Materials & Science (laser, material); progress signals: achieve, develop, new, advance; stage: Research; rising versus recent days: laser, material.",
+        "finding": "A research team led by professor Hyuk-Jun Kwon of the Department of Electrical Engineering and Computer Science at DGIST has developed a laser-based technology that simultaneously improves the performance and stability of oxide semiconductors. Using a single laser process, the team successfully achieved precise...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Laser process improves both current flow and stability in oxide transistors",
+            "url": "https://techxplore.com/news/2026-11-laser-current-stability-oxide-transistors.html"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
-        "score": 6.5,
+        "score": 7.5,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
@@ -323,7 +339,7 @@
           "ScienceDaily Technology"
         ],
         "latest_utc": "2026-11-29T13:07:19+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material, microscop); Robotics & Mobility (aircraft); progress signals: breakthrough, achieve; stage: Research.",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material, microscop); Robotics & Mobility (aircraft); progress signals: breakthrough, achieve; stage: Research; rising versus recent days: material.",
         "finding": "Microscopic vibrations hidden beneath airplane wings could hold the key to dramatically reducing aircraft fuel consumption. Researchers have achieved two major breakthroughs that allow specially engineered materials to suppress the development of turbulence across larger surfaces and a wider range of frequencies. The...",
         "links": [
           {
@@ -334,9 +350,9 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
-        "score": 6.5,
+        "score": 7.5,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
@@ -347,7 +363,7 @@
           "ScienceDaily Technology"
         ],
         "latest_utc": "2026-11-29T11:26:47+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Materials & Science (material); progress signals: breakthrough, new, advance; stage: Research.",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Materials & Science (material); progress signals: breakthrough, new, advance; stage: Research; rising versus recent days: material.",
         "finding": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing...",
         "links": [
           {
@@ -358,7 +374,124 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech",
+          "Materials & Science"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-11-30T17:00:00+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Health & Biotech (drug); Materials & Science (material); progress signals: discover, new; stage: Research; rising versus recent days: material.",
+        "finding": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+            "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "High-temperature magnetization dynamics open a new route to HDD materials design",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-11-30T13:10:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (alloy, laser, material); progress signals: record, new; stage: Research; rising versus recent days: laser, material.",
+        "finding": "NIMS, in collaboration with WD, has quantitatively evaluated the high-temperature magnetization dynamics of iron-platinum (FePt) alloy thin films, a key material for heat-assisted magnetic recording (HAMR), using an all-optical time-resolved measurement technique with femtosecond laser pulses. The researchers found...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "High-temperature magnetization dynamics open a new route to HDD materials design",
+            "url": "https://techxplore.com/news/2026-11-high-temperature-magnetization-dynamics-route.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-11-30T08:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai, chatbot, language model); progress signals: first, new; stage: Development; rising versus recent days: language model.",
+        "finding": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+            "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-11-30T00:00:00+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Space (orbit, rocket, spacex); progress signals: first, launch; stage: Launch.",
+        "finding": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+            "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-11-29T20:17:39+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, orbit, space station); progress signals: launch, demonstrat, successful; stage: Launch.",
+        "finding": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+            "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
         "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
         "score": 6.0,
         "rating": "Notable",
@@ -381,96 +514,25 @@
         ]
       },
       {
-        "rank": 4,
-        "title": "Frozen language model helps predict materials properties with roughly 95% less training time",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Materials & Science"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-11-27T18:40:02+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (language model, llm); Materials & Science (material); progress signals: discover, new; stage: Research.",
-        "finding": "Discovering new materials often involves predicting their properties before investing time and resources in making and testing them in the laboratory. Machine-learning models are widely used to estimate important properties, such as band gap and formation energy, helping researchers narrow down candidate materials....",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Frozen language model helps predict materials properties with roughly 95% less training time",
-            "url": "https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html"
-          }
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "AI helps a robot dog go on a solo hike in the Swiss Alps",
-        "score": 4.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-11-29T13:00:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Robotics & Mobility (robot); progress signals: develop, new; stage: Research.",
-        "finding": "A four-legged robot dog called ANYmal D has completed a 6.3-mile (10.1-kilometer) hike through the Swiss Alps with minimal human intervention. That it was able to make its own decisions about where to walk and navigate different types of terrain was largely thanks to a new AI navigation system developed by researchers...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "AI helps a robot dog go on a solo hike in the Swiss Alps",
-            "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Google halts construction of Belgian data center on authorities' order",
+        "rank": 10,
+        "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
         "score": 4.0,
         "rating": "Emerging",
-        "stage": "Approval",
+        "stage": "Launch",
         "fields": [
-          "AI & Computing"
+          "Energy & Climate"
         ],
         "sources": [
-          "Phys.org Technology"
+          "The Verge"
         ],
-        "latest_utc": "2026-11-29T12:20:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (data center); progress signals: approv; stage: Approval.",
-        "finding": "Google said Saturday it had halted construction of a data center in Belgium after local authorities ruled it lacked proper planning approval.",
+        "latest_utc": "2026-11-30T16:42:41+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: Energy & Climate (battery); progress signals: launch; stage: Launch.",
+        "finding": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps. While accessing and removing the battery from the version of the Switch 2 that launched last year required special tools and a battle […]",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Google halts construction of Belgian data center on authorities' order",
-            "url": "https://techxplore.com/news/2026-11-google-halts-belgian-center-authorities.html"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "What can Britain learn from China's metro revolution?",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Connectivity"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-11-28T00:20:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); progress signals: develop, new; stage: Research.",
-        "finding": "As the U.K. considers how to improve public transportation and accommodate growing urban populations, new research into China's rapidly expanding metro networks has uncovered important lessons about how rail systems can shape the way cities develop.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "What can Britain learn from China's metro revolution?",
-            "url": "https://techxplore.com/news/2026-11-britain-china-metro-revolution.html"
+            "source": "The Verge",
+            "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+            "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap"
           }
         ]
       }
