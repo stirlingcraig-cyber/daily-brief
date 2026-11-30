@@ -1,29 +1,28 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-11-30T19:05:56.555196+00:00",
+  "generated_utc": "2026-11-30T21:41:19.202734+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 470 items from 13 of 13 sources; 96 matched a perspective and were grouped into 92 distinct issues.",
-    "Top list ratings: High 4, Elevated 6 (10 threats, 0 watch items).",
-    "Perspective mix: Social 8, Technical 4, Cultural 3.",
-    "Rising topics versus recent days: election, conspiracy, crime, culture.",
+    "Scanned 474 items from 13 of 13 sources; 100 matched a perspective and were grouped into 96 distinct issues.",
+    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Technical 4, Cultural 3.",
+    "Rising topics versus recent days: election, conspiracy, crime.",
     "Most widely reported: \"Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’\" (2 sources)."
   ],
   "rising_terms": [
     "election",
     "conspiracy",
-    "crime",
-    "culture"
+    "crime"
   ],
   "feed_status": {
-    "BBC World": "ok (26 items)",
+    "BBC World": "ok (29 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (144 items)",
+    "DW (Germany)": "ok (145 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -33,6 +32,30 @@
   "issues": [
     {
       "rank": 1,
+      "title": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-11-30T19:46:30+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (conspiracy); Social (election); severity wording: kill, attack; rising versus recent days: conspiracy, election.",
+      "finding": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal financing from late Libyan dictator Muammar Gaddafi for his 2007 election campaign. Families of the victims of the UTA Flight 772 bombing were present for the...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+          "url": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
       "score": 7.5,
       "rating": "High",
@@ -61,7 +84,31 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "Ebola deaths in DR Congo top 6,000",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-11-30T21:25:48+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (extremis); Social (outbreak); severity wording: deadly, kill, attack.",
+      "finding": "In tonight's edition, Ebola has killed more than 6,000 people in the DRC since the country's worst-ever outbreak was declared just over six months ago. Also, it’s been a deadly week for Niger’s military, with dozens of soldiers having been killed in extremist attacks across the country. And Gambians will be heading to...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Ebola deaths in DR Congo top 6,000",
+          "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
       "score": 7.0,
       "rating": "High",
@@ -86,7 +133,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
       "score": 7.0,
       "rating": "High",
@@ -110,7 +157,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
       "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
       "score": 7.0,
       "rating": "High",
@@ -134,30 +181,7 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-11-28T20:40:49+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (culture); severity wording: kill; rising versus recent days: culture.",
-      "finding": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
       "score": 6.0,
       "rating": "Elevated",
@@ -181,7 +205,53 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-11-30T21:39:44+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (conflict, strike, war); severity wording: war, escalat.",
+      "finding": "German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the coast of Libya. While reaffirming Germany’s military support for Ukraine, Merz stressed the need to prevent further escalation and bring the...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+          "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-11-30T19:50:30+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (conflict, strike, war); severity wording: war, escalat.",
+      "finding": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
       "score": 5.5,
       "rating": "Elevated",
@@ -202,83 +272,14 @@
           "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss"
         }
       ]
-    },
-    {
-      "rank": 8,
-      "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-11-30T17:27:52+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (election, housing); severity wording: crisis; rising versus recent days: election.",
-      "finding": "Spain's People's Party win with Vox could spark a right-wing wave across the European Union, as analysts cite immigration and a deep housing crisis.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
-          "url": "https://www.foxnews.com/world/spains-shift-right-sets-stage-europes-2027-election-battles"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-11-30T16:04:22+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); severity wording: collapse; rising versus recent days: election.",
-      "finding": "Centre-right politician to lead minority government after key party in left-leaning bloc switches sides Europe live – latest updates Ulf Kristersson has been re-elected as Sweden’s prime minister to lead a new right-leaning minority government after a key party in a left-leaning bloc switched sides following the...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
-          "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural"
-      ],
-      "sources": [
-        "NPR World"
-      ],
-      "latest_utc": "2026-11-30T15:52:50+00:00",
-      "rationale": "Reported by 1 source (NPR World); perspectives: Cultural (speech); severity wording: kill.",
-      "finding": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
-      "links": [
-        {
-          "source": "NPR World",
-          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 18 advancement stories from 12 of 12 technology sources, grouped into 18 distinct developments.",
-      "Top list ratings: Notable 9, Emerging 1; stages: Research 6, Launch 3, Development 1.",
-      "Field mix: Materials & Science 5, AI & Computing 3, Space 3, Chips & Hardware 1, Robotics & Mobility 1, Health & Biotech 1, Energy & Climate 1.",
+      "Found 19 advancement stories from 12 of 12 technology sources, grouped into 19 distinct developments.",
+      "Top list ratings: Notable 9, Emerging 1; stages: Research 7, Launch 2, Development 1.",
+      "Field mix: Materials & Science 5, AI & Computing 4, Space 2, Chips & Hardware 1, Robotics & Mobility 1, Health & Biotech 1, Energy & Climate 1.",
       "Rising topics versus recent days: material, language model, laser."
     ],
     "rising_terms": [
@@ -400,6 +401,29 @@
       },
       {
         "rank": 5,
+        "title": "New storage technology could make on-device AI faster without sending data to the cloud",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-11-30T20:20:09+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: record, develop, faster, new; stage: Research.",
+        "finding": "Researchers have moved a step closer to personal AI assistants that can quickly analyze users' medical records and financial documents without sending them to external servers. A KAIST research team has developed a technology that speeds up AI responses on personal devices by having the storage device that holds the...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "New storage technology could make on-device AI faster without sending data to the cloud",
+            "url": "https://techxplore.com/news/2026-11-storage-technology-device-ai-faster.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "High-temperature magnetization dynamics open a new route to HDD materials design",
         "score": 6.0,
         "rating": "Notable",
@@ -422,7 +446,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
         "score": 6.0,
         "rating": "Notable",
@@ -445,7 +469,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 8,
         "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
         "score": 6.0,
         "rating": "Notable",
@@ -468,7 +492,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
         "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
         "score": 6.0,
         "rating": "Notable",
@@ -491,48 +515,25 @@
         ]
       },
       {
-        "rank": 9,
-        "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-11-29T12:55:28+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (mars); progress signals: record, discover, new; stage: Research.",
-        "finding": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice....",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
-            "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm"
-          }
-        ]
-      },
-      {
         "rank": 10,
-        "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+        "title": "Taurine helps perovskite solar cells last more than five times as long in lab tests",
         "score": 4.0,
         "rating": "Emerging",
-        "stage": "Launch",
+        "stage": "Research",
         "fields": [
           "Energy & Climate"
         ],
         "sources": [
-          "The Verge"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-11-30T16:42:41+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: Energy & Climate (battery); progress signals: launch; stage: Launch.",
-        "finding": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps. While accessing and removing the battery from the version of the Switch 2 that launched last year required special tools and a battle […]",
+        "latest_utc": "2026-11-30T21:00:12+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); progress signals: achieve; stage: Research.",
+        "finding": "A research team has achieved significant improvements in the performance and lifespan of next-generation perovskite solar cells using taurine, a naturally occurring antioxidant commonly known as an ingredient in fatigue-relief supplements.",
         "links": [
           {
-            "source": "The Verge",
-            "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
-            "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap"
+            "source": "Phys.org Technology",
+            "title": "Taurine helps perovskite solar cells last more than five times as long in lab tests",
+            "url": "https://techxplore.com/news/2026-11-taurine-perovskite-solar-cells-lab.html"
           }
         ]
       }
