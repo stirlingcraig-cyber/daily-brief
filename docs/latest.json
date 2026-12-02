@@ -1,20 +1,20 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-02T02:17:04.206258+00:00",
+  "generated_utc": "2026-12-02T06:10:50.738143+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 471 items from 13 of 13 sources; 129 matched a perspective and were grouped into 123 distinct issues.",
+    "Scanned 471 items from 13 of 13 sources; 126 matched a perspective and were grouped into 122 distinct issues.",
     "Top list ratings: High 10 (10 threats, 0 watch items).",
-    "Perspective mix: Social 9, Technical 5, Cultural 4.",
-    "Rising topics versus recent days: ai, cyber*, crime, infrastructure, conflict, vulnerabilit*, phishing, migra*.",
-    "Most widely reported: \"UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict\" (3 sources)."
+    "Perspective mix: Social 9, Technical 7, Cultural 4.",
+    "Rising topics versus recent days: ai, cyber*, crime, infrastructure, chip, vulnerabilit*, phishing, migra*.",
+    "Most widely reported: \"Canada warns some public websites may go offline after AI cyber threats\" (2 sources)."
   ],
   "rising_terms": [
     "ai",
     "cyber*",
     "crime",
     "infrastructure",
-    "conflict",
+    "chip",
     "vulnerabilit*",
     "phishing",
     "migra*"
@@ -37,70 +37,6 @@
   "issues": [
     {
       "rank": 1,
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "score": 8.5,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "BBC World",
-        "France 24",
-        "NPR World"
-      ],
-      "latest_utc": "2026-12-01T17:47:29+00:00",
-      "rationale": "Reported by 3 sources (BBC World, France 24, NPR World); perspectives: Social (conflict, crime, human rights); severity wording: war, attack; rising versus recent days: conflict, crime, human rights.",
-      "finding": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "France 24",
-          "title": "UN says Israel likely committed war crimes in Lebanon",
-          "url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon"
-        },
-        {
-          "source": "NPR World",
-          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-01T17:43:22+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (conflict, strike, war); severity wording: deadly, kill, attack, war; rising versus recent days: conflict.",
-      "finding": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
-          "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Nextgen Healthcare Mirth Connect",
       "score": 8.0,
       "rating": "High",
@@ -124,7 +60,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "OFFIS DCMTK (DICOM Toolkit)",
       "score": 8.0,
       "rating": "High",
@@ -148,7 +84,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
       "score": 8.0,
       "rating": "High",
@@ -161,7 +97,7 @@
         "UN News"
       ],
       "latest_utc": "2026-11-30T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, displace); Technical (ai); severity wording: emergency, escalat; rising versus recent days: ai, conflict, displace*.",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, displace); Technical (ai); severity wording: emergency, escalat; rising versus recent days: ai.",
       "finding": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
       "links": [
         {
@@ -172,7 +108,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
       "score": 8.0,
       "rating": "High",
@@ -197,7 +133,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "Canada warns some public websites may go offline after AI cyber threats",
       "score": 7.5,
       "rating": "High",
@@ -226,36 +162,36 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-      "score": 7.5,
+      "rank": 6,
+      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+      "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
+        "Cultural",
         "Social"
       ],
       "sources": [
-        "The Guardian World",
-        "UN News"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-01T12:00:00+00:00",
-      "rationale": "Reported by 2 sources (The Guardian World, UN News); perspectives: Social (conflict, crime, displace); severity wording: kill, war; rising versus recent days: conflict, crime, displace*, human rights.",
-      "finding": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+      "latest_utc": "2026-12-01T17:43:22+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (conflict, strike, war); severity wording: deadly, kill, attack, war.",
+      "finding": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or...",
       "links": [
         {
-          "source": "UN News",
-          "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+          "source": "The Guardian World",
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
         },
         {
           "source": "The Guardian World",
-          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
-          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks",
       "score": 7.0,
       "rating": "High",
@@ -279,7 +215,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
       "score": 7.0,
       "rating": "High",
@@ -299,6 +235,54 @@
           "source": "The Guardian World",
           "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
           "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (crime); Technical (artificial intelligence); severity wording: exploit; rising versus recent days: crime.",
+      "finding": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168900"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (strike, war); Technical (ai); severity wording: war; rising versus recent days: ai.",
+      "finding": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in...",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168899"
         }
       ]
     }
