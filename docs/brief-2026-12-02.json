@@ -1,0 +1,570 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-02T02:17:04.206258+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 471 items from 13 of 13 sources; 129 matched a perspective and were grouped into 123 distinct issues.",
+    "Top list ratings: High 10 (10 threats, 0 watch items).",
+    "Perspective mix: Social 9, Technical 5, Cultural 4.",
+    "Rising topics versus recent days: ai, cyber*, crime, infrastructure, conflict, vulnerabilit*, phishing, migra*.",
+    "Most widely reported: \"UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict\" (3 sources)."
+  ],
+  "rising_terms": [
+    "ai",
+    "cyber*",
+    "crime",
+    "infrastructure",
+    "conflict",
+    "vulnerabilit*",
+    "phishing",
+    "migra*"
+  ],
+  "feed_status": {
+    "BBC World": "ok (25 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (146 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "score": 8.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "France 24",
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-01T17:47:29+00:00",
+      "rationale": "Reported by 3 sources (BBC World, France 24, NPR World); perspectives: Social (conflict, crime, human rights); severity wording: war, attack; rising versus recent days: conflict, crime, human rights.",
+      "finding": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "UN says Israel likely committed war crimes in Lebanon",
+          "url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon"
+        },
+        {
+          "source": "NPR World",
+          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-01T17:43:22+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (conflict, strike, war); severity wording: deadly, kill, attack, war; rising versus recent days: conflict.",
+      "finding": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Nextgen Healthcare Mirth Connect",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-01T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, public health.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Nextgen Healthcare Mirth Connect",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-01T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, public health.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "OFFIS DCMTK (DICOM Toolkit)",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, displace); Technical (ai); severity wording: emergency, escalat; rising versus recent days: ai, conflict, displace*.",
+      "finding": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168898"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-11-30T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity, language); Social (strike); Technical (ai, cyber, infrastructure); severity wording: critical, attack, exploit, threat; rising versus recent days: ai, cyber*, infrastructure, phishing.",
+      "finding": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-01T19:35:47+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, The Guardian World); perspectives: Technical (ai, cyber, hack); severity wording: attack, threat; rising versus recent days: ai, cyber*, hack*.",
+      "finding": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World",
+        "UN News"
+      ],
+      "latest_utc": "2026-12-01T12:00:00+00:00",
+      "rationale": "Reported by 2 sources (The Guardian World, UN News); perspectives: Social (conflict, crime, displace); severity wording: kill, war; rising versus recent days: conflict, crime, displace*, human rights.",
+      "finding": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-01T14:48:22+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Cultural (media, social media); Social (migra); severity wording: attack; rising versus recent days: migra*.",
+      "finding": "Germany's BKA says the \"Generation-Z Mafia,\" Turkish-origin networks, flaunt weapons on social media while extorting protection money from businesses.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks",
+          "url": "https://www.foxnews.com/world/germany-battles-new-gen-z-mafia-linked-migrant-backgrounds-amid-shootings-arson-attacks"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-01T14:14:49+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (boycott, religio); Social (violence, war); severity wording: attack, war, escalat.",
+      "finding": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrum Israeli militants have attacked two Palestinian churches and a monastery in the occupied West Bank, burning a nativity scene and altar, setting fire to a priest’s car, and leaving graffiti...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 17 distinct developments.",
+      "Top list ratings: Notable 6, Emerging 4; stages: Research 4, Development 3, Launch 2, Approval 1.",
+      "Field mix: AI & Computing 4, Chips & Hardware 4, Energy & Climate 2, Materials & Science 1, Health & Biotech 1, Space 1, Robotics & Mobility 1, Connectivity 1.",
+      "Rising topics versus recent days: chip, algorithm."
+    ],
+    "rising_terms": [
+      "chip",
+      "algorithm"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "World's first AI system-on-chip reduces startup time to 65.7 milliseconds",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-01T16:00:07+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (chip); progress signals: world's first, first, faster, new; stage: Development; rising versus recent days: chip.",
+        "finding": "A new chip may make it possible for AI devices to start up almost instantly and think faster, all while using less energy, by essentially bringing AI processing and data storage closer together.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "World's first AI system-on-chip reduces startup time to 65.7 milliseconds",
+            "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "latest_utc": "2026-12-01T13:10:00+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai, algorithm, quantum); progress signals: breakthrough, new; stage: Development; rising versus recent days: algorithm.",
+        "finding": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications...",
+        "links": [
+          {
+            "source": "MIT Technology Review",
+            "title": "The Download: AI’s impacts on cryptography and medicine",
+            "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-01T00:06:49+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); Materials & Science (microscop); progress signals: demonstrat, develop, new; stage: Research.",
+        "finding": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Approval",
+        "fields": [
+          "Health & Biotech"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-01T20:42:45+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: Health & Biotech (brain-computer, implant); progress signals: first, launch, approv; stage: Approval.",
+        "finding": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+            "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-01T17:45:00+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: first, release, develop; stage: Launch.",
+        "finding": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-11-30T19:58:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: Chips & Hardware (chip, gpu); progress signals: invent, new; stage: Development; rising versus recent days: chip.",
+        "finding": "GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+            "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Chips & Hardware",
+          "Space"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-01T21:31:12+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Chips & Hardware (chip); Space (spacex); progress signals: launch; stage: Launch; rising versus recent days: chip.",
+        "finding": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+            "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Batteries of the future are one step closer thanks to polymer electrodes",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-01T17:20:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (laptop); Energy & Climate (batteries, battery); progress signals: invent, new; stage: Research.",
+        "finding": "For decades, alkaline batteries ruled the world of portable electronics before they were eventually replaced by the far more powerful, longer-lasting and rechargeable lithium-ion batteries that power our phones and laptops, power tools, vehicles, homes and much more. But knowing the days of the fire-prone and toxic...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Batteries of the future are one step closer thanks to polymer electrodes",
+            "url": "https://techxplore.com/news/2026-12-batteries-future-closer-polymer-electrodes.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Printable solar film technology allows deployment on walls and lightweight roofs",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-01T16:00:12+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); Robotics & Mobility (manufactur); progress signals: record; stage: Research.",
+        "finding": "Power Roll's lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets an efficiency record for its manufacturing method in research with the National Physical Laboratory (NPL), the University of Sheffield, Diamond Light Source and Durham University.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Printable solar film technology allows deployment on walls and lightweight roofs",
+            "url": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Programmable optical network switches could make it easier to adopt new multicore fiber technologies",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Connectivity"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-01T18:00:04+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (fiber, network); progress signals: develop, new; stage: Research.",
+        "finding": "Multicore fibers (MCFs) can increase the capacity of optical fiber networks by carrying multiple data streams simultaneously through their light-guiding cores. However, connecting MCFs with different core arrangements often requires specialized hardware. In a recent study, researchers from Japan developed a flexible...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Programmable optical network switches could make it easier to adopt new multicore fiber technologies",
+            "url": "https://techxplore.com/news/2026-12-programmable-optical-network-easier-multicore.html"
+          }
+        ]
+      }
+    ]
+  }
+}
