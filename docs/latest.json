@@ -1,33 +1,32 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-03T07:09:45.607735+00:00",
+  "generated_utc": "2026-12-03T10:40:51.393983+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 476 items from 13 of 13 sources; 120 matched a perspective and were grouped into 116 distinct issues.",
-    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
-    "Perspective mix: Social 9, Technical 3, Cultural 2.",
-    "Rising topics versus recent days: infrastructure, encryption, chip, displace*, climate, robot*, public health, asylum.",
-    "Most widely reported: \"German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say\" (3 sources)."
+    "Scanned 481 items from 13 of 13 sources; 120 matched a perspective and were grouped into 119 distinct issues.",
+    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 6, Cultural 3.",
+    "Rising topics versus recent days: ai, infrastructure, encryption, chip, quantum, climate, phishing, trust."
   ],
   "rising_terms": [
+    "ai",
     "infrastructure",
     "encryption",
     "chip",
-    "displace*",
+    "quantum",
     "climate",
-    "robot*",
-    "public health",
-    "asylum"
+    "phishing",
+    "trust"
   ],
   "feed_status": {
-    "BBC World": "ok (29 items)",
+    "BBC World": "ok (32 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (147 items)",
+    "DW (Germany)": "ok (149 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -37,6 +36,31 @@
   "issues": [
     {
       "rank": 1,
+      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-03T10:01:16+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, trust); Social (conflict, migra); Technical (ai, cyber, encryption); severity wording: critical, threat; rising versus recent days: ai, encryption, infrastructure, quantum.",
+      "finding": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ The flurry of ominous announcements around encryption follows days of media speculation that AI-driven research had uncovered one or more flaws in commonly...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
       "score": 8.0,
       "rating": "High",
@@ -49,7 +73,7 @@
         "UN News"
       ],
       "latest_utc": "2026-12-02T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, humanitarian, war); Technical (ai); severity wording: war, crisis, collapse; rising versus recent days: displace*.",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, humanitarian, war); Technical (ai); severity wording: war, crisis, collapse; rising versus recent days: ai, displace*.",
       "finding": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies warn is getting worse by the week. Follow...",
       "links": [
         {
@@ -60,7 +84,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Nextgen Healthcare Mirth Connect",
       "score": 8.0,
       "rating": "High",
@@ -73,7 +97,7 @@
         "CISA Advisories (US Gov)"
       ],
       "latest_utc": "2026-12-01T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, public health.",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing.",
       "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1...",
       "links": [
         {
@@ -84,7 +108,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "OFFIS DCMTK (DICOM Toolkit)",
       "score": 8.0,
       "rating": "High",
@@ -97,7 +121,7 @@
         "CISA Advisories (US Gov)"
       ],
       "latest_utc": "2026-12-01T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, public health.",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing.",
       "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS...",
       "links": [
         {
@@ -108,43 +132,32 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "score": 7.5,
+      "rank": 5,
+      "title": "Ukraine war: Viral 'Flying Sword' bladed drones are AI fakes",
+      "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Social"
+        "Social",
+        "Technical"
       ],
       "sources": [
-        "BBC World",
-        "France 24",
-        "The Guardian World"
+        "France 24"
       ],
-      "latest_utc": "2026-12-03T00:15:42+00:00",
-      "rationale": "Reported by 3 sources (BBC World, France 24, The Guardian World); perspectives: Social (strike); severity wording: kill, attack.",
-      "finding": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "latest_utc": "2026-12-02T21:53:12+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (war); Technical (ai); severity wording: war; rising versus recent days: ai.",
+      "finding": "Viral videos claiming to show Ukraine testing a new generation of blade-equipped combat drones, dubbed \"Flying Sword\", have racked up millions of views online. But the footage is AI-generated, originating from a Polish YouTube channel specialising in fictional military technology. While one company has previously...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
-          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
-        },
-        {
           "source": "France 24",
-          "title": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
-          "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+          "title": "Ukraine war: Viral 'Flying Sword' bladed drones are AI fakes",
+          "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes"
         }
       ]
     },
     {
-      "rank": 5,
-      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "rank": 6,
+      "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
@@ -153,51 +166,22 @@
         "Social"
       ],
       "sources": [
-        "BBC World"
+        "Fox News World"
       ],
-      "latest_utc": "2026-12-01T19:05:05+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (extremis, religio); Social (war); severity wording: attack, war.",
-      "finding": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Inside a West Bank church set on fire by Israeli extremists",
-          "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World",
-        "France 24"
-      ],
-      "latest_utc": "2026-12-03T02:57:06+00:00",
-      "rationale": "Reported by 2 sources (Fox News World, France 24); perspectives: Social (crime, human rights); severity wording: kill.",
-      "finding": "A Barrio 18 mass trial in El Salvador is part of President Nayib Bukele’s gang crackdown and includes allegations of bombings and police killings.",
+      "latest_utc": "2026-12-02T00:16:54+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Cultural (trust); Social (war); severity wording: war; rising versus recent days: trust.",
+      "finding": "Armenian Ambassador to Washington Narek Mkrtchyan says Iran could reap economic benefits from the U.S.-backed TRIPP trade corridor on its border.",
       "links": [
         {
           "source": "Fox News World",
-          "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
-          "url": "https://www.foxnews.com/world/el-salvador-begins-single-mass-trial-500-alleged-gang-leaders-15000-crimes"
-        },
-        {
-          "source": "France 24",
-          "title": "El Salvador: Mass trial of more than 500 alleged gang members",
-          "url": "https://www.france24.com/en/video/20261202-el-salvador-mass-trial-of-more-than-500-alleged-gang-members"
+          "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
+          "url": "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+      "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -205,27 +189,44 @@
         "Social"
       ],
       "sources": [
-        "NPR World",
-        "UN News"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-01T12:00:00+00:00",
-      "rationale": "Reported by 2 sources (NPR World, UN News); perspectives: Social (crime, displace, human rights); severity wording: war; rising versus recent days: displace*.",
-      "finding": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+      "latest_utc": "2026-12-03T10:05:02+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, strike, war); severity wording: kill, attack, war; rising versus recent days: ceasefire.",
+      "finding": "Germany confirmed damage to the building’s facade and windows in Ukraine’s capital EU foreign policy chief Kaja Kallas told reporters that “Russia is bringing war back to Europe every single day,” as she condemned Moscow’s continuing attacks on Kyiv. “We have the peace negotiations but unfortunately peace is nowhere...",
       "links": [
         {
-          "source": "UN News",
-          "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906"
-        },
-        {
-          "source": "NPR World",
-          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+          "source": "The Guardian World",
+          "title": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
         }
       ]
     },
     {
       "rank": 8,
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-03T09:59:37+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, cyber, encryption); severity wording: threat, warning; rising versus recent days: ai, encryption, quantum.",
+      "finding": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of major US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems “as soon as possible”, with one leading cybersecurity figure...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Czech MPs urged to pull the plug on ‘cruel’ Christmas bathtub carp tradition",
       "score": 6.5,
       "rating": "Elevated",
@@ -248,7 +249,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
       "score": 6.5,
       "rating": "Elevated",
@@ -269,35 +270,12 @@
           "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-02T16:12:06+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (inflation, protest, unrest); severity wording: fatal, war, sanction, protest; rising versus recent days: unrest.",
-      "finding": "Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate Iran’s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for possible street protests triggered by the anniversary of the 2026 uprising, runaway inflation and a...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-          "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 21 advancement stories from 12 of 12 technology sources, grouped into 21 distinct developments.",
+      "Found 20 advancement stories from 12 of 12 technology sources, grouped into 20 distinct developments.",
       "Top list ratings: Notable 7, Emerging 3; stages: Research 5, Launch 3, Approval 1, Development 1.",
       "Field mix: AI & Computing 4, Chips & Hardware 2, Materials & Science 2, Health & Biotech 2, Energy & Climate 1, Robotics & Mobility 1, Space 1, Connectivity 1.",
       "Rising topics versus recent days: brain-computer, telescope."
