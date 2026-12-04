@@ -1,26 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-04T14:46:58.289048+00:00",
+  "generated_utc": "2026-12-04T17:27:34.731992+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 486 items from 13 of 13 sources; 137 matched a perspective and were grouped into 131 distinct issues.",
-    "Top list ratings: High 5, Elevated 4, Moderate 1 (10 threats, 0 watch items).",
-    "Perspective mix: Social 7, Technical 5, Cultural 1.",
-    "Rising topics versus recent days: ai, chip, crime, encryption, quantum, robot*, displace*, climate.",
-    "Most widely reported: \"Indonesia: Over 60 killed in Papua region riots\" (2 sources)."
+    "Scanned 482 items from 13 of 13 sources; 138 matched a perspective and were grouped into 132 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
+    "Perspective mix: Social 9, Technical 4, Cultural 1.",
+    "Rising topics versus recent days: ai, chip, encryption, quantum, robot*, protest, media, riot.",
+    "Most widely reported: \"Tech companies issue urgent call for advanced security over AI threat\" (2 sources)."
   ],
   "rising_terms": [
     "ai",
     "chip",
-    "crime",
     "encryption",
     "quantum",
     "robot*",
-    "displace*",
-    "climate"
+    "protest",
+    "media",
+    "riot"
   ],
   "feed_status": {
-    "BBC World": "ok (37 items)",
+    "BBC World": "ok (33 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -61,35 +61,6 @@
     },
     {
       "rank": 2,
-      "title": "Indonesia: Over 60 killed in Papua region riots",
-      "score": 7.5,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "DW (Germany)",
-        "France 24"
-      ],
-      "latest_utc": "2026-12-04T11:11:00+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (displace, riot); severity wording: kill, attack; rising versus recent days: displace*, riot.",
-      "finding": "The death of a Papuan student and injuries to several others in an attack on a university residence in Kendari on Sulawesi island triggered riots in Papua and elsewhere in Indonesia.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Indonesia: Over 60 killed in Papua region riots",
-          "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "France 24",
-          "title": "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
-          "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Tech companies issue urgent call for advanced security over AI threat",
       "score": 7.5,
       "rating": "High",
@@ -114,6 +85,30 @@
           "source": "BBC Technology",
           "title": "Tech companies issue urgent call for advanced security over AI threat",
           "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-04T15:27:05+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (cultural, heritage); Social (war); severity wording: war; rising versus recent days: heritage.",
+      "finding": "UNESCO on Thursday added Algeria's zellige mosaic art to its intangible heritage list, handing Algiers a symbolic victory in its long-running cultural tug-of-war with regional rival Morocco. Zellige is a form of glazed ceramic mosaic art known for its intricate geometric patterns that have adorned monuments, palaces...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list",
+          "url": "https://www.france24.com/en/video/20261204-anger-in-morocco-as-unesco-adds-algeria-s-zellige-to-heritage-list"
         }
       ]
     },
@@ -167,7 +162,7 @@
     },
     {
       "rank": 6,
-      "title": "Student jailed for at least 25 years over ‘kill room’ murder of woman",
+      "title": "Met police agree to settle legal observers’ false imprisonment and assault claims",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -177,20 +172,43 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-04T12:33:32+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (crime); severity wording: kill, attack; rising versus recent days: crime.",
-      "finding": "Benjamin Day, 20, stabbed Maria Saceanu more than 70 times in West Midlands attack A forensics student who murdered a sex worker after luring her to a “kill room” copied from the US television show Dexter has been jailed for life with a minimum term of 25 years and eight months. Benjamin Day, 20, inflicted 78 knife...",
+      "latest_utc": "2026-12-04T16:35:00+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
+      "finding": "The four were arrested while monitoring police conduct at ‘kill the bill’ demonstrations in London in 2021 The Metropolitan police have agreed to pay four legal observers tens of thousands of pounds to settle their claims for false imprisonment and assault. Zehrah Hasan, a barrister, Griff Ferris, a researcher and...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Student jailed for at least 25 years over ‘kill room’ murder of woman",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/04/student-jailed-for-at-least-25-years-over-kill-room-of-woman"
+          "title": "Met police agree to settle legal observers’ false imprisonment and assault claims",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/04/metropolitan-police-met-agree-settle-legal-observers"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Riots linked to Papua independence movement kill at least 64 in Indonesia",
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-04T16:00:32+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Social (riot); severity wording: deadly, kill; rising versus recent days: riot.",
+      "finding": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "How deadly riots in Indonesia's Papua region unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -200,13 +218,13 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-04T07:38:20+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, riot, unrest); severity wording: kill, protest; rising versus recent days: riot.",
-      "finding": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A total of 62 people died, and then 69...",
+      "latest_utc": "2026-12-04T14:46:45+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (displace, protest, riot); severity wording: kill, dead, attack, protest; rising versus recent days: displace*, protest, riot.",
+      "finding": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said. Violence erupted in Papua and...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Riots linked to Papua independence movement kill at least 64 in Indonesia",
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
           "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
         },
         {
@@ -217,31 +235,8 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "China proposes ‘emotions kill switch’ for robot companions",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-03T15:37:09+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (robot); severity wording: kill, crisis, concern; rising versus recent days: robot*.",
-      "finding": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "China proposes ‘emotions kill switch’ for robot companions",
-          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
+      "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -249,39 +244,39 @@
         "Social"
       ],
       "sources": [
-        "Fox News World"
+        "Al Jazeera"
       ],
-      "latest_utc": "2026-12-03T02:57:06+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (crime); severity wording: kill; rising versus recent days: crime.",
-      "finding": "A Barrio 18 mass trial in El Salvador is part of President Nayib Bukele’s gang crackdown and includes allegations of bombings and police killings.",
+      "latest_utc": "2026-12-04T12:38:40+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (protest); severity wording: attack, protest; rising versus recent days: protest.",
+      "finding": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
       "links": [
         {
-          "source": "Fox News World",
-          "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
-          "url": "https://www.foxnews.com/world/el-salvador-begins-single-mass-trial-500-alleged-gang-leaders-15000-crimes"
+          "source": "Al Jazeera",
+          "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+          "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
-      "score": 4.5,
-      "rating": "Moderate",
+      "title": "Indonesia: Over 60 killed in Papua region riots",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural"
+        "Social"
       ],
       "sources": [
-        "France 24"
+        "DW (Germany)"
       ],
-      "latest_utc": "2026-12-04T12:43:19+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (media); severity wording: attack.",
-      "finding": "PRESS REVIEW – Friday, December 4: Russian media accuse French and British leaders Emmanuel Macron and Andy Burnham of plotting against Moscow in a phone conversation that Britain and France say is fake. But first: a national homage for the victims of an racist attack in France turns political. Plus, new James Bond...",
+      "latest_utc": "2026-12-04T11:11:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (riot); severity wording: kill, attack; rising versus recent days: riot.",
+      "finding": "The death of a Papuan student and injuries to several others in an attack on a university residence in Kendari on Sulawesi island triggered riots in Papua and elsewhere in Indonesia.",
       "links": [
         {
-          "source": "France 24",
-          "title": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
-          "url": "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france"
+          "source": "DW (Germany)",
+          "title": "Indonesia: Over 60 killed in Papua region riots",
+          "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf"
         }
       ]
     }
@@ -289,14 +284,14 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 16 advancement stories from 12 of 12 technology sources, grouped into 16 distinct developments.",
-      "Top list ratings: Notable 3, Emerging 7; stages: Research 6, Launch 2, Development 1, Approval 1.",
-      "Field mix: Energy & Climate 4, AI & Computing 4, Chips & Hardware 3, Materials & Science 2, Robotics & Mobility 2, Space 1.",
-      "Rising topics versus recent days: batteries, sensor."
+      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 17 distinct developments.",
+      "Top list ratings: Notable 4, Emerging 6; stages: Research 5, Launch 2, Development 2, Approval 1.",
+      "Field mix: AI & Computing 6, Energy & Climate 3, Chips & Hardware 2, Materials & Science 1, Space 1, Robotics & Mobility 1.",
+      "Rising topics versus recent days: ai, batteries."
     ],
     "rising_terms": [
-      "batteries",
-      "sensor"
+      "ai",
+      "batteries"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -340,6 +335,29 @@
       },
       {
         "rank": 2,
+        "title": "Your coding agents are burying you in pull requests. Now what?",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-04T16:00:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai); progress signals: release, faster; stage: Launch; rising versus recent days: ai.",
+        "finding": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Your coding agents are burying you in pull requests. Now what?",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571"
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "title": "Pulsed charging method helps lithium metal batteries heal themselves",
         "score": 6.0,
         "rating": "Notable",
@@ -362,32 +380,30 @@
         ]
       },
       {
-        "rank": 3,
-        "title": "Water-based formulation turns lignin into electronic ink for wearable health sensors",
+        "rank": 4,
+        "title": "Is encryption in danger, and do we need to move fast to fix it?",
         "score": 6.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
-          "Chips & Hardware",
-          "Materials & Science",
-          "Robotics & Mobility"
+          "AI & Computing"
         ],
         "sources": [
-          "Phys.org Technology"
+          "New Scientist Technology"
         ],
-        "latest_utc": "2026-12-03T19:40:04+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (sensor, wearable); Materials & Science (material); Robotics & Mobility (manufactur); progress signals: develop, new; stage: Research; rising versus recent days: sensor.",
-        "finding": "A Purdue University team is bringing together sustainable manufacturing, biomass upcycling and wearable health sensors. The researchers have developed a scalable, patent-pending, water-based formulation that turns lignin, an abundant byproduct of papermaking, into printable ink for wearable sensors, which have...",
+        "latest_utc": "2026-12-03T13:45:50+00:00",
+        "rationale": "Reported by 1 source (New Scientist Technology); fields: AI & Computing (ai, quantum); progress signals: discover, new; stage: Research; rising versus recent days: ai.",
+        "finding": "The US National Security Agency has warned that companies must \"immediately accelerate the transition\" to post-quantum cryptography due to a new threat discovered from AI, but hasn't updated its official deadline for doing so",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Water-based formulation turns lignin into electronic ink for wearable health sensors",
-            "url": "https://techxplore.com/news/2026-12-based-lignin-electronic-ink-wearable.html"
+            "source": "New Scientist Technology",
+            "title": "Is encryption in danger, and do we need to move fast to fix it?",
+            "url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/?utm_campaign=RSS|NSNS&utm_content=technology&utm_medium=RSS&utm_source=NSNS"
           }
         ]
       },
       {
-        "rank": 4,
+        "rank": 5,
         "title": "First portion of NASA hybrid jet engine project yields successes",
         "score": 5.5,
         "rating": "Emerging",
@@ -411,7 +427,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 6,
         "title": "Tiny chip detects when lithium dendrites start growing in anode-free batteries",
         "score": 5.5,
         "rating": "Emerging",
@@ -424,7 +440,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-04T12:00:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, sensor); Energy & Climate (batteries); progress signals: achieve; stage: Research; rising versus recent days: batteries, sensor.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, sensor); Energy & Climate (batteries); progress signals: achieve; stage: Research; rising versus recent days: batteries.",
         "finding": "Miniaturized EPR-on-a-Chip (EPRoC) sensors can detect substances in quantities as small as a nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their performance. In doing so...",
         "links": [
           {
@@ -435,8 +451,8 @@
         ]
       },
       {
-        "rank": 6,
-        "title": "Is encryption in danger, and do we need to move fast to fix it?",
+        "rank": 7,
+        "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
         "score": 5.0,
         "rating": "Emerging",
         "stage": "Research",
@@ -446,54 +462,8 @@
         "sources": [
           "New Scientist Technology"
         ],
-        "latest_utc": "2026-12-03T13:45:50+00:00",
-        "rationale": "Reported by 1 source (New Scientist Technology); fields: AI & Computing (ai, quantum); progress signals: discover, new; stage: Research.",
-        "finding": "The US National Security Agency has warned that companies must \"immediately accelerate the transition\" to post-quantum cryptography due to a new threat discovered from AI, but hasn't updated its official deadline for doing so",
-        "links": [
-          {
-            "source": "New Scientist Technology",
-            "title": "Is encryption in danger, and do we need to move fast to fix it?",
-            "url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/?utm_campaign=RSS|NSNS&utm_content=technology&utm_medium=RSS&utm_source=NSNS"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Australia has a plan for quantum-safe security: But how do we know if it's working?",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-04T14:20:07+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (quantum); progress signals: launch; stage: Launch.",
-        "finding": "UNSW Sydney researchers have launched the Australian PQC Observatory, which scans more than 250,000 Australian domains every month to measure whether their websites and email services are using quantum-resistant protections.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Australia has a plan for quantum-safe security: But how do we know if it's working?",
-            "url": "https://techxplore.com/news/2026-12-australia-quantum-safe.html"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "OpenAI solved a huge problem in computer science and didn’t even notice",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "New Scientist Technology"
-        ],
         "latest_utc": "2026-12-04T14:00:00+00:00",
-        "rationale": "Reported by 1 source (New Scientist Technology); fields: AI & Computing (ai); progress signals: achieve; stage: Research.",
+        "rationale": "Reported by 1 source (New Scientist Technology); fields: AI & Computing (ai); progress signals: achieve; stage: Research; rising versus recent days: ai.",
         "finding": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved",
         "links": [
           {
@@ -504,32 +474,9 @@
         ]
       },
       {
-        "rank": 9,
-        "title": "Trump signs law to speed up energy projects that could boost renewables he opposes",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Approval",
-        "fields": [
-          "Energy & Climate"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-04T11:40:02+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (renewable); progress signals: approv; stage: Approval.",
-        "finding": "U.S. President Donald Trump signed a bill Thursday to speed up approval of energy and infrastructure projects—a rare piece of bipartisan legislation that overcame many Democrats' concerns about sweeping rollbacks of federal environmental laws.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Trump signs law to speed up energy projects that could boost renewables he opposes",
-            "url": "https://techxplore.com/news/2026-12-trump-law-energy-boost-renewables.html"
-          }
-        ]
-      },
-      {
-        "rank": 10,
+        "rank": 8,
         "title": "Personal AI agents arrive in the EU",
-        "score": 4.0,
+        "score": 5.0,
         "rating": "Emerging",
         "stage": "Launch",
         "fields": [
@@ -539,13 +486,59 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-04T10:30:02+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: launch; stage: Launch.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: launch; stage: Launch; rising versus recent days: ai.",
         "finding": "Artificial intelligence agents are coming to Europe as ChatGPT maker OpenAI has launched its own always-on agents, Dots, in the European Union ahead of rivals like Meta.",
         "links": [
           {
             "source": "Phys.org Technology",
             "title": "Personal AI agents arrive in the EU",
             "url": "https://techxplore.com/news/2026-12-personal-ai-agents-eu.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-03T21:55:37+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai); progress signals: invent; stage: Development; rising versus recent days: ai.",
+        "finding": "Ex-Block VP tells AWS re:Invent why she ditched résumés and conventional coding tests",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Block exec vetted tech fellows by giving them a bunch of AI tokens and telling them to go to town",
+            "url": "https://www.theregister.com/devops/2026/12/03/block-exec-vetted-tech-fellows-by-giving-them-a-bunch-of-ai-tokens-and-telling-them-to-go-to-town/5314426"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Approval",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Ars Technica"
+        ],
+        "latest_utc": "2026-12-03T21:38:30+00:00",
+        "rationale": "Reported by 1 source (Ars Technica); fields: AI & Computing (ai, chatbot); progress signals: approv; stage: Approval; rising versus recent days: ai.",
+        "finding": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+        "links": [
+          {
+            "source": "Ars Technica",
+            "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+            "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
           }
         ]
       }
