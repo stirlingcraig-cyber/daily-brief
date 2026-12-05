@@ -1,26 +1,23 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-05T15:33:52.505128+00:00",
+  "generated_utc": "2026-12-05T17:30:28.021161+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 478 items from 13 of 13 sources; 112 matched a perspective and were grouped into 107 distinct issues.",
-    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
-    "Perspective mix: Social 7, Technical 5, Cultural 3.",
-    "Rising topics versus recent days: ai, displace*, conflict, robot*, misinformation, cost of living, artificial intelligence, riot.",
-    "Most widely reported: \"At least 62 killed in riots over Papua independence movement in Indonesia\" (2 sources)."
+    "Scanned 475 items from 13 of 13 sources; 104 matched a perspective and were grouped into 100 distinct issues.",
+    "Top list ratings: High 4, Elevated 6 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 4, Cultural 4.",
+    "Rising topics versus recent days: artificial intelligence, riot, refugee, heritage, humanitarian.",
+    "Most widely reported: \"Twenty-six killed in China after truck catches fire in expressway tunnel\" (2 sources)."
   ],
   "rising_terms": [
-    "ai",
-    "displace*",
-    "conflict",
-    "robot*",
-    "misinformation",
-    "cost of living",
     "artificial intelligence",
-    "riot"
+    "riot",
+    "refugee",
+    "heritage",
+    "humanitarian"
   ],
   "feed_status": {
-    "BBC World": "ok (28 items)",
+    "BBC World": "ok (25 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -37,36 +34,6 @@
   "issues": [
     {
       "rank": 1,
-      "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
-      "score": 9.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "France 24",
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-05T10:07:17+00:00",
-      "rationale": "Reported by 2 sources (France 24, The Guardian World); perspectives: Cultural (misinformation); Social (displace, housing, riot); severity wording: deadly, kill, attack, dead; rising versus recent days: displace*, misinformation, riot.",
-      "finding": "Deadly clashes broke out this week in Indonesia, linked to an independence movement in the country's Papua region. Police said Friday that at least 62 people were killed over two days of violence. The unrest was triggered by a deadly attack on a dormitory housing Papuan students on another Indonesian island. One...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
-          "url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
       "score": 8.0,
       "rating": "High",
@@ -79,7 +46,7 @@
         "The Guardian World"
       ],
       "latest_utc": "2026-12-05T13:49:14+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); Technical (ai, artificial intelligence, cyber); severity wording: attack, war, warning; rising versus recent days: ai, artificial intelligence.",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); Technical (ai, artificial intelligence, cyber); severity wording: attack, war, warning; rising versus recent days: artificial intelligence.",
       "finding": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including...",
       "links": [
         {
@@ -90,55 +57,31 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-03T20:06:58+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, displace); Technical (ai); severity wording: kill, attack; rising versus recent days: ai, displace*.",
-      "finding": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "rank": 2,
+      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Social",
-        "Technical"
+        "Cultural",
+        "Social"
       ],
       "sources": [
-        "UN News"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-04T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, war); Technical (ai); severity wording: war; rising versus recent days: ai, displace*.",
-      "finding": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+      "latest_utc": "2026-12-05T12:52:49+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (strike); severity wording: threat, concern; rising versus recent days: heritage.",
+      "finding": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told. Nick Ireland, the...",
       "links": [
         {
-          "source": "UN News",
-          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930"
+          "source": "The Guardian World",
+          "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "score": 7.0,
       "rating": "High",
@@ -162,7 +105,31 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-03T20:06:58+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, displace); Technical (ai); severity wording: kill, attack.",
+      "finding": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
       "score": 6.5,
       "rating": "Elevated",
@@ -191,31 +158,8 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "'Act now' on AI weapons threat, warns UK spy chief",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-05T13:45:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Technical (ai, cyber); severity wording: threat, disruption; rising versus recent days: ai.",
-      "finding": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "'Act now' on AI weapons threat, warns UK spy chief",
-          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+      "rank": 6,
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -223,23 +167,94 @@
         "Social"
       ],
       "sources": [
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-04T16:00:32+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Social (riot); severity wording: deadly, kill; rising versus recent days: riot.",
+      "finding": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "How deadly riots in Indonesia's Papua region unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-04T14:46:45+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (displace, riot, violence); severity wording: kill, dead, attack; rising versus recent days: riot.",
+      "finding": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said. Violence erupted in Papua and...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
         "France 24"
       ],
-      "latest_utc": "2026-12-05T13:29:29+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (cost of living, unrest, violence); severity wording: deadly, kill; rising versus recent days: cost of living.",
-      "finding": "Turning to Indonesia, where deadly clashes broke out this week linked to an independence movement in the country's Papua region. Indonesian police said Friday that at least 62 people were killed over two days of violence. What exactly triggered the violence? How integrated is the Papua community into the rest of...",
+      "latest_utc": "2026-12-05T15:55:18+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (disinformation, propaganda); Social (war); severity wording: war.",
+      "finding": "France and Britain have dismissed as a \"crude forgery\" a transcript of a purported phone call between their leaders about the need to keep the war in Ukraine going, accusing Russia of a \"new low\" aimed at distracting from peace efforts in Ukraine. The European Union has described the alleged transcript as \"taken...",
       "links": [
         {
           "source": "France 24",
-          "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
-          "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia"
+          "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+          "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Stopping war in Trump’s age of hard power | Episode 3",
-      "score": 6.5,
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-04T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, war); Technical (ai); severity wording: war.",
+      "finding": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
@@ -248,37 +263,14 @@
       "sources": [
         "Al Jazeera"
       ],
-      "latest_utc": "2026-12-05T10:39:19+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (conflict, war); severity wording: dead, war; rising versus recent days: conflict.",
-      "finding": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+      "latest_utc": "2026-12-05T16:51:11+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (election, violence); severity wording: kill, attack, concern.",
+      "finding": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
       "links": [
         {
           "source": "Al Jazeera",
-          "title": "Stopping war in Trump’s age of hard power | Episode 3",
-          "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-04T20:46:28+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (conflict, strike, war); severity wording: deadly, war; rising versus recent days: conflict.",
-      "finding": "Drone warfare caused an estimated 9,000 fatalities in Africa in the past year, with Sudan's SAF and RSF conflict driving the deadly surge, experts warn.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
-          "url": "https://www.foxnews.com/world/terrifying-ghost-drone-strikes-changing-face-war-africa"
+          "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss"
         }
       ]
     }
@@ -286,7 +278,7 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 16 advancement stories from 12 of 12 technology sources, grouped into 16 distinct developments.",
+      "Found 16 advancement stories from 11 of 12 technology sources, grouped into 16 distinct developments.",
       "Top list ratings: Notable 1, Emerging 9; stages: Research 4, Launch 3, Development 3.",
       "Field mix: AI & Computing 6, Space 3, Robotics & Mobility 2, Chips & Hardware 2, Materials & Science 1, Energy & Climate 1.",
       "No topics rising sharply versus recent days."
@@ -301,7 +293,7 @@
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
       "Phys.org Technology": "ok (30 items)",
-      "NASA News": "ok (10 items)",
+      "NASA News": "FAILED - HTTP 429",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
       "The Register": "ok (50 items)"
