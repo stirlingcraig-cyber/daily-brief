@@ -1,0 +1,547 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-05T15:33:52.505128+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 478 items from 13 of 13 sources; 112 matched a perspective and were grouped into 107 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
+    "Perspective mix: Social 7, Technical 5, Cultural 3.",
+    "Rising topics versus recent days: ai, displace*, conflict, robot*, misinformation, cost of living, artificial intelligence, riot.",
+    "Most widely reported: \"At least 62 killed in riots over Papua independence movement in Indonesia\" (2 sources)."
+  ],
+  "rising_terms": [
+    "ai",
+    "displace*",
+    "conflict",
+    "robot*",
+    "misinformation",
+    "cost of living",
+    "artificial intelligence",
+    "riot"
+  ],
+  "feed_status": {
+    "BBC World": "ok (28 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (150 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
+      "score": 9.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-05T10:07:17+00:00",
+      "rationale": "Reported by 2 sources (France 24, The Guardian World); perspectives: Cultural (misinformation); Social (displace, housing, riot); severity wording: deadly, kill, attack, dead; rising versus recent days: displace*, misinformation, riot.",
+      "finding": "Deadly clashes broke out this week in Indonesia, linked to an independence movement in the country's Papua region. Police said Friday that at least 62 people were killed over two days of violence. The unrest was triggered by a deadly attack on a dormitory housing Papuan students on another Indonesian island. One...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
+          "url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-05T13:49:14+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); Technical (ai, artificial intelligence, cyber); severity wording: attack, war, warning; rising versus recent days: ai, artificial intelligence.",
+      "finding": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-03T20:06:58+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, displace); Technical (ai); severity wording: kill, attack; rising versus recent days: ai, displace*.",
+      "finding": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-04T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, war); Technical (ai); severity wording: war; rising versus recent days: ai, displace*.",
+      "finding": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168930"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-04T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, vulnerabilit); severity wording: critical, attack, exploit, threat.",
+      "finding": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-05T13:01:34+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), The Guardian World); perspectives: Cultural (media); severity wording: kill.",
+      "finding": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "China: Dozens killed as truck catches fire inside tunnel",
+          "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "'Act now' on AI weapons threat, warns UK spy chief",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-05T13:45:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Technical (ai, cyber); severity wording: threat, disruption; rising versus recent days: ai.",
+      "finding": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "'Act now' on AI weapons threat, warns UK spy chief",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-05T13:29:29+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (cost of living, unrest, violence); severity wording: deadly, kill; rising versus recent days: cost of living.",
+      "finding": "Turning to Indonesia, where deadly clashes broke out this week linked to an independence movement in the country's Papua region. Indonesian police said Friday that at least 62 people were killed over two days of violence. What exactly triggered the violence? How integrated is the Papua community into the rest of...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+          "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Stopping war in Trump’s age of hard power | Episode 3",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-05T10:39:19+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (conflict, war); severity wording: dead, war; rising versus recent days: conflict.",
+      "finding": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Stopping war in Trump’s age of hard power | Episode 3",
+          "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-04T20:46:28+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (conflict, strike, war); severity wording: deadly, war; rising versus recent days: conflict.",
+      "finding": "Drone warfare caused an estimated 9,000 fatalities in Africa in the past year, with Sudan's SAF and RSF conflict driving the deadly surge, experts warn.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
+          "url": "https://www.foxnews.com/world/terrifying-ghost-drone-strikes-changing-face-war-africa"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 16 advancement stories from 12 of 12 technology sources, grouped into 16 distinct developments.",
+      "Top list ratings: Notable 1, Emerging 9; stages: Research 4, Launch 3, Development 3.",
+      "Field mix: AI & Computing 6, Space 3, Robotics & Mobility 2, Chips & Hardware 2, Materials & Science 1, Energy & Climate 1.",
+      "No topics rising sharply versus recent days."
+    ],
+    "rising_terms": [],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "The Ups and Downs of Robot Sounds",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-05T14:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (open-source); Robotics & Mobility (humanoid, robot); progress signals: first, introduc, new; stage: Launch.",
+        "finding": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "The Ups and Downs of Robot Sounds",
+            "url": "https://spectrum.ieee.org/robot-sounds"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "First portion of NASA hybrid jet engine project yields successes",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Robotics & Mobility",
+          "Space"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-04T13:40:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (aircraft); Space (nasa); progress signals: first, new; stage: Development.",
+        "finding": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "First portion of NASA hybrid jet engine project yields successes",
+            "url": "https://techxplore.com/news/2026-12-portion-nasa-hybrid-jet-yields.html"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-05T10:34:15+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: first, advance; stage: Development.",
+        "finding": "A sustained sell-off of cryptocurrencies continued Friday, and bitcoin dropped below $50,000 for the first time in three years as advances in artificial intelligence spread anxiety about digital security and cryptocurrency assets.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+            "url": "https://techxplore.com/news/2026-12-bitcoin-ai-advances-anxiety-cryptocurrencies.html"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Light reveals the invisible flaws in next-generation semiconductors",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-04T23:20:33+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (semiconductor); Materials & Science (material); progress signals: new, advance; stage: Research.",
+        "finding": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Light reveals the invisible flaws in next-generation semiconductors",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Your coding agents are burying you in pull requests. Now what?",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-04T16:00:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai); progress signals: release, faster; stage: Launch.",
+        "finding": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Your coding agents are burying you in pull requests. Now what?",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Tiny chip detects when lithium dendrites start growing in anode-free batteries",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-04T12:00:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, sensor); Energy & Climate (batteries); progress signals: achieve; stage: Research.",
+        "finding": "Miniaturized EPR-on-a-Chip (EPRoC) sensors can detect substances in quantities as small as a nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their performance. In doing so...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Tiny chip detects when lithium dendrites start growing in anode-free batteries",
+            "url": "https://techxplore.com/news/2026-12-tiny-chip-lithium-dendrites-anode.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-05T12:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: Space (telescope); progress signals: record; stage: Research.",
+        "finding": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+            "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Attackers batter open source medical record system a day after bugs disclosed",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-04T21:50:23+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (open source); progress signals: record; stage: Development.",
+        "finding": "If you use OpenEMR, update to the latest fixed version ASAP",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Attackers batter open source medical record system a day after bugs disclosed",
+            "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Researchers develop physics-informed AI for faster acoustic simulations",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-04T18:20:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: develop, faster; stage: Research.",
+        "finding": "Understanding how sound behaves under different operating conditions is essential for acoustic design, but repeated computer simulations can be time-consuming. Researchers at Jeonbuk National University have developed a machine-learning framework guided by the physical laws of sound propagation to predict how sound...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Researchers develop physics-informed AI for faster acoustic simulations",
+            "url": "https://techxplore.com/news/2026-12-physics-ai-faster-acoustic-simulations.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "Ars Technica"
+        ],
+        "latest_utc": "2026-12-04T16:16:49+00:00",
+        "rationale": "Reported by 1 source (Ars Technica); fields: Space (rocket, spacex); progress signals: launch; stage: Launch.",
+        "finding": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+        "links": [
+          {
+            "source": "Ars Technica",
+            "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+            "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
+          }
+        ]
+      }
+    ]
+  }
+}
