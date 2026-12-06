@@ -1,19 +1,19 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-06T15:36:42.402575+00:00",
+  "generated_utc": "2026-12-06T17:27:59.057508+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 475 items from 13 of 13 sources; 81 matched a perspective and were grouped into 74 distinct issues.",
-    "Top list ratings: High 2, Elevated 8 (10 threats, 0 watch items).",
-    "Perspective mix: Social 6, Cultural 4, Technical 1.",
-    "Rising topics versus recent days: journalis*.",
-    "Most widely reported: \"Israeli strike kills Hamas military chief in Gaza\" (3 sources)."
+    "Scanned 480 items from 13 of 13 sources; 79 matched a perspective and were grouped into 74 distinct issues.",
+    "Top list ratings: High 2, Elevated 8 (9 threats, 1 watch items).",
+    "Perspective mix: Social 9, Cultural 2, Technical 1.",
+    "Rising topics versus recent days: outbreak.",
+    "Most widely reported: \"Israeli military kills chief of Hamas' armed wing in Gaza strike\" (3 sources)."
   ],
   "rising_terms": [
-    "journalis*"
+    "outbreak"
   ],
   "feed_status": {
-    "BBC World": "ok (26 items)",
+    "BBC World": "ok (31 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -30,7 +30,7 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
       "score": 7.5,
       "rating": "High",
       "type": "Threat",
@@ -42,10 +42,15 @@
         "France 24",
         "NPR World"
       ],
-      "latest_utc": "2026-12-06T14:55:35+00:00",
+      "latest_utc": "2026-12-06T16:37:53+00:00",
       "rationale": "Reported by 3 sources (BBC World, France 24, NPR World); perspectives: Social (strike); severity wording: kill, threat.",
-      "finding": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "finding": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.",
       "links": [
+        {
+          "source": "France 24",
+          "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+          "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
+        },
         {
           "source": "NPR World",
           "title": "Israeli strike kills Hamas military chief in Gaza",
@@ -55,11 +60,6 @@
           "source": "BBC World",
           "title": "Hamas military chief killed in overnight Gaza strike",
           "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "France 24",
-          "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
-          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
         }
       ]
     },
@@ -89,58 +89,99 @@
     },
     {
       "rank": 3,
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural"
+        "Social"
       ],
       "sources": [
-        "DW (Germany)",
-        "The Guardian World"
+        "Al Jazeera"
       ],
-      "latest_utc": "2026-12-05T13:01:34+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), The Guardian World); perspectives: Cultural (media); severity wording: kill.",
-      "finding": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping...",
+      "latest_utc": "2026-12-06T12:49:19+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (outbreak, violence); severity wording: kill, attack; rising versus recent days: outbreak.",
+      "finding": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "China: Dozens killed as truck catches fire inside tunnel",
-          "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf"
+          "source": "Al Jazeera",
+          "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+          "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "score": 6.5,
+      "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+      "score": 6.0,
       "rating": "Elevated",
-      "type": "Threat",
+      "type": "Watch",
       "perspectives": [
-        "Cultural"
+        "Social",
+        "Technical"
       ],
       "sources": [
-        "BBC World"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-06T02:39:16+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (journalis); severity wording: kill; rising versus recent days: journalis*.",
-      "finding": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "latest_utc": "2026-12-06T16:42:22+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (outbreak); Technical (outage); severity wording: outage; rising versus recent days: outbreak.",
+      "finding": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US, leaving widespread destruction and thousands...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+          "source": "The Guardian World",
+          "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"
         }
       ]
     },
     {
       "rank": 5,
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-06T17:13:38+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Social (war); severity wording: attack, war.",
+      "finding": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "links": [
+        {
+          "source": "NPR World",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-06T15:49:09+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: war, sanction.",
+      "finding": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Mugabe’s Secret Genocide | True Crime Reports",
       "score": 5.5,
       "rating": "Elevated",
@@ -163,7 +204,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
       "score": 5.5,
       "rating": "Elevated",
@@ -186,30 +227,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-06T12:49:19+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (outbreak, violence); severity wording: kill, attack.",
-      "finding": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
-          "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "title": "Iran says war with US remains volatile as leaders attend Doha Forum",
       "score": 5.5,
       "rating": "Elevated",
@@ -232,7 +250,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
       "score": 5.5,
       "rating": "Elevated",
@@ -253,37 +271,14 @@
           "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "'Act now' on AI weapons threat, warns UK spy chief",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-05T13:45:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Technical (ai, cyber); severity wording: threat, disruption.",
-      "finding": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "'Act now' on AI weapons threat, warns UK spy chief",
-          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 9 advancement stories from 12 of 12 technology sources, grouped into 9 distinct developments.",
-      "Top list ratings: Notable 1, Emerging 8; stages: Research 4, Launch 3, Development 2.",
-      "Field mix: AI & Computing 6, Space 2, Robotics & Mobility 1, Chips & Hardware 1, Materials & Science 1, Energy & Climate 1.",
+      "Found 8 advancement stories from 12 of 12 technology sources, grouped into 8 distinct developments.",
+      "Top list ratings: Notable 1, Emerging 7; stages: Research 4, Launch 2, Development 2.",
+      "Field mix: AI & Computing 6, Robotics & Mobility 1, Chips & Hardware 1, Materials & Science 1, Energy & Climate 1, Space 1.",
       "No topics rising sharply versus recent days."
     ],
     "rising_terms": [],
@@ -328,6 +323,29 @@
       },
       {
         "rank": 2,
+        "title": "YouTube is demonetizing AI music",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-06T16:21:15+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: launch, new; stage: Launch.",
+        "finding": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists'...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "YouTube is demonetizing AI music",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
         "score": 5.0,
         "rating": "Emerging",
@@ -350,7 +368,7 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 4,
         "title": "Light reveals the invisible flaws in next-generation semiconductors",
         "score": 5.0,
         "rating": "Emerging",
@@ -371,29 +389,6 @@
             "source": "ScienceDaily Technology",
             "title": "Light reveals the invisible flaws in next-generation semiconductors",
             "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
-          }
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Your coding agents are burying you in pull requests. Now what?",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "The Register"
-        ],
-        "latest_utc": "2026-12-04T16:00:00+00:00",
-        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai); progress signals: release, faster; stage: Launch.",
-        "finding": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "Your coding agents are burying you in pull requests. Now what?",
-            "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571"
           }
         ]
       },
@@ -486,29 +481,6 @@
             "source": "Phys.org Technology",
             "title": "Researchers develop physics-informed AI for faster acoustic simulations",
             "url": "https://techxplore.com/news/2026-12-physics-ai-faster-acoustic-simulations.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "Ars Technica"
-        ],
-        "latest_utc": "2026-12-04T16:16:49+00:00",
-        "rationale": "Reported by 1 source (Ars Technica); fields: Space (rocket, spacex); progress signals: launch; stage: Launch.",
-        "finding": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-        "links": [
-          {
-            "source": "Ars Technica",
-            "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-            "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
           }
         ]
       }
