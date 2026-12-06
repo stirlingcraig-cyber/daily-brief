@@ -1,0 +1,517 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-06T15:36:42.402575+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 475 items from 13 of 13 sources; 81 matched a perspective and were grouped into 74 distinct issues.",
+    "Top list ratings: High 2, Elevated 8 (10 threats, 0 watch items).",
+    "Perspective mix: Social 6, Cultural 4, Technical 1.",
+    "Rising topics versus recent days: journalis*.",
+    "Most widely reported: \"Israeli strike kills Hamas military chief in Gaza\" (3 sources)."
+  ],
+  "rising_terms": [
+    "journalis*"
+  ],
+  "feed_status": {
+    "BBC World": "ok (26 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (149 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "France 24",
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-06T14:55:35+00:00",
+      "rationale": "Reported by 3 sources (BBC World, France 24, NPR World); perspectives: Social (strike); severity wording: kill, threat.",
+      "finding": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "links": [
+        {
+          "source": "NPR World",
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+        },
+        {
+          "source": "BBC World",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Scores killed in north-central Nigeria during spate of violent attacks",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-06T14:16:23+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (religio); Social (conflict); severity wording: kill, attack.",
+      "finding": "The number of people killed in attacks on communities located across Nigeria's plateau has risen to at least 80, according to several NGOs present in the region, citing figures on Sunday. Villages in the country's central region are experiencing recurring clashes fuelled by conflict over land, ethnicity and religion.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Scores killed in north-central Nigeria during spate of violent attacks",
+          "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-05T13:01:34+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), The Guardian World); perspectives: Cultural (media); severity wording: kill.",
+      "finding": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "China: Dozens killed as truck catches fire inside tunnel",
+          "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-06T02:39:16+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (journalis); severity wording: kill; rising versus recent days: journalis*.",
+      "finding": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Mugabe’s Secret Genocide | True Crime Reports",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-06T14:53:49+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (crime); severity wording: kill.",
+      "finding": "Robert Mugabe's government denied it for years - thousands were killed in Matabeleland. What happened during Gukurahundi?",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Mugabe’s Secret Genocide | True Crime Reports",
+          "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-06T13:05:38+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (ceasefire); severity wording: kill.",
+      "finding": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-06T12:49:19+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (outbreak, violence); severity wording: kill, attack.",
+      "finding": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+          "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Iran says war with US remains volatile as leaders attend Doha Forum",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-06T09:47:29+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (war); severity wording: war, concern.",
+      "finding": "Regional and international leaders voiced concern Saturday over the lack of a clear exit strategy for the U.S.- Iran war, while Iran's top diplomat warned that “it is a fact that at any moment things can go out of control.”",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Iran says war with US remains volatile as leaders attend Doha Forum",
+          "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-06T09:20:25+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Cultural (media); severity wording: kill.",
+      "finding": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+      "links": [
+        {
+          "source": "NPR World",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "'Act now' on AI weapons threat, warns UK spy chief",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-05T13:45:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Technical (ai, cyber); severity wording: threat, disruption.",
+      "finding": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "'Act now' on AI weapons threat, warns UK spy chief",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 9 advancement stories from 12 of 12 technology sources, grouped into 9 distinct developments.",
+      "Top list ratings: Notable 1, Emerging 8; stages: Research 4, Launch 3, Development 2.",
+      "Field mix: AI & Computing 6, Space 2, Robotics & Mobility 1, Chips & Hardware 1, Materials & Science 1, Energy & Climate 1.",
+      "No topics rising sharply versus recent days."
+    ],
+    "rising_terms": [],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "The Ups and Downs of Robot Sounds",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-05T14:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (open-source); Robotics & Mobility (humanoid, robot); progress signals: first, introduc, new; stage: Launch.",
+        "finding": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "The Ups and Downs of Robot Sounds",
+            "url": "https://spectrum.ieee.org/robot-sounds"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-05T10:34:15+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: first, advance; stage: Development.",
+        "finding": "A sustained sell-off of cryptocurrencies continued Friday, and bitcoin dropped below $50,000 for the first time in three years as advances in artificial intelligence spread anxiety about digital security and cryptocurrency assets.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+            "url": "https://techxplore.com/news/2026-12-bitcoin-ai-advances-anxiety-cryptocurrencies.html"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Light reveals the invisible flaws in next-generation semiconductors",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-04T23:20:33+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (semiconductor); Materials & Science (material); progress signals: new, advance; stage: Research.",
+        "finding": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Light reveals the invisible flaws in next-generation semiconductors",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Your coding agents are burying you in pull requests. Now what?",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-04T16:00:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai); progress signals: release, faster; stage: Launch.",
+        "finding": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Your coding agents are burying you in pull requests. Now what?",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-06T05:05:00+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (solar); progress signals: discover; stage: Research.",
+        "finding": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+            "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-05T12:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: Space (telescope); progress signals: record; stage: Research.",
+        "finding": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+            "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Attackers batter open source medical record system a day after bugs disclosed",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-04T21:50:23+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (open source); progress signals: record; stage: Development.",
+        "finding": "If you use OpenEMR, update to the latest fixed version ASAP",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Attackers batter open source medical record system a day after bugs disclosed",
+            "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Researchers develop physics-informed AI for faster acoustic simulations",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-04T18:20:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: develop, faster; stage: Research.",
+        "finding": "Understanding how sound behaves under different operating conditions is essential for acoustic design, but repeated computer simulations can be time-consuming. Researchers at Jeonbuk National University have developed a machine-learning framework guided by the physical laws of sound propagation to predict how sound...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Researchers develop physics-informed AI for faster acoustic simulations",
+            "url": "https://techxplore.com/news/2026-12-physics-ai-faster-acoustic-simulations.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "Ars Technica"
+        ],
+        "latest_utc": "2026-12-04T16:16:49+00:00",
+        "rationale": "Reported by 1 source (Ars Technica); fields: Space (rocket, spacex); progress signals: launch; stage: Launch.",
+        "finding": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+        "links": [
+          {
+            "source": "Ars Technica",
+            "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+            "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
+          }
+        ]
+      }
+    ]
+  }
+}
