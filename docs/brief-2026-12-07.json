@@ -1,0 +1,544 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-07T19:10:53.093134+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 483 items from 13 of 13 sources; 90 matched a perspective and were grouped into 86 distinct issues.",
+    "Top list ratings: High 4, Elevated 6 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Cultural 4, Technical 2.",
+    "Rising topics versus recent days: software, humanitarian, human rights."
+  ],
+  "rising_terms": [
+    "software",
+    "humanitarian",
+    "human rights"
+  ],
+  "feed_status": {
+    "BBC World": "ok (33 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (150 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Guterres: International humanitarian law under serious attack worldwide",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-07T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (humanitarian); Technical (ai); severity wording: kill, attack; rising versus recent days: humanitarian.",
+      "finding": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Guterres: International humanitarian law under serious attack worldwide",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168944"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-07T15:55:51+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (media); Social (protest); severity wording: fatal, kill, attack, protest.",
+      "finding": "A 13-year-old boy is to face family court on Monday accused of taking part in the fatal beating of a Chinese chef in the New York subway that has shaken the city, according to US media. The boy, who was 12 at the time of the incident, is one of three youths charged over the attack, which sparked weekend protests in...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
+          "url": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-07T15:24:55+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (violence); severity wording: kill, collapse.",
+      "finding": "Zohran Mamdani says he successfully asked Trump for travel visas for the family of slain Chinese chef Jie Cai Liang With outrage building in New York City over the death of Jie Cai “Jacky” Liang who was brutally beaten in a subway station, Zohran Mamdani on Sunday said he had successfully asked Donald Trump for travel...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-06T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (outbreak, violence); Technical (ai); severity wording: deadly, kill, attack, escalat.",
+      "finding": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Deadly fighting derails Ebola response in DR Congo",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-06T07:00:49+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (human rights, protest, war); severity wording: war, sanction, protest; rising versus recent days: human rights.",
+      "finding": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+          "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Vincent Bolloré: French media tycoon slapped while entering court",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-07T14:52:55+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (media, trust); Social (election); severity wording: breach.",
+      "finding": "Ultra-conservative French media tycoon Vincent Bolloré was slapped by an unidentified elderly ​man as he entered a Paris court on Monday to stand trial on charges of corrupting Togo's president between 2009 and 2011 in exchange for lucrative port contracts. Bolloré, a divisive figure in France, denies all wrongdoing.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Vincent Bolloré: French media tycoon slapped while entering court",
+          "url": "https://www.france24.com/en/video/20261207-vincent-bollor%C3%A9-french-media-tycoon-slapped-while-entering-court"
+        },
+        {
+          "source": "France 24",
+          "title": "French billionaire Vincent Bolloré slapped as he enters court for trial",
+          "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial"
+        },
+        {
+          "source": "France 24",
+          "title": "Who is Vincent Bolloré, the French billionaire standing trial?",
+          "url": "https://www.france24.com/en/video/20261207-who-is-vincent-bollor%C3%A9-the-french-billionaire-standing-trial"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "French billionaire media tycoon Bolloré stands trial on corruption charges",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-07T11:46:23+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (media, trust); Social (election); severity wording: breach.",
+      "finding": "French ⁠media tycoon ​Vincent Bolloré will stand trial in Paris on Monday, alongside two former Bolloré group ​executives, on corruption and breach of trust charges related to election campaigns in Togo and Guinea between 2009 and 2011.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "French billionaire media tycoon Bolloré stands trial on corruption charges",
+          "url": "https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-07T18:12:00+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); severity wording: kill, war.",
+      "finding": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-07T18:00:11+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (protest, unrest, war); severity wording: war, protest.",
+      "finding": "Hezbollah supporters block Beirut roads as 115 soldiers and police are hurt in a week of unrest over an explosives case sent to the Judicial Council.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+          "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Iranians fear renewed attacks despite Israel’s leadership change",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-07T14:24:12+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: attack, war.",
+      "finding": "Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iranians fear renewed attacks despite Israel’s leadership change",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 16 advancement stories from 12 of 12 technology sources, grouped into 16 distinct developments.",
+      "Top list ratings: Notable 5, Emerging 5; stages: Research 5, Launch 3, Development 1, Approval 1.",
+      "Field mix: AI & Computing 5, Connectivity 2, Chips & Hardware 2, Materials & Science 2, Energy & Climate 2, Space 1, Health & Biotech 1, Robotics & Mobility 1.",
+      "Rising topics versus recent days: electric vehicle, network."
+    ],
+    "rising_terms": [
+      "electric vehicle",
+      "network"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Australia's data center boom exposes gaps in planning rules",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Connectivity"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-07T15:20:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (data center); Connectivity (network); progress signals: release, new; stage: Launch; rising versus recent days: network.",
+        "finding": "Australia has about 165 data centers in operation and another 225 proposed, mostly in Western Sydney and Melbourne. As governments prepare national standards for large data centers, a new analysis released today finds existing rules give regulators limited ways to assess what happens when several large data centers...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Australia's data center boom exposes gaps in planning rules",
+            "url": "https://techxplore.com/news/2026-12-australia-center-boom-exposes-gaps.html"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "The Light Phone is getting its own kind of app store",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-07T16:00:00+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (open-source); progress signals: first, launch, new; stage: Launch.",
+        "finding": "Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from internet radio streaming and to-do lists to tip calculators...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "The Light Phone is getting its own kind of app store",
+            "url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "NASA Heliophysics Prize",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-07T15:19:57+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: breakthrough, demonstrat, advance; stage: Research.",
+        "finding": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: December 7, 2026...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Heliophysics Prize",
+            "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Stretching diamonds unlocks a hidden quantum power",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-07T09:43:30+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); Materials & Science (microscop); progress signals: discover, new; stage: Research.",
+        "finding": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Stretching diamonds unlocks a hidden quantum power",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-06T22:57:23+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); progress signals: first, demonstrat, new; stage: Research.",
+        "finding": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "New UK freight simulation framework reveals hidden risks in fleet electrification",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Connectivity",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-07T16:30:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Energy & Climate (electric vehicle); progress signals: develop, new; stage: Research; rising versus recent days: electric vehicle, network.",
+        "finding": "Transport scientists have developed a new simulation framework to help identify potential problems as Britain's road freight network switches from diesel to electric vehicles.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "New UK freight simulation framework reveals hidden risks in fleet electrification",
+            "url": "https://techxplore.com/news/2026-12-uk-freight-simulation-framework-reveals.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "UN documents huge surge in waste batteries as EVs, renewables, digital technologies boom",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-07T17:20:10+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (batteries, battery, electric vehicle); progress signals: first; stage: Development; rising versus recent days: electric vehicle.",
+        "finding": "The global transition to electric vehicles, renewable energy and digital technologies is fueling an unprecedented boom in batteries, but the world is struggling to keep pace with the mounting wave of battery waste, according to the U.N.'s first Global Batteries Monitor.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "UN documents huge surge in waste batteries as EVs, renewables, digital technologies boom",
+            "url": "https://techxplore.com/news/2026-12-documents-huge-surge-batteries-evs.html"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Team uses laser light to create 'neuromorphic memory' for brain-inspired AI technology",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-07T14:16:35+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (memory, semiconductor); Materials & Science (laser, material); progress signals: develop, new; stage: Research.",
+        "finding": "A technology that uses laser light to create the brain's \"memory function\" in semiconductors has been developed by KAIST researchers. A team led by professor Keon Jae Lee of the Department of Materials Science and Engineering successfully converted parts of a single semiconductor thin film that processed signals into...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Team uses laser light to create 'neuromorphic memory' for brain-inspired AI technology",
+            "url": "https://techxplore.com/news/2026-12-team-laser-neuromorphic-memory-brain.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Approval",
+        "fields": [
+          "Health & Biotech"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-07T11:30:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: Health & Biotech (drug); progress signals: approv, new; stage: Approval.",
+        "finding": "The drugmaker plans to submit retatrutide for FDA approval in early 2027.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+            "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-07T18:39:09+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Robotics & Mobility (drone); progress signals: launch; stage: Launch.",
+        "finding": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+            "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+          }
+        ]
+      }
+    ]
+  }
+}
