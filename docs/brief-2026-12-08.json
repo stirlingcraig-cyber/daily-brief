@@ -1,21 +1,21 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-08T18:16:42.254173+00:00",
+  "generated_utc": "2026-12-08T20:53:27.192072+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 481 items from 13 of 13 sources; 129 matched a perspective and were grouped into 119 distinct issues.",
-    "Top list ratings: High 9, Elevated 1 (10 threats, 0 watch items).",
-    "Perspective mix: Technical 7, Social 6, Cultural 5.",
-    "Rising topics versus recent days: vulnerabilit*, social media, phishing, media, cyber*, infrastructure, software, displace*.",
+    "Scanned 481 items from 13 of 13 sources; 131 matched a perspective and were grouped into 117 distinct issues.",
+    "Top list ratings: High 10 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 8, Social 7, Cultural 4.",
+    "Rising topics versus recent days: infrastructure, vulnerabilit*, phishing, cyber*, refugee, social media, software, displace*.",
     "Most widely reported: \"Far right takes power in German state for first time since World War Two\" (3 sources)."
   ],
   "rising_terms": [
-    "vulnerabilit*",
-    "social media",
-    "phishing",
-    "media",
-    "cyber*",
     "infrastructure",
+    "vulnerabilit*",
+    "phishing",
+    "cyber*",
+    "refugee",
+    "social media",
     "software",
     "displace*"
   ],
@@ -37,6 +37,30 @@
   "issues": [
     {
       "rank": 1,
+      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, violence, war); Technical (ai); severity wording: critical, war, threat; rising versus recent days: displace*.",
+      "finding": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "CISA Malcolm",
       "score": 8.0,
       "rating": "High",
@@ -60,7 +84,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Hitachi Energy RTU500 series CMU",
       "score": 8.0,
       "rating": "High",
@@ -73,7 +97,7 @@
         "CISA Advisories (US Gov)"
       ],
       "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, media, phishing.",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, software.",
       "finding": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the...",
       "links": [
         {
@@ -84,7 +108,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "CEFALY Connected",
       "score": 8.0,
       "rating": "High",
@@ -108,7 +132,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Schneider Electric Oracle Java SE and OpenJDK",
       "score": 8.0,
       "rating": "High",
@@ -128,30 +152,6 @@
           "source": "CISA Advisories (US Gov)",
           "title": "Schneider Electric Oracle Java SE and OpenJDK",
           "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-08T02:59:17+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Social (strike, war); severity wording: kill, dead, attack, war; rising versus recent days: media.",
-      "finding": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
         }
       ]
     },
@@ -211,17 +211,41 @@
           "source": "The Guardian World",
           "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
-        },
-        {
-          "source": "France 24",
-          "title": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
-          "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+      "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-08T20:40:47+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike, war); Technical (ai); severity wording: war, threat.",
+      "finding": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders. FRANCE 24's Gulliver Cragg reports from Kyiv.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+          "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
+        },
+        {
+          "source": "France 24",
+          "title": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+          "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
@@ -232,19 +256,19 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-08T17:32:27+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (hate); Social (crime); severity wording: fatal, kill, attack.",
-      "finding": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang A lawyer for the family of Jacky Jie Cai Liang , the Chinese-American chef who died on Friday after being beaten by three teenagers on the New York City subway in late...",
+      "latest_utc": "2026-12-08T20:30:12+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (hate); Social (crime); severity wording: kill, attack.",
+      "finding": "Lawyer for family of Jacky Jie Cai Liang says there’s no evidence the Chinese chef’s subway killing was a hate crime The New York City police department (NYPD) said Tuesday that it had sent 100 additional officers to patrol the city’s subway network in response to Friday’s death of Jacky Jie Cai Liang, a Chinese chef...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+          "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
           "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
       "score": 7.0,
       "rating": "High",
@@ -266,54 +290,24 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "BBC Technology",
-        "BBC World"
-      ],
-      "latest_utc": "2026-12-08T11:35:44+00:00",
-      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (cyber); severity wording: attack; rising versus recent days: cyber*.",
-      "finding": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 34 advancement stories from 12 of 12 technology sources, grouped into 31 distinct developments.",
-      "Top list ratings: Major 1, Notable 6, Emerging 3; stages: Launch 4, Research 4, Approval 1, Development 1.",
-      "Field mix: AI & Computing 5, Chips & Hardware 4, Energy & Climate 2, Materials & Science 2, Space 1, Connectivity 1, Health & Biotech 1, Robotics & Mobility 1.",
-      "Rising topics versus recent days: ai, sensor, smartphone, mars, electric vehicle, telescope, orbit*, artificial intelligence.",
-      "Most widely reported: \"NASA’s Nancy Grace Roman Space Telescope already works really, really, well\" (3 sources)."
+      "Found 33 advancement stories from 12 of 12 technology sources, grouped into 32 distinct developments.",
+      "Top list ratings: Notable 8, Emerging 2; stages: Research 4, Development 3, Launch 3.",
+      "Field mix: AI & Computing 5, Chips & Hardware 5, Space 2, Materials & Science 2, Energy & Climate 1, Health & Biotech 1, Robotics & Mobility 1, Connectivity 1.",
+      "Rising topics versus recent days: ai, mars, sensor, nasa, orbit*, data center, artificial intelligence.",
+      "Most widely reported: \"NASA’s Nancy Grace Roman Space Telescope already works really, really, well\" (2 sources)."
     ],
     "rising_terms": [
       "ai",
-      "sensor",
-      "smartphone",
       "mars",
-      "electric vehicle",
-      "telescope",
+      "sensor",
+      "nasa",
       "orbit*",
+      "data center",
       "artificial intelligence"
     ],
     "feed_status": {
@@ -333,47 +327,6 @@
     "items": [
       {
         "rank": 1,
-        "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
-        "score": 9.5,
-        "rating": "Major",
-        "stage": "Launch",
-        "fields": [
-          "Energy & Climate",
-          "Space"
-        ],
-        "sources": [
-          "NASA News",
-          "The Register",
-          "Wired"
-        ],
-        "latest_utc": "2026-12-08T06:14:56+00:00",
-        "rationale": "Reported by 3 sources (NASA News, The Register, Wired); fields: Energy & Climate (solar); Space (nasa, telescope); progress signals: first, unveil, release, new; stage: Launch; rising versus recent days: telescope.",
-        "finding": "First set of snaps come during calibration of L2 observatory",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
-            "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
-          },
-          {
-            "source": "NASA News",
-            "title": "NASA’s Roman Space Telescope First Images Revealed",
-            "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
-          },
-          {
-            "source": "Wired",
-            "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-            "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"
-          },
-          {
-            "source": "NASA News",
-            "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-            "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
-          }
-        ]
-      },
-      {
-        "rank": 2,
         "title": "New device mimics human short-term memory for more efficient AI",
         "score": 7.5,
         "rating": "Notable",
@@ -393,6 +346,35 @@
             "source": "Phys.org Technology",
             "title": "New device mimics human short-term memory for more efficient AI",
             "url": "https://techxplore.com/news/2026-12-device-mimics-human-short-term.html"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "The Register",
+          "Wired"
+        ],
+        "latest_utc": "2026-12-08T06:14:56+00:00",
+        "rationale": "Reported by 2 sources (The Register, Wired); fields: Space (nasa, telescope); progress signals: first, new; stage: Development; rising versus recent days: nasa.",
+        "finding": "First set of snaps come during calibration of L2 observatory",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
+            "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
+          },
+          {
+            "source": "Wired",
+            "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
+            "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"
           }
         ]
       },
@@ -446,6 +428,30 @@
       },
       {
         "rank": 5,
+        "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Energy & Climate",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-08T18:00:51+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (solar); Space (nasa); progress signals: first, new; stage: Development; rising versus recent days: nasa.",
+        "finding": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+            "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
         "score": 6.5,
         "rating": "Notable",
@@ -469,7 +475,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "title": "New method for growing alpha-gallium oxide improves electron mobility in a promising semiconductor material",
         "score": 6.5,
         "rating": "Notable",
@@ -493,8 +499,8 @@
         ]
       },
       {
-        "rank": 7,
-        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+        "rank": 8,
+        "title": "A data center trade group set new standards for companies",
         "score": 6.0,
         "rating": "Notable",
         "stage": "Launch",
@@ -502,86 +508,64 @@
           "AI & Computing"
         ],
         "sources": [
-          "TechCrunch"
+          "The Verge"
         ],
-        "latest_utc": "2026-12-08T18:04:02+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: debut, new; stage: Launch; rising versus recent days: ai.",
-        "finding": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+        "latest_utc": "2026-12-08T18:46:52+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (data center); progress signals: release, new; stage: Launch; rising versus recent days: data center.",
+        "finding": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and...",
         "links": [
           {
-            "source": "TechCrunch",
-            "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-            "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "New UK freight simulation framework reveals hidden risks in fleet electrification",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Connectivity",
-          "Energy & Climate"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-07T16:30:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Energy & Climate (electric vehicle); progress signals: develop, new; stage: Research; rising versus recent days: electric vehicle.",
-        "finding": "Transport scientists have developed a new simulation framework to help identify potential problems as Britain's road freight network switches from diesel to electric vehicles.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "New UK freight simulation framework reveals hidden risks in fleet electrification",
-            "url": "https://techxplore.com/news/2026-12-uk-freight-simulation-framework-reveals.html"
+            "source": "The Verge",
+            "title": "A data center trade group set new standards for companies",
+            "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
           }
         ]
       },
       {
         "rank": 9,
-        "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
+        "title": "'Pop-up' technique transforms flat silicon wafers into complex 3D structures for optics and medicine",
         "score": 5.0,
         "rating": "Emerging",
-        "stage": "Approval",
+        "stage": "Research",
         "fields": [
-          "Health & Biotech"
-        ],
-        "sources": [
-          "Wired"
-        ],
-        "latest_utc": "2026-12-07T11:30:00+00:00",
-        "rationale": "Reported by 1 source (Wired); fields: Health & Biotech (drug); progress signals: approv, new; stage: Approval.",
-        "finding": "The drugmaker plans to submit retatrutide for FDA approval in early 2027.",
-        "links": [
-          {
-            "source": "Wired",
-            "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
-            "url": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
+          "Chips & Hardware",
+          "Health & Biotech",
           "Robotics & Mobility"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-08T17:20:07+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (robot); progress signals: record; stage: Development.",
-        "finding": "With propeller-like legs and record-setting speed, whirligig beetles look like something out of a Dr. Seuss illustration. They not only are the fastest-swimming insects on Earth—able to swim up to 100 body lengths per second—but they can also dive beneath the water to evade predators in under one-tenth of a second.",
+        "latest_utc": "2026-12-08T19:36:03+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (semiconductor); Health & Biotech (medical device); Robotics & Mobility (manufactur); progress signals: develop, new; stage: Research.",
+        "finding": "Researchers at the University of Houston have developed a new semiconductor manufacturing technique that transforms flat silicon wafers into complex 3D structures—much like the pages of a pop-up book—potentially paving the way for smaller, more sophisticated electronic, optical and medical devices.",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
-            "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html"
+            "title": "'Pop-up' technique transforms flat silicon wafers into complex 3D structures for optics and medicine",
+            "url": "https://techxplore.com/news/2026-12-technique-flat-silicon-wafers-complex.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "'Carpet concrete' hits the road in Victorian trial",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Connectivity"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-08T03:40:04+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (fiber); progress signals: first, new; stage: Development.",
+        "finding": "A new concrete mix incorporating recycled carpet fibers to increase strength and reduce cracking has been poured in a field trial that's the first of its kind.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "'Carpet concrete' hits the road in Victorian trial",
+            "url": "https://techxplore.com/news/2026-12-carpet-concrete-road-victorian-trial.html"
           }
         ]
       }
