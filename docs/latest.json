@@ -1,25 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-07T22:09:18.518412+00:00",
+  "generated_utc": "2026-12-08T18:16:42.254173+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 483 items from 13 of 13 sources; 96 matched a perspective and were grouped into 92 distinct issues.",
-    "Top list ratings: High 3, Elevated 7 (10 threats, 0 watch items).",
-    "Perspective mix: Social 10, Cultural 2, Technical 2.",
-    "Rising topics versus recent days: protest, software, violence, humanitarian, heritage, human rights, language, refugee."
+    "Scanned 481 items from 13 of 13 sources; 129 matched a perspective and were grouped into 119 distinct issues.",
+    "Top list ratings: High 9, Elevated 1 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 7, Social 6, Cultural 5.",
+    "Rising topics versus recent days: vulnerabilit*, social media, phishing, media, cyber*, infrastructure, software, displace*.",
+    "Most widely reported: \"Far right takes power in German state for first time since World War Two\" (3 sources)."
   ],
   "rising_terms": [
-    "protest",
+    "vulnerabilit*",
+    "social media",
+    "phishing",
+    "media",
+    "cyber*",
+    "infrastructure",
     "software",
-    "violence",
-    "humanitarian",
-    "heritage",
-    "human rights",
-    "language",
-    "refugee"
+    "displace*"
   ],
   "feed_status": {
-    "BBC World": "ok (33 items)",
+    "BBC World": "ok (31 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -36,7 +37,103 @@
   "issues": [
     {
       "rank": 1,
-      "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
+      "title": "CISA Malcolm",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, hack, infrastructure); severity wording: critical, attack, exploit, threat; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Malcolm",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Hitachi Energy RTU500 series CMU",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, media, phishing.",
+      "finding": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "CEFALY Connected",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CEFALY Connected",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, software.",
+      "finding": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Schneider Electric Oracle Java SE and OpenJDK",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -45,21 +142,21 @@
         "Social"
       ],
       "sources": [
-        "France 24"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-07T15:55:51+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (media); Social (protest); severity wording: fatal, kill, attack, protest; rising versus recent days: protest.",
-      "finding": "A 13-year-old boy is to face family court on Monday accused of taking part in the fatal beating of a Chinese chef in the New York subway that has shaken the city, according to US media. The boy, who was 12 at the time of the incident, is one of three youths charged over the attack, which sparked weekend protests in...",
+      "latest_utc": "2026-12-08T02:59:17+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Social (strike, war); severity wording: kill, dead, attack, war; rising versus recent days: media.",
+      "finding": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest...",
       "links": [
         {
-          "source": "France 24",
-          "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
-          "url": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing"
+          "source": "The Guardian World",
+          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
         }
       ]
     },
     {
-      "rank": 2,
+      "rank": 6,
       "title": "Guterres: International humanitarian law under serious attack worldwide",
       "score": 8.0,
       "rating": "High",
@@ -83,9 +180,73 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Deadly fighting derails Ebola response in DR Congo",
-      "score": 8.0,
+      "rank": 7,
+      "title": "Far right takes power in German state for first time since World War Two",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "France 24",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-08T16:56:50+00:00",
+      "rationale": "Reported by 3 sources (BBC World, France 24, The Guardian World); perspectives: Social (election, protest, war); severity wording: war, protest.",
+      "finding": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Far-right AfD takes power in German state: Europe shifting to the far right?",
+          "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "source": "France 24",
+          "title": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
+          "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-08T17:32:27+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (hate); Social (crime); severity wording: fatal, kill, attack.",
+      "finding": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang A lawyer for the family of Jacky Jie Cai Liang , the Chinese-American chef who died on Friday after being beaten by three teenagers on the New York City subway in late...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
@@ -95,186 +256,43 @@
       "sources": [
         "UN News"
       ],
-      "latest_utc": "2026-12-06T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (outbreak, violence); Technical (ai); severity wording: deadly, kill, attack, escalat; rising versus recent days: violence.",
-      "finding": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (strike); Technical (infrastructure); severity wording: attack; rising versus recent days: infrastructure.",
+      "finding": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
       "links": [
         {
           "source": "UN News",
-          "title": "Deadly fighting derails Ebola response in DR Congo",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Teen, 17, charged with murder over killing of chef in New York subway",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-07T21:19:47+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, violence); severity wording: kill, attack, protest; rising versus recent days: protest, violence.",
-      "finding": "Cases against girl, 15, and boy, 13, over death of Chinese chef Liang Jie Cai expected to be handled in family court A 17-year-old has been indicted for the murder of Liang Jie Cai “Jacky”, a Chinese chef who died on Friday after being brutally beaten in a New York City subway station. Liang’s death has set off...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Teen, 17, charged with murder over killing of chef in New York subway",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Is Pakistan able to stem rising security threats in Balochistan?",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-07T20:07:33+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (violence); severity wording: attack, threat; rising versus recent days: violence.",
-      "finding": "Questions persist over Balochistan's ability to prevent separatist violence after an attack on a major mining project.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Is Pakistan able to stem rising security threats in Balochistan?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "'Open political confrontation between Hezbollah and the Lebanese government'",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-07T18:46:23+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (conflict, protest, war); severity wording: war, protest; rising versus recent days: protest.",
-      "finding": "Annette Young is pleased to welcome Filippo Dionigi, Senior Lecturer of Politics and International Relations at the University of Bristol. “What we're witnessing now at this point is an open political confrontation between Hezbollah and the Lebanese government,” explains Dionigi As protests continue over the referral...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "'Open political confrontation between Hezbollah and the Lebanese government'",
-          "url": "https://www.france24.com/en/open-political-confrontation-between-hezbollah-and-the-lebanese-government"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-07T18:00:11+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (protest, unrest, war); severity wording: war, protest; rising versus recent days: protest.",
-      "finding": "Hezbollah supporters block Beirut roads as 115 soldiers and police are hurt in a week of unrest over an explosives case sent to the Judicial Council.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-          "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "UN News"
-      ],
-      "latest_utc": "2026-12-07T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (refugee); severity wording: critical, crisis; rising versus recent days: refugee.",
-      "finding": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
-      "links": [
-        {
-          "source": "UN News",
-          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-06T07:00:49+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (human rights, protest, war); severity wording: war, sanction, protest; rising versus recent days: human rights, protest.",
-      "finding": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-          "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+          "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Vincent Bolloré: French media tycoon slapped while entering court",
-      "score": 6.0,
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
-        "Social"
+        "Technical"
       ],
       "sources": [
-        "France 24"
+        "BBC Technology",
+        "BBC World"
       ],
-      "latest_utc": "2026-12-07T14:52:55+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (media, trust); Social (election); severity wording: breach.",
-      "finding": "Ultra-conservative French media tycoon Vincent Bolloré was slapped by an unidentified elderly ​man as he entered a Paris court on Monday to stand trial on charges of corrupting Togo's president between 2009 and 2011 in exchange for lucrative port contracts. Bolloré, a divisive figure in France, denies all wrongdoing.",
+      "latest_utc": "2026-12-08T11:35:44+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (cyber); severity wording: attack; rising versus recent days: cyber*.",
+      "finding": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
       "links": [
         {
-          "source": "France 24",
-          "title": "Vincent Bolloré: French media tycoon slapped while entering court",
-          "url": "https://www.france24.com/en/video/20261207-vincent-bollor%C3%A9-french-media-tycoon-slapped-while-entering-court"
+          "source": "BBC World",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "France 24",
-          "title": "French billionaire Vincent Bolloré slapped as he enters court for trial",
-          "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial"
-        },
-        {
-          "source": "France 24",
-          "title": "Who is Vincent Bolloré, the French billionaire standing trial?",
-          "url": "https://www.france24.com/en/video/20261207-who-is-vincent-bollor%C3%A9-the-french-billionaire-standing-trial"
+          "source": "BBC Technology",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -282,17 +300,21 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 19 advancement stories from 12 of 12 technology sources, grouped into 18 distinct developments.",
-      "Top list ratings: Notable 5, Emerging 5; stages: Launch 6, Research 3, Approval 1.",
-      "Field mix: AI & Computing 5, Space 3, Energy & Climate 3, Connectivity 2, Chips & Hardware 1, Materials & Science 1, Health & Biotech 1, Robotics & Mobility 1.",
-      "Rising topics versus recent days: electric vehicle, orbit*, network, data center.",
-      "Most widely reported: \"NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy\" (2 sources)."
+      "Found 34 advancement stories from 12 of 12 technology sources, grouped into 31 distinct developments.",
+      "Top list ratings: Major 1, Notable 6, Emerging 3; stages: Launch 4, Research 4, Approval 1, Development 1.",
+      "Field mix: AI & Computing 5, Chips & Hardware 4, Energy & Climate 2, Materials & Science 2, Space 1, Connectivity 1, Health & Biotech 1, Robotics & Mobility 1.",
+      "Rising topics versus recent days: ai, sensor, smartphone, mars, electric vehicle, telescope, orbit*, artificial intelligence.",
+      "Most widely reported: \"NASA’s Nancy Grace Roman Space Telescope already works really, really, well\" (3 sources)."
     ],
     "rising_terms": [
+      "ai",
+      "sensor",
+      "smartphone",
+      "mars",
       "electric vehicle",
+      "telescope",
       "orbit*",
-      "network",
-      "data center"
+      "artificial intelligence"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -311,9 +333,9 @@
     "items": [
       {
         "rank": 1,
-        "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-        "score": 7.5,
-        "rating": "Notable",
+        "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
+        "score": 9.5,
+        "rating": "Major",
         "stage": "Launch",
         "fields": [
           "Energy & Climate",
@@ -321,12 +343,23 @@
         ],
         "sources": [
           "NASA News",
+          "The Register",
           "Wired"
         ],
-        "latest_utc": "2026-12-07T21:50:54+00:00",
-        "rationale": "Reported by 2 sources (NASA News, Wired); fields: Energy & Climate (solar); Space (nasa, telescope); progress signals: first, unveil, release, new; stage: Launch.",
-        "finding": "Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.”",
+        "latest_utc": "2026-12-08T06:14:56+00:00",
+        "rationale": "Reported by 3 sources (NASA News, The Register, Wired); fields: Energy & Climate (solar); Space (nasa, telescope); progress signals: first, unveil, release, new; stage: Launch; rising versus recent days: telescope.",
+        "finding": "First set of snaps come during calibration of L2 observatory",
         "links": [
+          {
+            "source": "The Register",
+            "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
+            "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
+          },
+          {
+            "source": "NASA News",
+            "title": "NASA’s Roman Space Telescope First Images Revealed",
+            "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+          },
           {
             "source": "Wired",
             "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
@@ -341,57 +374,55 @@
       },
       {
         "rank": 2,
-        "title": "Australia's data center boom exposes gaps in planning rules",
-        "score": 6.5,
+        "title": "New device mimics human short-term memory for more efficient AI",
+        "score": 7.5,
         "rating": "Notable",
-        "stage": "Launch",
+        "stage": "Research",
         "fields": [
           "AI & Computing",
-          "Connectivity"
+          "Chips & Hardware"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-07T15:20:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (data center); Connectivity (network); progress signals: release, new; stage: Launch; rising versus recent days: data center, network.",
-        "finding": "Australia has about 165 data centers in operation and another 225 proposed, mostly in Western Sydney and Melbourne. As governments prepare national standards for large data centers, a new analysis released today finds existing rules give regulators limited ways to assess what happens when several large data centers...",
+        "latest_utc": "2026-12-08T17:40:02+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (memory, sensor); progress signals: more efficient, develop, new; stage: Research; rising versus recent days: ai, sensor.",
+        "finding": "Researchers at Forschungszentrum Jülich have developed a novel memory device that mimics human short-term memory, automatically \"forgetting\" information after an adjustable period. This new development could eventually help reduce the energy needed for AI in cameras, sensors, and edge devices.",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "Australia's data center boom exposes gaps in planning rules",
-            "url": "https://techxplore.com/news/2026-12-australia-center-boom-exposes-gaps.html"
+            "title": "New device mimics human short-term memory for more efficient AI",
+            "url": "https://techxplore.com/news/2026-12-device-mimics-human-short-term.html"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "Why space data centers can't fuel the AI boom",
-        "score": 6.0,
+        "title": "California officials propose new laws to slow AI development",
+        "score": 7.0,
         "rating": "Notable",
         "stage": "Launch",
         "fields": [
-          "AI & Computing",
-          "Energy & Climate",
-          "Space"
+          "AI & Computing"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-07T19:20:09+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, data center); Energy & Climate (grid); Space (orbit, spacex); progress signals: launch; stage: Launch; rising versus recent days: data center, orbit*.",
-        "finding": "Major tech companies, including Google, SpaceX and the NVIDIA-backed Starcloud, are now racing to launch AI data centers into orbit, claiming they will allow AI to continue to grow without stressing power grids on Earth or encroaching on neighborhoods.",
+        "latest_utc": "2026-12-08T10:40:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: introduc, new, advance; stage: Launch; rising versus recent days: ai, artificial intelligence.",
+        "finding": "Lawmakers in California introduced several bills on Monday to slow down development of advanced artificial intelligence (AI) models, including one that would cap the computing power devoted to models that can design their own successors.",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "Why space data centers can't fuel the AI boom",
-            "url": "https://techxplore.com/news/2026-12-space-centers-fuel-ai-boom.html"
+            "title": "California officials propose new laws to slow AI development",
+            "url": "https://techxplore.com/news/2026-12-california-laws-ai.html"
           }
         ]
       },
       {
         "rank": 4,
         "title": "Stretching diamonds unlocks a hidden quantum power",
-        "score": 6.0,
+        "score": 7.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
@@ -403,7 +434,7 @@
           "ScienceDaily Technology"
         ],
         "latest_utc": "2026-12-07T09:43:30+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); Materials & Science (microscop); progress signals: discover, new; stage: Research.",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); Materials & Science (microscop); progress signals: discover, new; stage: Research; rising versus recent days: sensor.",
         "finding": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
         "links": [
           {
@@ -415,29 +446,77 @@
       },
       {
         "rank": 5,
-        "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-        "score": 6.0,
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "score": 6.5,
         "rating": "Notable",
-        "stage": "Research",
+        "stage": "Launch",
         "fields": [
-          "AI & Computing"
+          "AI & Computing",
+          "Chips & Hardware"
         ],
         "sources": [
-          "ScienceDaily Technology"
+          "MIT Technology Review"
         ],
-        "latest_utc": "2026-12-06T22:57:23+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); progress signals: first, demonstrat, new; stage: Research.",
-        "finding": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with...",
+        "latest_utc": "2026-12-08T17:00:00+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai); Chips & Hardware (sensor); progress signals: unveil, faster; stage: Launch; rising versus recent days: ai, sensor.",
+        "finding": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world....",
         "links": [
           {
-            "source": "ScienceDaily Technology",
-            "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm"
+            "source": "MIT Technology Review",
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
           }
         ]
       },
       {
         "rank": 6,
+        "title": "New method for growing alpha-gallium oxide improves electron mobility in a promising semiconductor material",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-08T14:20:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (semiconductor); Materials & Science (material); progress signals: achieve, new, advance; stage: Research.",
+        "finding": "Researchers at Japan's National Institute for Materials Science (NIMS) and NGK Corporation have achieved the highest electron mobility reported for alpha-gallium oxide (α-Ga₂O₃), a promising semiconductor material. Their findings, published in Science and Technology of Advanced Materials, could help improve the energy...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "New method for growing alpha-gallium oxide improves electron mobility in a promising semiconductor material",
+            "url": "https://techxplore.com/news/2026-12-method-alpha-gallium-oxide-electron.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-08T18:04:02+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: debut, new; stage: Launch; rising versus recent days: ai.",
+        "finding": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+            "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
         "title": "New UK freight simulation framework reveals hidden risks in fleet electrification",
         "score": 5.5,
         "rating": "Emerging",
@@ -450,59 +529,13 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-07T16:30:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Energy & Climate (electric vehicle); progress signals: develop, new; stage: Research; rising versus recent days: electric vehicle, network.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Energy & Climate (electric vehicle); progress signals: develop, new; stage: Research; rising versus recent days: electric vehicle.",
         "finding": "Transport scientists have developed a new simulation framework to help identify potential problems as Britain's road freight network switches from diesel to electric vehicles.",
         "links": [
           {
             "source": "Phys.org Technology",
             "title": "New UK freight simulation framework reveals hidden risks in fleet electrification",
             "url": "https://techxplore.com/news/2026-12-uk-freight-simulation-framework-reveals.html"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-07T20:36:13+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, telescope); progress signals: release, new; stage: Launch.",
-        "finding": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-            "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Meta's Muse launches in EU",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-07T20:00:02+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: launch, now available; stage: Launch.",
-        "finding": "Meta said Monday that its popular AI agent Muse was now available in the European Union and Switzerland to adults 18 and older, after data protection and other requirements were met.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Meta's Muse launches in EU",
-            "url": "https://techxplore.com/news/2026-12-meta-muse-eu.html"
           }
         ]
       },
@@ -531,24 +564,24 @@
       },
       {
         "rank": 10,
-        "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+        "title": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
         "score": 4.0,
         "rating": "Emerging",
-        "stage": "Launch",
+        "stage": "Development",
         "fields": [
           "Robotics & Mobility"
         ],
         "sources": [
-          "TechCrunch"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-07T18:39:09+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: Robotics & Mobility (drone); progress signals: launch; stage: Launch.",
-        "finding": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+        "latest_utc": "2026-12-08T17:20:07+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (robot); progress signals: record; stage: Development.",
+        "finding": "With propeller-like legs and record-setting speed, whirligig beetles look like something out of a Dr. Seuss illustration. They not only are the fastest-swimming insects on Earth—able to swim up to 100 body lengths per second—but they can also dive beneath the water to evade predators in under one-tenth of a second.",
         "links": [
           {
-            "source": "TechCrunch",
-            "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-            "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+            "source": "Phys.org Technology",
+            "title": "Fast-diving beetles inspire robots that can slip beneath the water's surface",
+            "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html"
           }
         ]
       }
