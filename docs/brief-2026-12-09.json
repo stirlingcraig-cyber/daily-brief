@@ -1,26 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-09T20:51:13.001364+00:00",
+  "generated_utc": "2026-12-09T23:43:17.165084+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 487 items from 13 of 13 sources; 152 matched a perspective and were grouped into 142 distinct issues.",
+    "Scanned 488 items from 13 of 13 sources; 154 matched a perspective and were grouped into 143 distinct issues.",
     "Top list ratings: High 10 (10 threats, 0 watch items).",
     "Perspective mix: Social 7, Technical 6, Cultural 6.",
-    "Rising topics versus recent days: strike, cyber*, phishing, infrastructure, social media, vulnerabilit*, outbreak, media.",
+    "Rising topics versus recent days: cyber*, social media, strike, media, vulnerabilit*, phishing, infrastructure, journalis*.",
     "Most widely reported: \"Iran in public shutdown over flu outbreak and gas shortages\" (2 sources)."
   ],
   "rising_terms": [
-    "strike",
     "cyber*",
+    "social media",
+    "strike",
+    "media",
+    "vulnerabilit*",
     "phishing",
     "infrastructure",
-    "social media",
-    "vulnerabilit*",
-    "outbreak",
-    "media"
+    "journalis*"
   ],
   "feed_status": {
-    "BBC World": "ok (36 items)",
+    "BBC World": "ok (37 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -169,54 +169,6 @@
     },
     {
       "rank": 6,
-      "title": "CISA Malcolm",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, hack, infrastructure); severity wording: critical, attack, exploit, threat; rising versus recent days: cyber*, hack*, infrastructure, phishing.",
-      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "CISA Malcolm",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Hitachi Energy RTU500 series CMU",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, media, phishing.",
-      "finding": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "CEFALY Connected",
       "score": 8.0,
       "rating": "High",
@@ -240,7 +192,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 7,
       "title": "Schneider Electric Oracle Java SE and OpenJDK",
       "score": 8.0,
       "rating": "High",
@@ -264,8 +216,56 @@
       ]
     },
     {
+      "rank": 8,
+      "title": "Hitachi Energy RTU500 series CMU",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, media, phishing.",
+      "finding": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Hitachi Energy RTU500 series CMU",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "CISA Malcolm",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-08T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, hack, infrastructure); severity wording: critical, attack, exploit, threat; rising versus recent days: cyber*, hack*, infrastructure, phishing.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Malcolm",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+        }
+      ]
+    },
+    {
       "rank": 10,
-      "title": "Nipah virus outbreak kills five people in southern India",
+      "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
       "score": 7.5,
       "rating": "High",
       "type": "Threat",
@@ -282,7 +282,7 @@
       "links": [
         {
           "source": "Al Jazeera",
-          "title": "Nipah virus outbreak kills five people in southern India",
+          "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
           "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss"
         },
         {
@@ -296,14 +296,17 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 27 advancement stories from 12 of 12 technology sources, grouped into 27 distinct developments.",
-      "Top list ratings: Notable 6, Emerging 4; stages: Launch 5, Research 4, Development 1.",
-      "Field mix: Space 4, AI & Computing 3, Chips & Hardware 3, Energy & Climate 2, Materials & Science 1, Health & Biotech 1, Robotics & Mobility 1, Connectivity 1.",
-      "Rising topics versus recent days: nasa, rocket."
+      "Found 31 advancement stories from 12 of 12 technology sources, grouped into 31 distinct developments.",
+      "Top list ratings: Notable 9, Emerging 1; stages: Launch 5, Research 5.",
+      "Field mix: Space 5, AI & Computing 4, Materials & Science 2, Connectivity 2, Chips & Hardware 2, Robotics & Mobility 2, Energy & Climate 1, Health & Biotech 1.",
+      "Rising topics versus recent days: nasa, neural network, drone, rocket, network."
     ],
     "rising_terms": [
       "nasa",
-      "rocket"
+      "neural network",
+      "drone",
+      "rocket",
+      "network"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -346,6 +349,31 @@
       },
       {
         "rank": 2,
+        "title": "Neural network connections can fall into patterns on their own during training",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Connectivity",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-09T21:40:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (neural network); Connectivity (network); Materials & Science (physicist); progress signals: discover, develop; stage: Research; rising versus recent days: network, neural network.",
+        "finding": "Can artificial neural networks develop unexpected properties that go beyond what they learn from examples? LMU physicists have discovered structures that form spontaneously during training and uncovered the physical principles behind them.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Neural network connections can fall into patterns on their own during training",
+            "url": "https://techxplore.com/news/2026-12-neural-network-fall-patterns.html"
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
         "score": 7.0,
         "rating": "Notable",
@@ -370,7 +398,55 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Connectivity",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-09T21:17:22+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai, neural network); Connectivity (network); Robotics & Mobility (robot); progress signals: launch; stage: Launch; rising versus recent days: network, neural network.",
+        "finding": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+            "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-09T20:53:13+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (data center); progress signals: first, introduc; stage: Launch.",
+        "finding": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+            "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
         "score": 6.0,
         "rating": "Notable",
@@ -393,7 +469,30 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 7,
+        "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-09T19:46:11+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, orbit); progress signals: record, new; stage: Research; rising versus recent days: nasa.",
+        "finding": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+            "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
         "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
         "score": 6.0,
         "rating": "Notable",
@@ -416,7 +515,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 9,
         "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
         "score": 6.0,
         "rating": "Notable",
@@ -439,77 +538,7 @@
         ]
       },
       {
-        "rank": 6,
-        "title": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Development",
-        "fields": [
-          "Energy & Climate"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-08T21:20:10+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (batteries); progress signals: achieve, develop, new; stage: Development.",
-        "finding": "A new technology has been developed that addresses long-standing challenges in all-solid-state batteries and achieves world-leading charge-discharge cycle life.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure",
-            "url": "https://techxplore.com/news/2026-12-gap-electrolyte-solid-state-batteries.html"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "latest_utc": "2026-12-08T17:00:00+00:00",
-        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai); Chips & Hardware (sensor); progress signals: unveil, faster; stage: Launch.",
-        "finding": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world....",
-        "links": [
-          {
-            "source": "MIT Technology Review",
-            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Q&A: How are fears that AI could weaken encryption affecting the cryptocurrency industry?",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-09T20:20:13+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: release, advance; stage: Launch.",
-        "finding": "On Dec. 2, the National Security Agency released guidance recommending immediate cybersecurity updates to its systems due to recent advances in the ability of artificial intelligence (AI) to solve high-level mathematical equations.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Q&A: How are fears that AI could weaken encryption affecting the cryptocurrency industry?",
-            "url": "https://techxplore.com/news/2026-12-qa-ai-weaken-encryption-affecting.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "title": "'Pop-up' technique transforms flat silicon wafers into complex 3D structures for optics and medicine",
         "score": 5.0,
         "rating": "Emerging",
@@ -530,29 +559,6 @@
             "source": "Phys.org Technology",
             "title": "'Pop-up' technique transforms flat silicon wafers into complex 3D structures for optics and medicine",
             "url": "https://techxplore.com/news/2026-12-technique-flat-silicon-wafers-complex.html"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "'Artificial synaptic fiber' can remember chemical signals like the brain does",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Connectivity"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-09T20:01:13+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (fiber); progress signals: develop, advance; stage: Research.",
-        "finding": "A research team has successfully developed a flexible fiber-based artificial synaptic device that closely mimics the way brain cells communicate. Their research is published in Science Advances.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "'Artificial synaptic fiber' can remember chemical signals like the brain does",
-            "url": "https://techxplore.com/news/2026-12-artificial-synaptic-fiber-chemical-brain.html"
           }
         ]
       }
