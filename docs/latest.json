@@ -1,33 +1,33 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-08T20:53:27.192072+00:00",
+  "generated_utc": "2026-12-09T20:51:13.001364+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 481 items from 13 of 13 sources; 131 matched a perspective and were grouped into 117 distinct issues.",
+    "Scanned 487 items from 13 of 13 sources; 152 matched a perspective and were grouped into 142 distinct issues.",
     "Top list ratings: High 10 (10 threats, 0 watch items).",
-    "Perspective mix: Technical 8, Social 7, Cultural 4.",
-    "Rising topics versus recent days: infrastructure, vulnerabilit*, phishing, cyber*, refugee, social media, software, displace*.",
-    "Most widely reported: \"Far right takes power in German state for first time since World War Two\" (3 sources)."
+    "Perspective mix: Social 7, Technical 6, Cultural 6.",
+    "Rising topics versus recent days: strike, cyber*, phishing, infrastructure, social media, vulnerabilit*, outbreak, media.",
+    "Most widely reported: \"Iran in public shutdown over flu outbreak and gas shortages\" (2 sources)."
   ],
   "rising_terms": [
-    "infrastructure",
-    "vulnerabilit*",
-    "phishing",
+    "strike",
     "cyber*",
-    "refugee",
+    "phishing",
+    "infrastructure",
     "social media",
-    "software",
-    "displace*"
+    "vulnerabilit*",
+    "outbreak",
+    "media"
   ],
   "feed_status": {
-    "BBC World": "ok (31 items)",
+    "BBC World": "ok (36 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (150 items)",
+    "DW (Germany)": "ok (151 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -37,7 +37,37 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "score": 9.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "BBC World",
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-09T12:49:43+00:00",
+      "rationale": "Reported by 2 sources (BBC World, DW (Germany)); perspectives: Social (outbreak); Technical (infrastructure); severity wording: attack, shortage; rising versus recent days: infrastructure, outbreak.",
+      "finding": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
+          "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -46,21 +76,99 @@
         "Technical"
       ],
       "sources": [
-        "UN News"
+        "DW (Germany)",
+        "Fox News World"
       ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, violence, war); Technical (ai); severity wording: critical, war, threat; rising versus recent days: displace*.",
-      "finding": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
+      "latest_utc": "2026-12-09T04:21:00+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), Fox News World); perspectives: Social (strike); Technical (infrastructure); severity wording: attack; rising versus recent days: infrastructure, strike.",
+      "finding": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
       "links": [
         {
-          "source": "UN News",
-          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
+          "source": "DW (Germany)",
+          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Fox News World",
+          "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+          "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation"
         }
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-09T13:00:33+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (extremis); Social (war); severity wording: war, concern; rising versus recent days: extremis*.",
+      "finding": "In Germany, for the first time since World War Two, a far-right government has come to power in the state of Saxony-Anhalt. The AfD says it is not associated with Neo-Nazism, although some eastern branches have been designated as extremist by Germany's domestic intelligence agency. Following the AfD’s victory...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+          "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-09T11:00:38+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, propaganda, social media); Social (crime, war); severity wording: war, sanction, concern; rising versus recent days: media, social media.",
+      "finding": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Deadly attacks against journalists declined in 2026 — RSF report shows",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-09T08:58:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (journalis); Social (conflict); severity wording: deadly, kill, attack; rising versus recent days: journalis*.",
+      "finding": "A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Deadly attacks against journalists declined in 2026 — RSF report shows",
+          "url": "https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 6,
       "title": "CISA Malcolm",
       "score": 8.0,
       "rating": "High",
@@ -73,7 +181,7 @@
         "CISA Advisories (US Gov)"
       ],
       "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, hack, infrastructure); severity wording: critical, attack, exploit, threat; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, hack, infrastructure); severity wording: critical, attack, exploit, threat; rising versus recent days: cyber*, hack*, infrastructure, phishing.",
       "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519...",
       "links": [
         {
@@ -84,7 +192,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 7,
       "title": "Hitachi Energy RTU500 series CMU",
       "score": 8.0,
       "rating": "High",
@@ -97,7 +205,7 @@
         "CISA Advisories (US Gov)"
       ],
       "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, software.",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, media, phishing.",
       "finding": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the...",
       "links": [
         {
@@ -108,7 +216,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 8,
       "title": "CEFALY Connected",
       "score": 8.0,
       "rating": "High",
@@ -132,7 +240,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 9,
       "title": "Schneider Electric Oracle Java SE and OpenJDK",
       "score": 8.0,
       "rating": "High",
@@ -156,32 +264,8 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Guterres: International humanitarian law under serious attack worldwide",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "UN News"
-      ],
-      "latest_utc": "2026-12-07T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (humanitarian); Technical (ai); severity wording: kill, attack; rising versus recent days: humanitarian.",
-      "finding": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
-      "links": [
-        {
-          "source": "UN News",
-          "title": "Guterres: International humanitarian law under serious attack worldwide",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168944"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Far right takes power in German state for first time since World War Two",
+      "rank": 10,
+      "title": "Nipah virus outbreak kills five people in southern India",
       "score": 7.5,
       "rating": "High",
       "type": "Threat",
@@ -189,105 +273,22 @@
         "Social"
       ],
       "sources": [
-        "BBC World",
-        "France 24",
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-08T16:56:50+00:00",
-      "rationale": "Reported by 3 sources (BBC World, France 24, The Guardian World); perspectives: Social (election, protest, war); severity wording: war, protest.",
-      "finding": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "France 24",
-          "title": "Far-right AfD takes power in German state: Europe shifting to the far right?",
-          "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
+        "Al Jazeera",
         "France 24"
       ],
-      "latest_utc": "2026-12-08T20:40:47+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike, war); Technical (ai); severity wording: war, threat.",
-      "finding": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders. FRANCE 24's Gulliver Cragg reports from Kyiv.",
+      "latest_utc": "2026-12-09T19:48:54+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, France 24); perspectives: Social (outbreak); severity wording: kill; rising versus recent days: outbreak.",
+      "finding": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
       "links": [
         {
-          "source": "France 24",
-          "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
-          "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
+          "source": "Al Jazeera",
+          "title": "Nipah virus outbreak kills five people in southern India",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss"
         },
         {
           "source": "France 24",
-          "title": "Zelensky urges pressure on Russia after Trump threatens funding cut",
-          "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-08T20:30:12+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (hate); Social (crime); severity wording: kill, attack.",
-      "finding": "Lawyer for family of Jacky Jie Cai Liang says there’s no evidence the Chinese chef’s subway killing was a hate crime The New York City police department (NYPD) said Tuesday that it had sent 100 additional officers to patrol the city’s subway network in response to Friday’s death of Jacky Jie Cai Liang, a Chinese chef...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "NYPD sends 100 additional officers to patrol city’s subways after killing of chef",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "UN News"
-      ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (strike); Technical (infrastructure); severity wording: attack; rising versus recent days: infrastructure.",
-      "finding": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
-      "links": [
-        {
-          "source": "UN News",
-          "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957"
+          "title": "India races to curb Nipah virus outbreak",
+          "url": "https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak"
         }
       ]
     }
@@ -295,20 +296,14 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 33 advancement stories from 12 of 12 technology sources, grouped into 32 distinct developments.",
-      "Top list ratings: Notable 8, Emerging 2; stages: Research 4, Development 3, Launch 3.",
-      "Field mix: AI & Computing 5, Chips & Hardware 5, Space 2, Materials & Science 2, Energy & Climate 1, Health & Biotech 1, Robotics & Mobility 1, Connectivity 1.",
-      "Rising topics versus recent days: ai, mars, sensor, nasa, orbit*, data center, artificial intelligence.",
-      "Most widely reported: \"NASA’s Nancy Grace Roman Space Telescope already works really, really, well\" (2 sources)."
+      "Found 27 advancement stories from 12 of 12 technology sources, grouped into 27 distinct developments.",
+      "Top list ratings: Notable 6, Emerging 4; stages: Launch 5, Research 4, Development 1.",
+      "Field mix: Space 4, AI & Computing 3, Chips & Hardware 3, Energy & Climate 2, Materials & Science 1, Health & Biotech 1, Robotics & Mobility 1, Connectivity 1.",
+      "Rising topics versus recent days: nasa, rocket."
     ],
     "rising_terms": [
-      "ai",
-      "mars",
-      "sensor",
       "nasa",
-      "orbit*",
-      "data center",
-      "artificial intelligence"
+      "rocket"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -327,83 +322,31 @@
     "items": [
       {
         "rank": 1,
-        "title": "New device mimics human short-term memory for more efficient AI",
+        "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
         "score": 7.5,
         "rating": "Notable",
-        "stage": "Research",
+        "stage": "Launch",
         "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
+          "Energy & Climate",
+          "Space"
         ],
         "sources": [
-          "Phys.org Technology"
+          "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-08T17:40:02+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (memory, sensor); progress signals: more efficient, develop, new; stage: Research; rising versus recent days: ai, sensor.",
-        "finding": "Researchers at Forschungszentrum Jülich have developed a novel memory device that mimics human short-term memory, automatically \"forgetting\" information after an adjustable period. This new development could eventually help reduce the energy needed for AI in cameras, sensors, and edge devices.",
+        "latest_utc": "2026-12-09T03:53:33+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Energy & Climate (solar); Space (rocket); progress signals: launch, discover; stage: Launch; rising versus recent days: rocket.",
+        "finding": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "New device mimics human short-term memory for more efficient AI",
-            "url": "https://techxplore.com/news/2026-12-device-mimics-human-short-term.html"
+            "source": "ScienceDaily Technology",
+            "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Development",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "The Register",
-          "Wired"
-        ],
-        "latest_utc": "2026-12-08T06:14:56+00:00",
-        "rationale": "Reported by 2 sources (The Register, Wired); fields: Space (nasa, telescope); progress signals: first, new; stage: Development; rising versus recent days: nasa.",
-        "finding": "First set of snaps come during calibration of L2 observatory",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
-            "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
-          },
-          {
-            "source": "Wired",
-            "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-            "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "California officials propose new laws to slow AI development",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-08T10:40:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: introduc, new, advance; stage: Launch; rising versus recent days: ai, artificial intelligence.",
-        "finding": "Lawmakers in California introduced several bills on Monday to slow down development of advanced artificial intelligence (AI) models, including one that would cap the computing power devoted to models that can design their own successors.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "California officials propose new laws to slow AI development",
-            "url": "https://techxplore.com/news/2026-12-california-laws-ai.html"
-          }
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Stretching diamonds unlocks a hidden quantum power",
+        "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
         "score": 7.0,
         "rating": "Notable",
         "stage": "Research",
@@ -415,46 +358,114 @@
         "sources": [
           "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-07T09:43:30+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); Materials & Science (microscop); progress signals: discover, new; stage: Research; rising versus recent days: sensor.",
-        "finding": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+        "latest_utc": "2026-12-09T02:50:20+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (memory); Materials & Science (laser); progress signals: discover, achieve; stage: Research.",
+        "finding": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of...",
         "links": [
           {
             "source": "ScienceDaily Technology",
-            "title": "Stretching diamonds unlocks a hidden quantum power",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
+            "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
           }
         ]
       },
       {
-        "rank": 5,
-        "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-        "score": 6.5,
+        "rank": 3,
+        "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+        "score": 6.0,
         "rating": "Notable",
-        "stage": "Development",
+        "stage": "Launch",
         "fields": [
-          "Energy & Climate",
           "Space"
         ],
         "sources": [
           "NASA News"
         ],
-        "latest_utc": "2026-12-08T18:00:51+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (solar); Space (nasa); progress signals: first, new; stage: Development; rising versus recent days: nasa.",
-        "finding": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills...",
+        "latest_utc": "2026-12-09T19:47:42+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, rocket); progress signals: launch, successful; stage: Launch; rising versus recent days: nasa, rocket.",
+        "finding": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack...",
         "links": [
           {
             "source": "NASA News",
-            "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-            "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+            "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+            "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-09T19:26:45+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: first, advance; stage: Research; rising versus recent days: nasa.",
+        "finding": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+            "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-09T18:14:54+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: release, new; stage: Launch; rising versus recent days: nasa.",
+        "finding": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+            "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/"
           }
         ]
       },
       {
         "rank": 6,
-        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-        "score": 6.5,
+        "title": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure",
+        "score": 6.0,
         "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-08T21:20:10+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (batteries); progress signals: achieve, develop, new; stage: Development.",
+        "finding": "A new technology has been developed that addresses long-standing challenges in all-solid-state batteries and achieves world-leading charge-discharge cycle life.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Gap-filling electrolyte helps solid-state batteries last longer without high pressure",
+            "url": "https://techxplore.com/news/2026-12-gap-electrolyte-solid-state-batteries.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "score": 5.5,
+        "rating": "Emerging",
         "stage": "Launch",
         "fields": [
           "AI & Computing",
@@ -464,7 +475,7 @@
           "MIT Technology Review"
         ],
         "latest_utc": "2026-12-08T17:00:00+00:00",
-        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai); Chips & Hardware (sensor); progress signals: unveil, faster; stage: Launch; rising versus recent days: ai, sensor.",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai); Chips & Hardware (sensor); progress signals: unveil, faster; stage: Launch.",
         "finding": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world....",
         "links": [
           {
@@ -475,49 +486,25 @@
         ]
       },
       {
-        "rank": 7,
-        "title": "New method for growing alpha-gallium oxide improves electron mobility in a promising semiconductor material",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Chips & Hardware",
-          "Materials & Science"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-08T14:20:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (semiconductor); Materials & Science (material); progress signals: achieve, new, advance; stage: Research.",
-        "finding": "Researchers at Japan's National Institute for Materials Science (NIMS) and NGK Corporation have achieved the highest electron mobility reported for alpha-gallium oxide (α-Ga₂O₃), a promising semiconductor material. Their findings, published in Science and Technology of Advanced Materials, could help improve the energy...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "New method for growing alpha-gallium oxide improves electron mobility in a promising semiconductor material",
-            "url": "https://techxplore.com/news/2026-12-method-alpha-gallium-oxide-electron.html"
-          }
-        ]
-      },
-      {
         "rank": 8,
-        "title": "A data center trade group set new standards for companies",
-        "score": 6.0,
-        "rating": "Notable",
+        "title": "Q&A: How are fears that AI could weaken encryption affecting the cryptocurrency industry?",
+        "score": 5.0,
+        "rating": "Emerging",
         "stage": "Launch",
         "fields": [
           "AI & Computing"
         ],
         "sources": [
-          "The Verge"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-08T18:46:52+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (data center); progress signals: release, new; stage: Launch; rising versus recent days: data center.",
-        "finding": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and...",
+        "latest_utc": "2026-12-09T20:20:13+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: release, advance; stage: Launch.",
+        "finding": "On Dec. 2, the National Security Agency released guidance recommending immediate cybersecurity updates to its systems due to recent advances in the ability of artificial intelligence (AI) to solve high-level mathematical equations.",
         "links": [
           {
-            "source": "The Verge",
-            "title": "A data center trade group set new standards for companies",
-            "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
+            "source": "Phys.org Technology",
+            "title": "Q&A: How are fears that AI could weaken encryption affecting the cryptocurrency industry?",
+            "url": "https://techxplore.com/news/2026-12-qa-ai-weaken-encryption-affecting.html"
           }
         ]
       },
@@ -548,24 +535,24 @@
       },
       {
         "rank": 10,
-        "title": "'Carpet concrete' hits the road in Victorian trial",
-        "score": 5.0,
+        "title": "'Artificial synaptic fiber' can remember chemical signals like the brain does",
+        "score": 4.0,
         "rating": "Emerging",
-        "stage": "Development",
+        "stage": "Research",
         "fields": [
           "Connectivity"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-08T03:40:04+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (fiber); progress signals: first, new; stage: Development.",
-        "finding": "A new concrete mix incorporating recycled carpet fibers to increase strength and reduce cracking has been poured in a field trial that's the first of its kind.",
+        "latest_utc": "2026-12-09T20:01:13+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (fiber); progress signals: develop, advance; stage: Research.",
+        "finding": "A research team has successfully developed a flexible fiber-based artificial synaptic device that closely mimics the way brain cells communicate. Their research is published in Science Advances.",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "'Carpet concrete' hits the road in Victorian trial",
-            "url": "https://techxplore.com/news/2026-12-carpet-concrete-road-victorian-trial.html"
+            "title": "'Artificial synaptic fiber' can remember chemical signals like the brain does",
+            "url": "https://techxplore.com/news/2026-12-artificial-synaptic-fiber-chemical-brain.html"
           }
         ]
       }
