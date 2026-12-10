@@ -1,33 +1,33 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-09T23:43:17.165084+00:00",
+  "generated_utc": "2026-12-10T22:34:30.644700+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 488 items from 13 of 13 sources; 154 matched a perspective and were grouped into 143 distinct issues.",
-    "Top list ratings: High 10 (10 threats, 0 watch items).",
-    "Perspective mix: Social 7, Technical 6, Cultural 6.",
-    "Rising topics versus recent days: cyber*, social media, strike, media, vulnerabilit*, phishing, infrastructure, journalis*.",
-    "Most widely reported: \"Iran in public shutdown over flu outbreak and gas shortages\" (2 sources)."
+    "Scanned 483 items from 13 of 13 sources; 131 matched a perspective and were grouped into 127 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 7, Social 5, Cultural 3.",
+    "Rising topics versus recent days: vulnerabilit*, cyber*, conflict, phishing, hack*, inflation, journalis*, surveillance.",
+    "Most widely reported: \"Anthropic tries to block Claude AI from being used to crack security systems\" (2 sources)."
   ],
   "rising_terms": [
-    "cyber*",
-    "social media",
-    "strike",
-    "media",
     "vulnerabilit*",
+    "cyber*",
+    "conflict",
     "phishing",
-    "infrastructure",
-    "journalis*"
+    "hack*",
+    "inflation",
+    "journalis*",
+    "surveillance"
   ],
   "feed_status": {
-    "BBC World": "ok (37 items)",
+    "BBC World": "ok (36 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (151 items)",
+    "DW (Germany)": "ok (147 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -37,67 +37,7 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "score": 9.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "BBC World",
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-09T12:49:43+00:00",
-      "rationale": "Reported by 2 sources (BBC World, DW (Germany)); perspectives: Social (outbreak); Technical (infrastructure); severity wording: attack, shortage; rising versus recent days: infrastructure, outbreak.",
-      "finding": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
-          "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "DW (Germany)",
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-09T04:21:00+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), Fox News World); perspectives: Social (strike); Technical (infrastructure); severity wording: attack; rising versus recent days: infrastructure, strike.",
-      "finding": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "Fox News World",
-          "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
-          "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+      "title": "Sudan RSF chief says three and a half year war isn't his fault",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -108,20 +48,20 @@
       "sources": [
         "France 24"
       ],
-      "latest_utc": "2026-12-09T13:00:33+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (extremis); Social (war); severity wording: war, concern; rising versus recent days: extremis*.",
-      "finding": "In Germany, for the first time since World War Two, a far-right government has come to power in the state of Saxony-Anhalt. The AfD says it is not associated with Neo-Nazism, although some eastern branches have been designated as extremist by Germany's domestic intelligence agency. Following the AfD’s victory...",
+      "latest_utc": "2026-12-10T21:46:58+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (war); severity wording: attack, war; rising versus recent days: journalis*.",
+      "finding": "In tonight's programme, the Nobel Peace Prize winner South-Africa's Navi Pillay slammed both the United States and Russia for their \"disgraceful\" attacks on the International Criminal Court as she accepted her award in Oslo. Also, in a rare interview with AP journalist Sam Mednick, RSF chief Mohammed Hamdan Dagalo...",
       "links": [
         {
           "source": "France 24",
-          "title": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
-          "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt"
+          "title": "Sudan RSF chief says three and a half year war isn't his fault",
+          "url": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault"
         }
       ]
     },
     {
-      "rank": 4,
-      "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+      "rank": 2,
+      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -132,44 +72,20 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-09T11:00:38+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, propaganda, social media); Social (crime, war); severity wording: war, sanction, concern; rising versus recent days: media, social media.",
-      "finding": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of...",
+      "latest_utc": "2026-12-10T16:23:31+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis, media); Social (war); severity wording: attack, war; rising versus recent days: journalis*.",
+      "finding": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23"
+          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
         }
       ]
     },
     {
-      "rank": 5,
-      "title": "Deadly attacks against journalists declined in 2026 — RSF report shows",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-09T08:58:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (journalis); Social (conflict); severity wording: deadly, kill, attack; rising versus recent days: journalis*.",
-      "finding": "A drop in journalists killed in conflict zones, including Gaza and Ukraine, led to the lowest number of journalist deaths in 20 years, Reporters Without Borders has said. Mexico was the deadliest country for reporters.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Deadly attacks against journalists declined in 2026 — RSF report shows",
-          "url": "https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "CEFALY Connected",
+      "rank": 3,
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -180,115 +96,188 @@
       "sources": [
         "CISA Advisories (US Gov)"
       ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1...",
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, emergency; rising versus recent days: cyber*, phishing, public health, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1...",
       "links": [
         {
           "source": "CISA Advisories (US Gov)",
-          "title": "CEFALY Connected",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+          "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, phishing, public health, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max <=5.9.0, >=5.0.0|<=5.9.0...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology"
+      ],
+      "latest_utc": "2026-12-10T13:26:22+00:00",
+      "rationale": "Reported by 1 source (BBC Technology); perspectives: Cultural (identity); Technical (cyber); severity wording: attack; rising versus recent days: cyber*.",
+      "finding": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-09T13:08:04+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (ai, cyber); severity wording: attack; rising versus recent days: cyber*.",
+      "finding": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Schneider Electric Oracle Java SE and OpenJDK",
-      "score": 8.0,
-      "rating": "High",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
         "Technical"
       ],
       "sources": [
-        "CISA Advisories (US Gov)"
+        "Ars Technica"
       ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, software.",
-      "finding": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and...",
+      "latest_utc": "2026-12-10T21:02:53+00:00",
+      "rationale": "Reported by 1 source (Ars Technica); perspectives: Technical (hack, vulnerabilit); severity wording: critical, exploit; rising versus recent days: hack*, vulnerabilit*.",
+      "finding": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
       "links": [
         {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Schneider Electric Oracle Java SE and OpenJDK",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+          "source": "Ars Technica",
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Hitachi Energy RTU500 series CMU",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (media); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, media, phishing.",
-      "finding": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Hitachi Energy RTU500 series CMU",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "CISA Malcolm",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-08T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, hack, infrastructure); severity wording: critical, attack, exploit, threat; rising versus recent days: cyber*, hack*, infrastructure, phishing.",
-      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "CISA Malcolm",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-      "score": 7.5,
-      "rating": "High",
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
         "Social"
       ],
       "sources": [
-        "Al Jazeera",
-        "France 24"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-09T19:48:54+00:00",
-      "rationale": "Reported by 2 sources (Al Jazeera, France 24); perspectives: Social (outbreak); severity wording: kill; rising versus recent days: outbreak.",
-      "finding": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+      "latest_utc": "2026-12-10T12:00:27+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, war); severity wording: war, exploit, shortage; rising versus recent days: conflict.",
+      "finding": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The...",
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss"
+          "source": "The Guardian World",
+          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+          "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (ai, cyber, vulnerabilit); severity wording: attack, exploit, threat; rising versus recent days: cyber*, vulnerabilit*.",
+      "finding": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
         },
         {
-          "source": "France 24",
-          "title": "India races to curb Nipah virus outbreak",
-          "url": "https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak"
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Systerel S2OPC",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Systerel S2OPC",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
         }
       ]
     }
@@ -296,17 +285,13 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 31 advancement stories from 12 of 12 technology sources, grouped into 31 distinct developments.",
-      "Top list ratings: Notable 9, Emerging 1; stages: Launch 5, Research 5.",
-      "Field mix: Space 5, AI & Computing 4, Materials & Science 2, Connectivity 2, Chips & Hardware 2, Robotics & Mobility 2, Energy & Climate 1, Health & Biotech 1.",
-      "Rising topics versus recent days: nasa, neural network, drone, rocket, network."
+      "Found 19 advancement stories from 11 of 12 technology sources, grouped into 19 distinct developments.",
+      "Top list ratings: Notable 7, Emerging 3; stages: Research 5, Launch 3, Development 1, Approval 1.",
+      "Field mix: Chips & Hardware 5, AI & Computing 5, Robotics & Mobility 2, Energy & Climate 2, Space 2, Materials & Science 1, Health & Biotech 1.",
+      "Rising topics versus recent days: chip."
     ],
     "rising_terms": [
-      "nasa",
-      "neural network",
-      "drone",
-      "rocket",
-      "network"
+      "chip"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -317,7 +302,7 @@
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
       "Phys.org Technology": "ok (30 items)",
-      "NASA News": "ok (10 items)",
+      "NASA News": "FAILED - HTTP 429",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
       "The Register": "ok (50 items)"
@@ -325,55 +310,30 @@
     "items": [
       {
         "rank": 1,
-        "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+        "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
         "score": 7.5,
         "rating": "Notable",
-        "stage": "Launch",
+        "stage": "Research",
         "fields": [
-          "Energy & Climate",
-          "Space"
+          "Chips & Hardware",
+          "Robotics & Mobility"
         ],
         "sources": [
-          "ScienceDaily Technology"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-09T03:53:33+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Energy & Climate (solar); Space (rocket); progress signals: launch, discover; stage: Launch; rising versus recent days: rocket.",
-        "finding": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+        "latest_utc": "2026-12-10T20:00:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); Robotics & Mobility (manufactur); progress signals: world's first, first, develop, advance; stage: Research; rising versus recent days: chip.",
+        "finding": "The research group led by Dr. Inoue Shin-ichiro, director of the DUV ICT Device Laboratory at the Advanced ICT Research Institute of the National Institute of Information and Communications Technology (NICT), has successfully developed the world's first high-efficiency top-emitting deep-ultraviolet light-emitting...",
         "links": [
           {
-            "source": "ScienceDaily Technology",
-            "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+            "source": "Phys.org Technology",
+            "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
+            "url": "https://techxplore.com/news/2026-12-deep-ultraviolet-boosts-efficiency-emitting.html"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "Neural network connections can fall into patterns on their own during training",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Connectivity",
-          "Materials & Science"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-09T21:40:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (neural network); Connectivity (network); Materials & Science (physicist); progress signals: discover, develop; stage: Research; rising versus recent days: network, neural network.",
-        "finding": "Can artificial neural networks develop unexpected properties that go beyond what they learn from examples? LMU physicists have discovered structures that form spontaneously during training and uncovered the physical principles behind them.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Neural network connections can fall into patterns on their own during training",
-            "url": "https://techxplore.com/news/2026-12-neural-network-fall-patterns.html"
-          }
-        ]
-      },
-      {
-        "rank": 3,
         "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
         "score": 7.0,
         "rating": "Notable",
@@ -398,167 +358,191 @@
         ]
       },
       {
-        "rank": 4,
-        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-        "score": 6.0,
+        "rank": 3,
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "score": 6.5,
         "rating": "Notable",
         "stage": "Launch",
         "fields": [
           "AI & Computing",
-          "Connectivity",
-          "Robotics & Mobility"
+          "Chips & Hardware"
         ],
         "sources": [
-          "TechCrunch"
+          "The Verge"
         ],
-        "latest_utc": "2026-12-09T21:17:22+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai, neural network); Connectivity (network); Robotics & Mobility (robot); progress signals: launch; stage: Launch; rising versus recent days: network, neural network.",
-        "finding": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "latest_utc": "2026-12-10T21:59:56+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, chatbot, software); Chips & Hardware (display); progress signals: first, launch, release; stage: Launch.",
+        "finding": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based...",
         "links": [
           {
-            "source": "TechCrunch",
-            "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-            "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+            "source": "The Verge",
+            "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
           }
         ]
       },
       {
-        "rank": 5,
-        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "TechCrunch"
-        ],
-        "latest_utc": "2026-12-09T20:53:13+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (data center); progress signals: first, introduc; stage: Launch.",
-        "finding": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "links": [
-          {
-            "source": "TechCrunch",
-            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-            "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-09T19:47:42+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, rocket); progress signals: launch, successful; stage: Launch; rising versus recent days: nasa, rocket.",
-        "finding": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-            "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-        "score": 6.0,
+        "rank": 4,
+        "title": "3D-printed prototype uses organic waste to reduce air humidity",
+        "score": 6.5,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-09T19:46:11+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, orbit); progress signals: record, new; stage: Research; rising versus recent days: nasa.",
-        "finding": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-            "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-09T19:26:45+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: first, advance; stage: Research; rising versus recent days: nasa.",
-        "finding": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-            "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-09T18:14:54+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: release, new; stage: Launch; rising versus recent days: nasa.",
-        "finding": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-            "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "'Pop-up' technique transforms flat silicon wafers into complex 3D structures for optics and medicine",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Chips & Hardware",
-          "Health & Biotech",
+          "Energy & Climate",
           "Robotics & Mobility"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-08T19:36:03+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (semiconductor); Health & Biotech (medical device); Robotics & Mobility (manufactur); progress signals: develop, new; stage: Research.",
-        "finding": "Researchers at the University of Houston have developed a new semiconductor manufacturing technique that transforms flat silicon wafers into complex 3D structures—much like the pages of a pop-up book—potentially paving the way for smaller, more sophisticated electronic, optical and medical devices.",
+        "latest_utc": "2026-12-10T17:20:02+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (renewable, solar); Robotics & Mobility (3d print); progress signals: prototype, develop, new; stage: Research.",
+        "finding": "A prototype, made of a plastic structure coated with silica gel, stands out for its dehumidification capacity, its high cost efficiency and its contribution to the circular economy. The RATE (Research in Applied Thermal Engineering) research group at the University of Córdoba (UCO) has developed the prototype that...",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "'Pop-up' technique transforms flat silicon wafers into complex 3D structures for optics and medicine",
-            "url": "https://techxplore.com/news/2026-12-technique-flat-silicon-wafers-complex.html"
+            "title": "3D-printed prototype uses organic waste to reduce air humidity",
+            "url": "https://techxplore.com/news/2026-12-3d-prototype-air-humidity.html"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Energy & Climate",
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-09T03:53:33+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Energy & Climate (solar); Space (rocket); progress signals: launch, discover; stage: Launch.",
+        "finding": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Study reveals macroscopic size effect in terahertz plasmonic sensing chips",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-10T14:40:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); progress signals: demonstrat, develop; stage: Research; rising versus recent days: chip.",
+        "finding": "A research team led by Professor Qi Zhimei from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS) has developed indium antimonide (InSb) grating chips for terahertz surface plasmon resonance (THz-SPR) sensing and demonstrated a macroscopic size effect in these devices. Their...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Study reveals macroscopic size effect in terahertz plasmonic sensing chips",
+            "url": "https://techxplore.com/news/2026-12-reveals-macroscopic-size-effect-terahertz.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Astronomers discover the first known “disappearing planet”",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-10T12:52:44+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (orbit); progress signals: first, discover; stage: Research.",
+        "finding": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Astronomers discover the first known “disappearing planet”",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-10T07:29:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai); Chips & Hardware (chip, gpu); progress signals: more efficient; stage: Development; rising versus recent days: chip.",
+        "finding": "Meanwhile, VMware users aren’t rushing for on-prem AI",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+            "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-10T19:29:32+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: launch, new; stage: Launch.",
+        "finding": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "Google’s new Gemini transcription models are built right into the app",
+            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "The next big weight-loss drug is already raising unexpected safety questions",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Approval",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-10T04:49:17+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: approv; stage: Approval.",
+        "finding": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "The next big weight-loss drug is already raising unexpected safety questions",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
           }
         ]
       }
