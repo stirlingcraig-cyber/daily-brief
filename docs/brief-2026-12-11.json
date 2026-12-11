@@ -1,33 +1,33 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-11T02:00:37.246776+00:00",
+  "generated_utc": "2026-12-11T23:23:48.421682+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 480 items from 13 of 13 sources; 130 matched a perspective and were grouped into 124 distinct issues.",
-    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
-    "Perspective mix: Technical 8, Social 5, Cultural 3.",
-    "Rising topics versus recent days: vulnerabilit*, cyber*, conflict, hack*, phishing, journalis*, humanitarian, famine.",
-    "Most widely reported: \"Anthropic tries to block Claude AI from being used to crack security systems\" (2 sources)."
+    "Scanned 473 items from 13 of 13 sources; 118 matched a perspective and were grouped into 114 distinct issues.",
+    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 7, Cultural 2.",
+    "Rising topics versus recent days: cyber*, vulnerabilit*, hack*, ceasefire, phishing, asylum, speech, famine.",
+    "Most widely reported: \"Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia\" (2 sources)."
   ],
   "rising_terms": [
-    "vulnerabilit*",
     "cyber*",
-    "conflict",
+    "vulnerabilit*",
     "hack*",
+    "ceasefire",
     "phishing",
-    "journalis*",
-    "humanitarian",
+    "asylum",
+    "speech",
     "famine"
   ],
   "feed_status": {
-    "BBC World": "ok (36 items)",
+    "BBC World": "ok (27 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (144 items)",
+    "DW (Germany)": "ok (146 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -37,55 +37,55 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Sudan RSF chief says three and a half year war isn't his fault",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
-        "Social"
+        "Social",
+        "Technical"
       ],
       "sources": [
-        "France 24"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-10T21:46:58+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (war); severity wording: attack, war; rising versus recent days: journalis*.",
-      "finding": "In tonight's programme, the Nobel Peace Prize winner South-Africa's Navi Pillay slammed both the United States and Russia for their \"disgraceful\" attacks on the International Criminal Court as she accepted her award in Oslo. Also, in a rare interview with AP journalist Sam Mednick, RSF chief Mohammed Hamdan Dagalo...",
+      "latest_utc": "2026-12-11T22:48:21+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (unemployment); Technical (cyber); severity wording: attack, emergency, threat; rising versus recent days: cyber*.",
+      "finding": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a...",
       "links": [
         {
-          "source": "France 24",
-          "title": "Sudan RSF chief says three and a half year war isn't his fault",
-          "url": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault"
+          "source": "The Guardian World",
+          "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
-        "Social"
+        "Social",
+        "Technical"
       ],
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-10T16:23:31+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis, media); Social (war); severity wording: attack, war; rising versus recent days: journalis*.",
-      "finding": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper Novaya Gazeta, ⁠to 5 years and 10 months...",
+      "latest_utc": "2026-12-11T06:16:00+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, crime); Technical (ai, cyber, vulnerabilit); severity wording: attack, threat; rising versus recent days: cyber*, vulnerabilit*.",
+      "finding": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+          "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -97,12 +97,12 @@
         "UN News"
       ],
       "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, famine, human rights); Technical (infrastructure); severity wording: deadly, kill, attack, war; rising versus recent days: famine, humanitarian.",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, famine, human rights); Technical (infrastructure); severity wording: deadly, kill, attack, war; rising versus recent days: famine.",
       "finding": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six...",
       "links": [
         {
           "source": "UN News",
-          "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
         }
       ]
@@ -157,6 +157,30 @@
     },
     {
       "rank": 6,
+      "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-11T23:00:09+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (free speech, speech); Social (ceasefire, war); severity wording: war; rising versus recent days: ceasefire, speech.",
+      "finding": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "score": 7.0,
       "rating": "High",
@@ -180,83 +204,60 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "BBC Technology",
-        "BBC World"
-      ],
-      "latest_utc": "2026-12-09T13:08:04+00:00",
-      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (ai, cyber); severity wording: attack; rising versus recent days: cyber*.",
-      "finding": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "rank": 8,
-      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
+        "Al Jazeera",
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-11T01:44:45+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, hack); severity wording: attack, crisis; rising versus recent days: cyber*, hack*.",
-      "finding": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline The lieutenant general, Michelle McGuinness , earlier told reporters they were...",
+      "latest_utc": "2026-12-11T21:15:44+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, The Guardian World); perspectives: Social (strike); severity wording: kill, attack.",
+      "finding": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
       "links": [
         {
+          "source": "Al Jazeera",
+          "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+        },
+        {
           "source": "The Guardian World",
-          "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
-          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "DW (Germany)"
       ],
-      "latest_utc": "2026-12-10T23:56:09+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, hack, vulnerabilit); severity wording: attack, breach; rising versus recent days: cyber*, hack*, vulnerabilit*.",
-      "finding": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major...",
+      "latest_utc": "2026-12-11T21:22:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (ceasefire); severity wording: kill; rising versus recent days: ceasefire.",
+      "finding": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+          "source": "DW (Germany)",
+          "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -264,16 +265,16 @@
         "Technical"
       ],
       "sources": [
-        "Ars Technica"
+        "The Register"
       ],
-      "latest_utc": "2026-12-10T21:02:53+00:00",
-      "rationale": "Reported by 1 source (Ars Technica); perspectives: Technical (hack, vulnerabilit); severity wording: critical, exploit; rising versus recent days: hack*, vulnerabilit*.",
-      "finding": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "latest_utc": "2026-12-11T19:31:02+00:00",
+      "rationale": "Reported by 1 source (The Register); perspectives: Technical (vulnerabilit, zero-day); severity wording: critical, attack; rising versus recent days: vulnerabilit*.",
+      "finding": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
       "links": [
         {
-          "source": "Ars Technica",
-          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+          "source": "The Register",
+          "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
         }
       ]
     }
@@ -281,18 +282,14 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 22 advancement stories from 12 of 12 technology sources, grouped into 22 distinct developments.",
-      "Top list ratings: Notable 9, Emerging 1; stages: Research 7, Launch 2, Approval 1.",
-      "Field mix: Chips & Hardware 4, Robotics & Mobility 4, Space 4, AI & Computing 3, Energy & Climate 2, Materials & Science 2, Health & Biotech 1.",
-      "Rising topics versus recent days: chip, manufactur*, rocket, nasa, display, aircraft."
+      "Found 23 advancement stories from 12 of 12 technology sources, grouped into 23 distinct developments.",
+      "Top list ratings: Notable 7, Emerging 3; stages: Research 7, Launch 1, Development 1, Approval 1.",
+      "Field mix: AI & Computing 4, Energy & Climate 3, Health & Biotech 2, Chips & Hardware 1, Robotics & Mobility 1, Materials & Science 1, Space 1.",
+      "Rising topics versus recent days: drug, battery."
     ],
     "rising_terms": [
-      "chip",
-      "manufactur*",
-      "rocket",
-      "nasa",
-      "display",
-      "aircraft"
+      "drug",
+      "battery"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -311,32 +308,31 @@
     "items": [
       {
         "rank": 1,
-        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "score": 7.5,
+        "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+        "score": 7.0,
         "rating": "Notable",
         "stage": "Launch",
         "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
+          "Energy & Climate"
         ],
         "sources": [
-          "The Verge"
+          "IEEE Spectrum"
         ],
-        "latest_utc": "2026-12-10T21:59:56+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, chatbot, software); Chips & Hardware (display); progress signals: first, launch, release; stage: Launch; rising versus recent days: display.",
-        "finding": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based...",
+        "latest_utc": "2026-12-11T19:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery, grid, renewable); progress signals: first, launch, demonstrat, announce; stage: Launch; rising versus recent days: battery.",
+        "finding": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved...",
         "links": [
           {
-            "source": "The Verge",
-            "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+            "source": "IEEE Spectrum",
+            "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+            "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria"
           }
         ]
       },
       {
         "rank": 2,
         "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
-        "score": 7.5,
+        "score": 6.5,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
@@ -347,7 +343,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-10T20:00:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); Robotics & Mobility (manufactur); progress signals: world's first, first, develop, advance; stage: Research; rising versus recent days: chip, manufactur*.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); Robotics & Mobility (manufactur); progress signals: world's first, first, develop, advance; stage: Research.",
         "finding": "The research group led by Dr. Inoue Shin-ichiro, director of the DUV ICT Device Laboratory at the Advanced ICT Research Institute of the National Institute of Information and Communications Technology (NICT), has successfully developed the world's first high-efficiency top-emitting deep-ultraviolet light-emitting...",
         "links": [
           {
@@ -359,151 +355,98 @@
       },
       {
         "rank": 3,
-        "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-        "score": 7.5,
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "score": 6.0,
         "rating": "Notable",
-        "stage": "Research",
+        "stage": "Development",
         "fields": [
-          "Robotics & Mobility",
-          "Space"
+          "AI & Computing"
         ],
         "sources": [
-          "NASA News"
+          "The Verge"
         ],
-        "latest_utc": "2026-12-10T14:40:16+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Robotics & Mobility (aircraft, manufactur); Space (nasa); progress signals: demonstrat, milestone, faster, advance; stage: Research; rising versus recent days: aircraft, manufactur*, nasa.",
-        "finding": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review...",
+        "latest_utc": "2026-12-11T19:00:00+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: first, more efficient, new; stage: Development.",
+        "finding": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The...",
         "links": [
           {
-            "source": "NASA News",
-            "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-            "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/"
+            "source": "The Verge",
+            "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
           }
         ]
       },
       {
         "rank": 4,
-        "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-        "score": 7.5,
+        "title": "Three-minute test reveals battery cell health",
+        "score": 6.0,
         "rating": "Notable",
-        "stage": "Launch",
+        "stage": "Research",
         "fields": [
-          "Energy & Climate",
-          "Space"
+          "Energy & Climate"
         ],
         "sources": [
-          "ScienceDaily Technology"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-09T03:53:33+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Energy & Climate (solar); Space (rocket); progress signals: launch, discover; stage: Launch; rising versus recent days: rocket.",
-        "finding": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+        "latest_utc": "2026-12-11T16:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (batteries, battery); progress signals: record, develop; stage: Research; rising versus recent days: battery.",
+        "finding": "Researchers at Chalmers University of Technology in Sweden have developed a rapid test to estimate how much capacity a used battery cell has lost. With a few short electrical pulses, the cell's remaining capacity can be estimated in just three minutes, without needing any record of its previous use. The method could...",
         "links": [
           {
-            "source": "ScienceDaily Technology",
-            "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+            "source": "Phys.org Technology",
+            "title": "Three-minute test reveals battery cell health",
+            "url": "https://techxplore.com/news/2026-12-minute-reveals-battery-cell-health.html"
           }
         ]
       },
       {
         "rank": 5,
-        "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-        "score": 7.0,
+        "title": "AI beats humans at creative writing but has one surprising weakness",
+        "score": 6.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
-          "AI & Computing",
-          "Chips & Hardware",
-          "Materials & Science"
+          "AI & Computing"
         ],
         "sources": [
           "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-09T02:50:20+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (memory); Materials & Science (laser); progress signals: discover, achieve; stage: Research.",
-        "finding": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of...",
+        "latest_utc": "2026-12-11T12:54:29+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); progress signals: discover, achieve; stage: Research.",
+        "finding": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
         "links": [
           {
             "source": "ScienceDaily Technology",
-            "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+            "title": "AI beats humans at creative writing but has one surprising weakness",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
           }
         ]
       },
       {
         "rank": 6,
-        "title": "3D-printed prototype uses organic waste to reduce air humidity",
-        "score": 6.5,
+        "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+        "score": 6.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
-          "Energy & Climate",
-          "Robotics & Mobility"
+          "Materials & Science"
         ],
         "sources": [
-          "Phys.org Technology"
+          "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-10T17:20:02+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (renewable, solar); Robotics & Mobility (3d print); progress signals: prototype, develop, new; stage: Research.",
-        "finding": "A prototype, made of a plastic structure coated with silica gel, stands out for its dehumidification capacity, its high cost efficiency and its contribution to the circular economy. The RATE (Research in Applied Thermal Engineering) research group at the University of Córdoba (UCO) has developed the prototype that...",
+        "latest_utc": "2026-12-11T11:50:52+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, discover, new, advance; stage: Research.",
+        "finding": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips.",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "3D-printed prototype uses organic waste to reduce air humidity",
-            "url": "https://techxplore.com/news/2026-12-3d-prototype-air-humidity.html"
+            "source": "ScienceDaily Technology",
+            "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
           }
         ]
       },
       {
         "rank": 7,
-        "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Materials & Science",
-          "Robotics & Mobility",
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-10T16:30:00+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Materials & Science (material); Robotics & Mobility (manufactur); Space (mars, moon, nasa); progress signals: new, advance; stage: Research; rising versus recent days: manufactur*, nasa.",
-        "finding": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-            "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Study reveals macroscopic size effect in terahertz plasmonic sensing chips",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-10T14:40:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); progress signals: demonstrat, develop; stage: Research; rising versus recent days: chip.",
-        "finding": "A research team led by Professor Qi Zhimei from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS) has developed indium antimonide (InSb) grating chips for terahertz surface plasmon resonance (THz-SPR) sensing and demonstrated a macroscopic size effect in these devices. Their...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Study reveals macroscopic size effect in terahertz plasmonic sensing chips",
-            "url": "https://techxplore.com/news/2026-12-reveals-macroscopic-size-effect-terahertz.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
         "title": "Astronomers discover the first known “disappearing planet”",
         "score": 6.0,
         "rating": "Notable",
@@ -526,9 +469,33 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 8,
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-11T16:05:06+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: clearance; stage: Research; rising versus recent days: drug.",
+        "finding": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+            "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
         "title": "The next big weight-loss drug is already raising unexpected safety questions",
-        "score": 4.5,
+        "score": 5.5,
         "rating": "Emerging",
         "stage": "Approval",
         "fields": [
@@ -539,13 +506,36 @@
           "ScienceDaily Technology"
         ],
         "latest_utc": "2026-12-10T04:49:17+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: approv; stage: Approval.",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: approv; stage: Approval; rising versus recent days: drug.",
         "finding": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern...",
         "links": [
           {
             "source": "ScienceDaily Technology",
             "title": "The next big weight-loss drug is already raising unexpected safety questions",
             "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-11T19:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); progress signals: demonstrat, new; stage: Research.",
+        "finding": "Insights from the field of photovoltaics regarding charge-selective contacts are broadening the options for next-generation photoelectrodes. This is demonstrated by a new study from HZB.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
+            "url": "https://techxplore.com/news/2026-12-solar-cells-loosen-powered-electrodes.html"
           }
         ]
       }
