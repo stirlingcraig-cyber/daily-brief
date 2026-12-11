@@ -1,23 +1,23 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-10T22:34:30.644700+00:00",
+  "generated_utc": "2026-12-11T02:00:37.246776+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 483 items from 13 of 13 sources; 131 matched a perspective and were grouped into 127 distinct issues.",
-    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
-    "Perspective mix: Technical 7, Social 5, Cultural 3.",
-    "Rising topics versus recent days: vulnerabilit*, cyber*, conflict, phishing, hack*, inflation, journalis*, surveillance.",
+    "Scanned 480 items from 13 of 13 sources; 130 matched a perspective and were grouped into 124 distinct issues.",
+    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 8, Social 5, Cultural 3.",
+    "Rising topics versus recent days: vulnerabilit*, cyber*, conflict, hack*, phishing, journalis*, humanitarian, famine.",
     "Most widely reported: \"Anthropic tries to block Claude AI from being used to crack security systems\" (2 sources)."
   ],
   "rising_terms": [
     "vulnerabilit*",
     "cyber*",
     "conflict",
-    "phishing",
     "hack*",
-    "inflation",
+    "phishing",
     "journalis*",
-    "surveillance"
+    "humanitarian",
+    "famine"
   ],
   "feed_status": {
     "BBC World": "ok (36 items)",
@@ -27,7 +27,7 @@
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (147 items)",
+    "DW (Germany)": "ok (144 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -85,6 +85,30 @@
     },
     {
       "rank": 3,
+      "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, famine, human rights); Technical (infrastructure); severity wording: deadly, kill, attack, war; rising versus recent days: famine, humanitarian.",
+      "finding": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six...",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
       "score": 8.0,
       "rating": "High",
@@ -108,7 +132,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
       "score": 8.0,
       "rating": "High",
@@ -132,7 +156,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "score": 7.0,
       "rating": "High",
@@ -156,7 +180,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
       "score": 6.5,
       "rating": "Elevated",
@@ -185,7 +209,53 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-11T01:44:45+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, hack); severity wording: attack, crisis; rising versus recent days: cyber*, hack*.",
+      "finding": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline The lieutenant general, Michelle McGuinness , earlier told reporters they were...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-10T23:56:09+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, hack, vulnerabilit); severity wording: attack, breach; rising versus recent days: cyber*, hack*, vulnerabilit*.",
+      "finding": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "score": 6.5,
       "rating": "Elevated",
@@ -206,92 +276,23 @@
           "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
         }
       ]
-    },
-    {
-      "rank": 8,
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-10T12:00:27+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, war); severity wording: war, exploit, shortage; rising versus recent days: conflict.",
-      "finding": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-          "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (ai, cyber, vulnerabilit); severity wording: attack, exploit, threat; rising versus recent days: cyber*, vulnerabilit*.",
-      "finding": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Systerel S2OPC",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, phishing, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Systerel S2OPC",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 19 advancement stories from 11 of 12 technology sources, grouped into 19 distinct developments.",
-      "Top list ratings: Notable 7, Emerging 3; stages: Research 5, Launch 3, Development 1, Approval 1.",
-      "Field mix: Chips & Hardware 5, AI & Computing 5, Robotics & Mobility 2, Energy & Climate 2, Space 2, Materials & Science 1, Health & Biotech 1.",
-      "Rising topics versus recent days: chip."
+      "Found 22 advancement stories from 12 of 12 technology sources, grouped into 22 distinct developments.",
+      "Top list ratings: Notable 9, Emerging 1; stages: Research 7, Launch 2, Approval 1.",
+      "Field mix: Chips & Hardware 4, Robotics & Mobility 4, Space 4, AI & Computing 3, Energy & Climate 2, Materials & Science 2, Health & Biotech 1.",
+      "Rising topics versus recent days: chip, manufactur*, rocket, nasa, display, aircraft."
     ],
     "rising_terms": [
-      "chip"
+      "chip",
+      "manufactur*",
+      "rocket",
+      "nasa",
+      "display",
+      "aircraft"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -302,7 +303,7 @@
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
       "Phys.org Technology": "ok (30 items)",
-      "NASA News": "FAILED - HTTP 429",
+      "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
       "The Register": "ok (50 items)"
@@ -310,6 +311,30 @@
     "items": [
       {
         "rank": 1,
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-10T21:59:56+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, chatbot, software); Chips & Hardware (display); progress signals: first, launch, release; stage: Launch; rising versus recent days: display.",
+        "finding": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
         "score": 7.5,
         "rating": "Notable",
@@ -322,7 +347,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-10T20:00:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); Robotics & Mobility (manufactur); progress signals: world's first, first, develop, advance; stage: Research; rising versus recent days: chip.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); Robotics & Mobility (manufactur); progress signals: world's first, first, develop, advance; stage: Research; rising versus recent days: chip, manufactur*.",
         "finding": "The research group led by Dr. Inoue Shin-ichiro, director of the DUV ICT Device Laboratory at the Advanced ICT Research Institute of the National Institute of Information and Communications Technology (NICT), has successfully developed the world's first high-efficiency top-emitting deep-ultraviolet light-emitting...",
         "links": [
           {
@@ -333,7 +358,55 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Robotics & Mobility",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-10T14:40:16+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Robotics & Mobility (aircraft, manufactur); Space (nasa); progress signals: demonstrat, milestone, faster, advance; stage: Research; rising versus recent days: aircraft, manufactur*, nasa.",
+        "finding": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+            "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Energy & Climate",
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-09T03:53:33+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Energy & Climate (solar); Space (rocket); progress signals: launch, discover; stage: Launch; rising versus recent days: rocket.",
+        "finding": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+          }
+        ]
+      },
+      {
+        "rank": 5,
         "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
         "score": 7.0,
         "rating": "Notable",
@@ -358,31 +431,7 @@
         ]
       },
       {
-        "rank": 3,
-        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "The Verge"
-        ],
-        "latest_utc": "2026-12-10T21:59:56+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, chatbot, software); Chips & Hardware (display); progress signals: first, launch, release; stage: Launch.",
-        "finding": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based...",
-        "links": [
-          {
-            "source": "The Verge",
-            "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-            "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-          }
-        ]
-      },
-      {
-        "rank": 4,
+        "rank": 6,
         "title": "3D-printed prototype uses organic waste to reduce air humidity",
         "score": 6.5,
         "rating": "Notable",
@@ -406,31 +455,32 @@
         ]
       },
       {
-        "rank": 5,
-        "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-        "score": 6.5,
+        "rank": 7,
+        "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+        "score": 6.0,
         "rating": "Notable",
-        "stage": "Launch",
+        "stage": "Research",
         "fields": [
-          "Energy & Climate",
+          "Materials & Science",
+          "Robotics & Mobility",
           "Space"
         ],
         "sources": [
-          "ScienceDaily Technology"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-09T03:53:33+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Energy & Climate (solar); Space (rocket); progress signals: launch, discover; stage: Launch.",
-        "finding": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+        "latest_utc": "2026-12-10T16:30:00+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Materials & Science (material); Robotics & Mobility (manufactur); Space (mars, moon, nasa); progress signals: new, advance; stage: Research; rising versus recent days: manufactur*, nasa.",
+        "finding": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere...",
         "links": [
           {
-            "source": "ScienceDaily Technology",
-            "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+            "source": "NASA News",
+            "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+            "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
           }
         ]
       },
       {
-        "rank": 6,
+        "rank": 8,
         "title": "Study reveals macroscopic size effect in terahertz plasmonic sensing chips",
         "score": 6.0,
         "rating": "Notable",
@@ -453,7 +503,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 9,
         "title": "Astronomers discover the first known “disappearing planet”",
         "score": 6.0,
         "rating": "Notable",
@@ -472,53 +522,6 @@
             "source": "ScienceDaily Technology",
             "title": "Astronomers discover the first known “disappearing planet”",
             "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "The Register"
-        ],
-        "latest_utc": "2026-12-10T07:29:00+00:00",
-        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai); Chips & Hardware (chip, gpu); progress signals: more efficient; stage: Development; rising versus recent days: chip.",
-        "finding": "Meanwhile, VMware users aren’t rushing for on-prem AI",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
-            "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Google’s new Gemini transcription models are built right into the app",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "The Verge"
-        ],
-        "latest_utc": "2026-12-10T19:29:32+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: launch, new; stage: Launch.",
-        "finding": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google...",
-        "links": [
-          {
-            "source": "The Verge",
-            "title": "Google’s new Gemini transcription models are built right into the app",
-            "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
           }
         ]
       },
