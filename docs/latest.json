@@ -1,12 +1,12 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-11T23:23:48.421682+00:00",
+  "generated_utc": "2026-12-12T01:55:14.664558+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 473 items from 13 of 13 sources; 118 matched a perspective and were grouped into 114 distinct issues.",
-    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
-    "Perspective mix: Social 8, Technical 7, Cultural 2.",
-    "Rising topics versus recent days: cyber*, vulnerabilit*, hack*, ceasefire, phishing, asylum, speech, famine.",
+    "Scanned 471 items from 13 of 13 sources; 115 matched a perspective and were grouped into 112 distinct issues.",
+    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
+    "Perspective mix: Social 7, Technical 7, Cultural 2.",
+    "Rising topics versus recent days: cyber*, vulnerabilit*, hack*, ceasefire, asylum, speech, famine.",
     "Most widely reported: \"Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia\" (2 sources)."
   ],
   "rising_terms": [
@@ -14,7 +14,6 @@
     "vulnerabilit*",
     "hack*",
     "ceasefire",
-    "phishing",
     "asylum",
     "speech",
     "famine"
@@ -27,7 +26,7 @@
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (146 items)",
+    "DW (Germany)": "ok (144 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -37,30 +36,6 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-11T22:48:21+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (unemployment); Technical (cyber); severity wording: attack, emergency, threat; rising versus recent days: cyber*.",
-      "finding": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
       "score": 8.0,
       "rating": "High",
@@ -84,7 +59,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
       "score": 8.0,
       "rating": "High",
@@ -108,7 +83,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
       "score": 8.0,
       "rating": "High",
@@ -121,7 +96,7 @@
         "CISA Advisories (US Gov)"
       ],
       "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, emergency; rising versus recent days: cyber*, phishing, public health, vulnerabilit*.",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, emergency; rising versus recent days: cyber*, vulnerabilit*.",
       "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1...",
       "links": [
         {
@@ -132,7 +107,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
       "score": 8.0,
       "rating": "High",
@@ -145,7 +120,7 @@
         "CISA Advisories (US Gov)"
       ],
       "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, phishing, public health, vulnerabilit*.",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, vulnerabilit*.",
       "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max <=5.9.0, >=5.0.0|<=5.9.0...",
       "links": [
         {
@@ -156,8 +131,8 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+      "rank": 5,
+      "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
@@ -168,19 +143,19 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-11T23:00:09+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (free speech, speech); Social (ceasefire, war); severity wording: war; rising versus recent days: ceasefire, speech.",
-      "finding": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over...",
+      "latest_utc": "2026-12-12T01:46:18+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (free speech, speech); Social (war); severity wording: war; rising versus recent days: speech.",
+      "finding": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+          "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "score": 7.0,
       "rating": "High",
@@ -204,7 +179,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
       "score": 6.5,
       "rating": "Elevated",
@@ -233,7 +208,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
       "score": 6.5,
       "rating": "Elevated",
@@ -256,7 +231,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
       "score": 6.5,
       "rating": "Elevated",
@@ -277,18 +252,40 @@
           "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-11T13:08:44+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, cyber, hack); severity wording: attack, concern; rising versus recent days: cyber*, hack*.",
+      "finding": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+        }
+      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 23 advancement stories from 12 of 12 technology sources, grouped into 23 distinct developments.",
-      "Top list ratings: Notable 7, Emerging 3; stages: Research 7, Launch 1, Development 1, Approval 1.",
-      "Field mix: AI & Computing 4, Energy & Climate 3, Health & Biotech 2, Chips & Hardware 1, Robotics & Mobility 1, Materials & Science 1, Space 1.",
-      "Rising topics versus recent days: drug, battery."
+      "Found 22 advancement stories from 12 of 12 technology sources, grouped into 22 distinct developments.",
+      "Top list ratings: Notable 7, Emerging 3; stages: Research 7, Launch 2, Development 1.",
+      "Field mix: AI & Computing 4, Energy & Climate 3, Chips & Hardware 1, Robotics & Mobility 1, Materials & Science 1, Space 1, Health & Biotech 1.",
+      "Rising topics versus recent days: battery."
     ],
     "rising_terms": [
-      "drug",
       "battery"
     ],
     "feed_status": {
@@ -470,54 +467,6 @@
       },
       {
         "rank": 8,
-        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Health & Biotech"
-        ],
-        "sources": [
-          "TechCrunch"
-        ],
-        "latest_utc": "2026-12-11T16:05:06+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: clearance; stage: Research; rising versus recent days: drug.",
-        "finding": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-        "links": [
-          {
-            "source": "TechCrunch",
-            "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-            "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "The next big weight-loss drug is already raising unexpected safety questions",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Approval",
-        "fields": [
-          "AI & Computing",
-          "Health & Biotech"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-10T04:49:17+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: approv; stage: Approval; rising versus recent days: drug.",
-        "finding": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern...",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "The next big weight-loss drug is already raising unexpected safety questions",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm"
-          }
-        ]
-      },
-      {
-        "rank": 10,
         "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
         "score": 5.0,
         "rating": "Emerging",
@@ -536,6 +485,53 @@
             "source": "Phys.org Technology",
             "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
             "url": "https://techxplore.com/news/2026-12-solar-cells-loosen-powered-electrodes.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-11T16:00:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai, software); progress signals: release, faster; stage: Launch.",
+        "finding": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-11T16:05:06+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: clearance; stage: Research.",
+        "finding": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+            "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
           }
         ]
       }

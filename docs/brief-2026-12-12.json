@@ -1,0 +1,540 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-12T01:55:14.664558+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 471 items from 13 of 13 sources; 115 matched a perspective and were grouped into 112 distinct issues.",
+    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
+    "Perspective mix: Social 7, Technical 7, Cultural 2.",
+    "Rising topics versus recent days: cyber*, vulnerabilit*, hack*, ceasefire, asylum, speech, famine.",
+    "Most widely reported: \"Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia\" (2 sources)."
+  ],
+  "rising_terms": [
+    "cyber*",
+    "vulnerabilit*",
+    "hack*",
+    "ceasefire",
+    "asylum",
+    "speech",
+    "famine"
+  ],
+  "feed_status": {
+    "BBC World": "ok (27 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (144 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-11T06:16:00+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, crime); Technical (ai, cyber, vulnerabilit); severity wording: attack, threat; rising versus recent days: cyber*, vulnerabilit*.",
+      "finding": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, famine, human rights); Technical (infrastructure); severity wording: deadly, kill, attack, war; rising versus recent days: famine.",
+      "finding": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six...",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, emergency; rising versus recent days: cyber*, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-10T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max <=5.9.0, >=5.0.0|<=5.9.0...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T01:46:18+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (free speech, speech); Social (war); severity wording: war; rising versus recent days: speech.",
+      "finding": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology"
+      ],
+      "latest_utc": "2026-12-10T13:26:22+00:00",
+      "rationale": "Reported by 1 source (BBC Technology); perspectives: Cultural (identity); Technical (cyber); severity wording: attack; rising versus recent days: cyber*.",
+      "finding": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-11T21:15:44+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, The Guardian World); perspectives: Social (strike); severity wording: kill, attack.",
+      "finding": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-11T21:22:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (ceasefire); severity wording: kill; rising versus recent days: ceasefire.",
+      "finding": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Register"
+      ],
+      "latest_utc": "2026-12-11T19:31:02+00:00",
+      "rationale": "Reported by 1 source (The Register); perspectives: Technical (vulnerabilit, zero-day); severity wording: critical, attack; rising versus recent days: vulnerabilit*.",
+      "finding": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+      "links": [
+        {
+          "source": "The Register",
+          "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-11T13:08:44+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, cyber, hack); severity wording: attack, concern; rising versus recent days: cyber*, hack*.",
+      "finding": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 22 advancement stories from 12 of 12 technology sources, grouped into 22 distinct developments.",
+      "Top list ratings: Notable 7, Emerging 3; stages: Research 7, Launch 2, Development 1.",
+      "Field mix: AI & Computing 4, Energy & Climate 3, Chips & Hardware 1, Robotics & Mobility 1, Materials & Science 1, Space 1, Health & Biotech 1.",
+      "Rising topics versus recent days: battery."
+    ],
+    "rising_terms": [
+      "battery"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-11T19:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery, grid, renewable); progress signals: first, launch, demonstrat, announce; stage: Launch; rising versus recent days: battery.",
+        "finding": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+            "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-10T20:00:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); Robotics & Mobility (manufactur); progress signals: world's first, first, develop, advance; stage: Research.",
+        "finding": "The research group led by Dr. Inoue Shin-ichiro, director of the DUV ICT Device Laboratory at the Advanced ICT Research Institute of the National Institute of Information and Communications Technology (NICT), has successfully developed the world's first high-efficiency top-emitting deep-ultraviolet light-emitting...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
+            "url": "https://techxplore.com/news/2026-12-deep-ultraviolet-boosts-efficiency-emitting.html"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-11T19:00:00+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: first, more efficient, new; stage: Development.",
+        "finding": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Three-minute test reveals battery cell health",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-11T16:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (batteries, battery); progress signals: record, develop; stage: Research; rising versus recent days: battery.",
+        "finding": "Researchers at Chalmers University of Technology in Sweden have developed a rapid test to estimate how much capacity a used battery cell has lost. With a few short electrical pulses, the cell's remaining capacity can be estimated in just three minutes, without needing any record of its previous use. The method could...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Three-minute test reveals battery cell health",
+            "url": "https://techxplore.com/news/2026-12-minute-reveals-battery-cell-health.html"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "AI beats humans at creative writing but has one surprising weakness",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-11T12:54:29+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); progress signals: discover, achieve; stage: Research.",
+        "finding": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "AI beats humans at creative writing but has one surprising weakness",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-11T11:50:52+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, discover, new, advance; stage: Research.",
+        "finding": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Astronomers discover the first known “disappearing planet”",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-10T12:52:44+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (orbit); progress signals: first, discover; stage: Research.",
+        "finding": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Astronomers discover the first known “disappearing planet”",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-11T19:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); progress signals: demonstrat, new; stage: Research.",
+        "finding": "Insights from the field of photovoltaics regarding charge-selective contacts are broadening the options for next-generation photoelectrodes. This is demonstrated by a new study from HZB.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
+            "url": "https://techxplore.com/news/2026-12-solar-cells-loosen-powered-electrodes.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-11T16:00:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai, software); progress signals: release, faster; stage: Launch.",
+        "finding": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-11T16:05:06+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: clearance; stage: Research.",
+        "finding": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+            "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+          }
+        ]
+      }
+    ]
+  }
+}
