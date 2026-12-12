@@ -1,32 +1,28 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-12T01:55:14.664558+00:00",
+  "generated_utc": "2026-12-12T22:04:40.582543+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 471 items from 13 of 13 sources; 115 matched a perspective and were grouped into 112 distinct issues.",
-    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
-    "Perspective mix: Social 7, Technical 7, Cultural 2.",
-    "Rising topics versus recent days: cyber*, vulnerabilit*, hack*, ceasefire, asylum, speech, famine.",
-    "Most widely reported: \"Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia\" (2 sources)."
+    "Scanned 475 items from 13 of 13 sources; 79 matched a perspective and were grouped into 75 distinct issues.",
+    "Top list ratings: High 2, Elevated 8 (9 threats, 1 watch items).",
+    "Perspective mix: Social 9, Technical 4, Cultural 1.",
+    "Rising topics versus recent days: migra*, ceasefire, inequality.",
+    "Most widely reported: \"Gaza baby saved by C-section after Israeli airstrike kills mother\" (3 sources)."
   ],
   "rising_terms": [
-    "cyber*",
-    "vulnerabilit*",
-    "hack*",
+    "migra*",
     "ceasefire",
-    "asylum",
-    "speech",
-    "famine"
+    "inequality"
   ],
   "feed_status": {
-    "BBC World": "ok (27 items)",
+    "BBC World": "ok (30 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (144 items)",
+    "DW (Germany)": "ok (145 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -36,8 +32,43 @@
   "issues": [
     {
       "rank": 1,
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "France 24",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T16:35:24+00:00",
+      "rationale": "Reported by 3 sources (BBC World, France 24, The Guardian World); perspectives: Social (strike); severity wording: kill, attack, emergency.",
+      "finding": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+        },
+        {
+          "source": "France 24",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+        },
+        {
+          "source": "BBC World",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-      "score": 8.0,
+      "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
@@ -48,7 +79,7 @@
         "The Guardian World"
       ],
       "latest_utc": "2026-12-11T06:16:00+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, crime); Technical (ai, cyber, vulnerabilit); severity wording: attack, threat; rising versus recent days: cyber*, vulnerabilit*.",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, crime); Technical (ai, cyber, vulnerabilit); severity wording: attack, threat.",
       "finding": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested...",
       "links": [
         {
@@ -59,156 +90,42 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "UN News"
-      ],
-      "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (displace, famine, human rights); Technical (infrastructure); severity wording: deadly, kill, attack, war; rising versus recent days: famine.",
-      "finding": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six...",
-      "links": [
-        {
-          "source": "UN News",
-          "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
-        }
-      ]
-    },
-    {
       "rank": 3,
-      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-      "score": 8.0,
-      "rating": "High",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Social",
         "Technical"
       ],
       "sources": [
-        "CISA Advisories (US Gov)"
+        "BBC Technology",
+        "BBC World",
+        "DW (Germany)"
       ],
-      "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, emergency; rising versus recent days: cyber*, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1...",
+      "latest_utc": "2026-12-12T11:14:55+00:00",
+      "rationale": "Reported by 3 sources (BBC Technology, BBC World, DW (Germany)); perspectives: Technical (cyber, data breach); severity wording: breach.",
+      "finding": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
       "links": [
         {
-          "source": "CISA Advisories (US Gov)",
-          "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+          "source": "BBC World",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+          "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-10T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max <=5.9.0, >=5.0.0|<=5.9.0...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-12T01:46:18+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (free speech, speech); Social (war); severity wording: war; rising versus recent days: speech.",
-      "finding": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "BBC Technology"
-      ],
-      "latest_utc": "2026-12-10T13:26:22+00:00",
-      "rationale": "Reported by 1 source (BBC Technology); perspectives: Cultural (identity); Technical (cyber); severity wording: attack; rising versus recent days: cyber*.",
-      "finding": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-      "links": [
-        {
-          "source": "BBC Technology",
-          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera",
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-11T21:15:44+00:00",
-      "rationale": "Reported by 2 sources (Al Jazeera, The Guardian World); perspectives: Social (strike); severity wording: kill, attack.",
-      "finding": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
-        }
-      ]
-    },
-    {
-      "rank": 8,
       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
       "score": 6.5,
       "rating": "Elevated",
@@ -221,7 +138,7 @@
       ],
       "latest_utc": "2026-12-11T21:22:00+00:00",
       "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (ceasefire); severity wording: kill; rising versus recent days: ceasefire.",
-      "finding": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.",
+      "finding": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel.",
       "links": [
         {
           "source": "DW (Germany)",
@@ -231,48 +148,143 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "rank": 5,
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "The Register"
+        "UN News"
       ],
-      "latest_utc": "2026-12-11T19:31:02+00:00",
-      "rationale": "Reported by 1 source (The Register); perspectives: Technical (vulnerabilit, zero-day); severity wording: critical, attack; rising versus recent days: vulnerabilit*.",
-      "finding": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+      "latest_utc": "2026-12-11T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (human rights, humanitarian, inequality); severity wording: attack, escalat; rising versus recent days: inequality.",
+      "finding": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
       "links": [
         {
-          "source": "The Register",
-          "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+          "source": "UN News",
+          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
         }
       ]
     },
     {
-      "rank": 10,
-      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-      "score": 6.5,
+      "rank": 6,
+      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+      "score": 6.0,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
+        "Social",
         "Technical"
       ],
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-11T13:08:44+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, cyber, hack); severity wording: attack, concern; rising versus recent days: cyber*, hack*.",
-      "finding": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese...",
+      "latest_utc": "2026-12-12T21:48:48+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); Technical (ai); severity wording: war.",
+      "finding": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a l ack of concrete trade deals and the prospect of a...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+          "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Watch",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T19:12:24+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (inequality); Technical (ai, artificial intelligence); severity wording: warning; rising versus recent days: inequality.",
+      "finding": "In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism JD Vance is expected to call on corporate executives Saturday to ensure workers benefit financially from advances in artificial intelligence ( AI ), warning that widening economic inequality could trigger a...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T19:00:44+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (education); severity wording: breach.",
+      "finding": "Howe’s employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+          "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-12T21:59:37+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike); severity wording: deadly, attack.",
+      "finding": "Yemen's Houthis said Saturday that they had carried out several strikes on Saudi Arabia, targeting the capital Riyadh, the port of Jeddah, and a Saudi pipeline. Yemeni authorities reported four deaths in an attack from the Iran-backed group on coastguards in Aden, in the south of the country.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-12T20:45:50+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike, war); severity wording: kill, war, escalat.",
+      "finding": "US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian strikes on civilian buses killed 25 people. Trump said he urged Ukrainian President Volodymyr Zelensky to travel to Moscow for peace negociations in a tense...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
         }
       ]
     }
@@ -280,9 +292,9 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 22 advancement stories from 12 of 12 technology sources, grouped into 22 distinct developments.",
-      "Top list ratings: Notable 7, Emerging 3; stages: Research 7, Launch 2, Development 1.",
-      "Field mix: AI & Computing 4, Energy & Climate 3, Chips & Hardware 1, Robotics & Mobility 1, Materials & Science 1, Space 1, Health & Biotech 1.",
+      "Found 20 advancement stories from 12 of 12 technology sources, grouped into 20 distinct developments.",
+      "Top list ratings: Notable 6, Emerging 4; stages: Research 5, Launch 4, Development 1.",
+      "Field mix: Energy & Climate 3, AI & Computing 3, Materials & Science 2, Health & Biotech 1, Chips & Hardware 1, Space 1, Robotics & Mobility 1.",
       "Rising topics versus recent days: battery."
     ],
     "rising_terms": [
@@ -328,48 +340,47 @@
       },
       {
         "rank": 2,
-        "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
-        "score": 6.5,
+        "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+        "score": 6.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
-          "Chips & Hardware",
-          "Robotics & Mobility"
+          "Materials & Science"
         ],
         "sources": [
-          "Phys.org Technology"
+          "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-10T20:00:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip); Robotics & Mobility (manufactur); progress signals: world's first, first, develop, advance; stage: Research.",
-        "finding": "The research group led by Dr. Inoue Shin-ichiro, director of the DUV ICT Device Laboratory at the Advanced ICT Research Institute of the National Institute of Information and Communications Technology (NICT), has successfully developed the world's first high-efficiency top-emitting deep-ultraviolet light-emitting...",
+        "latest_utc": "2026-12-12T13:22:11+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, discover, new, advance; stage: Research.",
+        "finding": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for everything from spacesuits to...",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Deep-ultraviolet LED boosts efficiency with a top-emitting design",
-            "url": "https://techxplore.com/news/2026-12-deep-ultraviolet-boosts-efficiency-emitting.html"
+            "source": "ScienceDaily Technology",
+            "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "title": "OpenAI launches new model amid growing calls to slow AI race",
         "score": 6.0,
         "rating": "Notable",
-        "stage": "Development",
+        "stage": "Launch",
         "fields": [
           "AI & Computing"
         ],
         "sources": [
-          "The Verge"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-11T19:00:00+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: first, more efficient, new; stage: Development.",
-        "finding": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The...",
+        "latest_utc": "2026-12-12T09:25:49+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: launch, release, more efficient, new; stage: Launch.",
+        "finding": "ChatGPT maker OpenAI on Friday released a new model the company says is more efficient at many types of tasks while also prioritizing safety, as pressure mounts for the industry to slow down development.",
         "links": [
           {
-            "source": "The Verge",
-            "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+            "source": "Phys.org Technology",
+            "title": "OpenAI launches new model amid growing calls to slow AI race",
+            "url": "https://techxplore.com/news/2026-12-openai-ai.html"
           }
         ]
       },
@@ -444,75 +455,6 @@
       },
       {
         "rank": 7,
-        "title": "Astronomers discover the first known “disappearing planet”",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-10T12:52:44+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (orbit); progress signals: first, discover; stage: Research.",
-        "finding": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Astronomers discover the first known “disappearing planet”",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Energy & Climate"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-11T19:00:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); progress signals: demonstrat, new; stage: Research.",
-        "finding": "Insights from the field of photovoltaics regarding charge-selective contacts are broadening the options for next-generation photoelectrodes. This is demonstrated by a new study from HZB.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Borrowing from solar cells could loosen a long-standing rule for designing light-powered electrodes",
-            "url": "https://techxplore.com/news/2026-12-solar-cells-loosen-powered-electrodes.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "The Register"
-        ],
-        "latest_utc": "2026-12-11T16:00:00+00:00",
-        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (ai, software); progress signals: release, faster; stage: Launch.",
-        "finding": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-            "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033"
-          }
-        ]
-      },
-      {
-        "rank": 10,
         "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
         "score": 4.5,
         "rating": "Emerging",
@@ -532,6 +474,76 @@
             "source": "TechCrunch",
             "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
             "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Redesigned electrolyte keeps lithium batteries running in extreme cold",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Chips & Hardware",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-11T14:40:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (laptop, smartphone); Energy & Climate (batteries, electric vehicle); progress signals: release; stage: Launch.",
+        "finding": "Lithium-based batteries are currently used to power most electric vehicles and portable electronic devices, including smartphones, laptops and fitness trackers. While these batteries typically perform well at room temperature, the processes that allow them to store and release energy can significantly slow down at...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Redesigned electrolyte keeps lithium batteries running in extreme cold",
+            "url": "https://techxplore.com/news/2026-12-redesigned-electrolyte-lithium-batteries-extreme.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-12T13:10:49+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (nasa, telescope); progress signals: unveil; stage: Launch.",
+        "finding": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Aircraft Motion – Newton’s first law",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-11T17:03:30+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Robotics & Mobility (aircraft); progress signals: first; stage: Development.",
+        "finding": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Aircraft Motion – Newton’s first law",
+            "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
           }
         ]
       }
