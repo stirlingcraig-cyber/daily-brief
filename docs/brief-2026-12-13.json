@@ -1,0 +1,548 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-13T00:34:39.036246+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 473 items from 13 of 13 sources; 82 matched a perspective and were grouped into 77 distinct issues.",
+    "Top list ratings: High 1, Elevated 9 (9 threats, 1 watch items).",
+    "Perspective mix: Social 8, Technical 4, Cultural 1.",
+    "Rising topics versus recent days: ceasefire, inequality.",
+    "Most widely reported: \"Gaza baby saved by C-section after Israeli airstrike kills mother\" (3 sources)."
+  ],
+  "rising_terms": [
+    "ceasefire",
+    "inequality"
+  ],
+  "feed_status": {
+    "BBC World": "ok (31 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (142 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "France 24",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T16:35:24+00:00",
+      "rationale": "Reported by 3 sources (BBC World, France 24, The Guardian World); perspectives: Social (strike); severity wording: kill, attack, emergency.",
+      "finding": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+        },
+        {
+          "source": "France 24",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+        },
+        {
+          "source": "BBC World",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World",
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-12T11:14:55+00:00",
+      "rationale": "Reported by 3 sources (BBC Technology, BBC World, DW (Germany)); perspectives: Technical (cyber, data breach); severity wording: breach.",
+      "finding": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+          "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-11T21:22:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (ceasefire); severity wording: kill; rising versus recent days: ceasefire.",
+      "finding": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-11T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (human rights, humanitarian, inequality); severity wording: attack, escalat; rising versus recent days: inequality.",
+      "finding": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T21:48:48+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); Technical (ai); severity wording: war.",
+      "finding": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a lack of concrete trade deals and the prospect of a...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Watch",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T19:12:24+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (inequality); Technical (ai, artificial intelligence); severity wording: warning; rising versus recent days: inequality.",
+      "finding": "In prepared remarks for Business Roundtable, US vice-president further embraces rhetoric of economic populism JD Vance is expected to call on corporate executives Saturday to ensure workers benefit financially from advances in artificial intelligence ( AI ), warning that widening economic inequality could trigger a...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-12T19:00:44+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (education); severity wording: breach.",
+      "finding": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about Muslim...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+          "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-13T00:15:46+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, artificial intelligence, cyber); severity wording: attack, disruption.",
+      "finding": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-13T00:00:00+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: kill, war.",
+      "finding": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-12T22:35:46+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Social (strike); severity wording: attack, escalat.",
+      "finding": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+      "links": [
+        {
+          "source": "NPR World",
+          "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 20 advancement stories from 12 of 12 technology sources, grouped into 20 distinct developments.",
+      "Top list ratings: Notable 5, Emerging 5; stages: Launch 5, Research 4, Development 1.",
+      "Field mix: AI & Computing 4, Materials & Science 2, Energy & Climate 2, Health & Biotech 1, Chips & Hardware 1, Space 1, Robotics & Mobility 1.",
+      "No topics rising sharply versus recent days."
+    ],
+    "rising_terms": [],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-12T13:22:11+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, discover, new, advance; stage: Research.",
+        "finding": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanical properties. The breakthrough could lead to advanced thermal insulation for everything from spacesuits to...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "OpenAI launches new model amid growing calls to slow AI race",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-12T09:25:49+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: launch, release, more efficient, new; stage: Launch.",
+        "finding": "ChatGPT maker OpenAI on Friday released a new model the company says is more efficient at many types of tasks while also prioritizing safety, as pressure mounts for the industry to slow down development.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "OpenAI launches new model amid growing calls to slow AI race",
+            "url": "https://techxplore.com/news/2026-12-openai-ai.html"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-11T19:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery, grid, renewable); progress signals: first, launch, demonstrat, announce; stage: Launch.",
+        "finding": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+            "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "AI beats humans at creative writing but has one surprising weakness",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-11T12:54:29+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (ai); progress signals: discover, achieve; stage: Research.",
+        "finding": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "AI beats humans at creative writing but has one surprising weakness",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-11T11:50:52+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, discover, new, advance; stage: Research.",
+        "finding": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-12T10:30:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: launch, new; stage: Launch.",
+        "finding": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+            "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-11T16:05:06+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: clearance; stage: Research.",
+        "finding": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+            "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Redesigned electrolyte keeps lithium batteries running in extreme cold",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Chips & Hardware",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-11T14:40:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (laptop, smartphone); Energy & Climate (batteries, electric vehicle); progress signals: release; stage: Launch.",
+        "finding": "Lithium-based batteries are currently used to power most electric vehicles and portable electronic devices, including smartphones, laptops and fitness trackers. While these batteries typically perform well at room temperature, the processes that allow them to store and release energy can significantly slow down at...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Redesigned electrolyte keeps lithium batteries running in extreme cold",
+            "url": "https://techxplore.com/news/2026-12-redesigned-electrolyte-lithium-batteries-extreme.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-12T13:10:49+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (nasa, telescope); progress signals: unveil; stage: Launch.",
+        "finding": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Aircraft Motion – Newton’s first law",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-11T17:03:30+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Robotics & Mobility (aircraft); progress signals: first; stage: Development.",
+        "finding": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Aircraft Motion – Newton’s first law",
+            "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
+          }
+        ]
+      }
+    ]
+  }
+}

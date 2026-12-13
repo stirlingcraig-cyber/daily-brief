@@ -1,28 +1,27 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-12T22:04:40.582543+00:00",
+  "generated_utc": "2026-12-13T00:34:39.036246+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 475 items from 13 of 13 sources; 79 matched a perspective and were grouped into 75 distinct issues.",
-    "Top list ratings: High 2, Elevated 8 (9 threats, 1 watch items).",
-    "Perspective mix: Social 9, Technical 4, Cultural 1.",
-    "Rising topics versus recent days: migra*, ceasefire, inequality.",
+    "Scanned 473 items from 13 of 13 sources; 82 matched a perspective and were grouped into 77 distinct issues.",
+    "Top list ratings: High 1, Elevated 9 (9 threats, 1 watch items).",
+    "Perspective mix: Social 8, Technical 4, Cultural 1.",
+    "Rising topics versus recent days: ceasefire, inequality.",
     "Most widely reported: \"Gaza baby saved by C-section after Israeli airstrike kills mother\" (3 sources)."
   ],
   "rising_terms": [
-    "migra*",
     "ceasefire",
     "inequality"
   ],
   "feed_status": {
-    "BBC World": "ok (30 items)",
+    "BBC World": "ok (31 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (145 items)",
+    "DW (Germany)": "ok (142 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -67,30 +66,6 @@
     },
     {
       "rank": 2,
-      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-11T06:16:00+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, crime); Technical (ai, cyber, vulnerabilit); severity wording: attack, threat.",
-      "finding": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "score": 6.5,
       "rating": "Elevated",
@@ -125,7 +100,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
       "score": 6.5,
       "rating": "Elevated",
@@ -148,7 +123,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
       "score": 6.5,
       "rating": "Elevated",
@@ -171,7 +146,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
       "score": 6.0,
       "rating": "Elevated",
@@ -185,7 +160,7 @@
       ],
       "latest_utc": "2026-12-12T21:48:48+00:00",
       "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); Technical (ai); severity wording: war.",
-      "finding": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a l ack of concrete trade deals and the prospect of a...",
+      "finding": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a lack of concrete trade deals and the prospect of a...",
       "links": [
         {
           "source": "The Guardian World",
@@ -195,7 +170,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
       "score": 6.0,
       "rating": "Elevated",
@@ -219,7 +194,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
       "score": 6.0,
       "rating": "Elevated",
@@ -233,7 +208,7 @@
       ],
       "latest_utc": "2026-12-12T19:00:44+00:00",
       "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (education); severity wording: breach.",
-      "finding": "Howe’s employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about...",
+      "finding": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email , free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of making “harmful” comments about Muslim...",
       "links": [
         {
           "source": "The Guardian World",
@@ -243,8 +218,31 @@
       ]
     },
     {
+      "rank": 8,
+      "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-13T00:15:46+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, artificial intelligence, cyber); severity wording: attack, disruption.",
+      "finding": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email , free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia this weekend in the wake of cyber-attacks...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+        }
+      ]
+    },
+    {
       "rank": 9,
-      "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
       "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -252,22 +250,22 @@
         "Social"
       ],
       "sources": [
-        "France 24"
+        "Al Jazeera"
       ],
-      "latest_utc": "2026-12-12T21:59:37+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike); severity wording: deadly, attack.",
-      "finding": "Yemen's Houthis said Saturday that they had carried out several strikes on Saudi Arabia, targeting the capital Riyadh, the port of Jeddah, and a Saudi pipeline. Yemeni authorities reported four deaths in an attack from the Iran-backed group on coastguards in Aden, in the south of the country.",
+      "latest_utc": "2026-12-13T00:00:00+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: kill, war.",
+      "finding": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
       "links": [
         {
-          "source": "France 24",
-          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
-          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+          "source": "Al Jazeera",
+          "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
       "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -275,16 +273,16 @@
         "Social"
       ],
       "sources": [
-        "France 24"
+        "NPR World"
       ],
-      "latest_utc": "2026-12-12T20:45:50+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike, war); severity wording: kill, war, escalat.",
-      "finding": "US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian strikes on civilian buses killed 25 people. Trump said he urged Ukrainian President Volodymyr Zelensky to travel to Moscow for peace negociations in a tense...",
+      "latest_utc": "2026-12-12T22:35:46+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Social (strike); severity wording: attack, escalat.",
+      "finding": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
       "links": [
         {
-          "source": "France 24",
-          "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+          "source": "NPR World",
+          "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
         }
       ]
     }
@@ -293,13 +291,11 @@
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
       "Found 20 advancement stories from 12 of 12 technology sources, grouped into 20 distinct developments.",
-      "Top list ratings: Notable 6, Emerging 4; stages: Research 5, Launch 4, Development 1.",
-      "Field mix: Energy & Climate 3, AI & Computing 3, Materials & Science 2, Health & Biotech 1, Chips & Hardware 1, Space 1, Robotics & Mobility 1.",
-      "Rising topics versus recent days: battery."
+      "Top list ratings: Notable 5, Emerging 5; stages: Launch 5, Research 4, Development 1.",
+      "Field mix: AI & Computing 4, Materials & Science 2, Energy & Climate 2, Health & Biotech 1, Chips & Hardware 1, Space 1, Robotics & Mobility 1.",
+      "No topics rising sharply versus recent days."
     ],
-    "rising_terms": [
-      "battery"
-    ],
+    "rising_terms": [],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
       "IEEE Spectrum": "ok (30 items)",
@@ -317,29 +313,6 @@
     "items": [
       {
         "rank": 1,
-        "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "Energy & Climate"
-        ],
-        "sources": [
-          "IEEE Spectrum"
-        ],
-        "latest_utc": "2026-12-11T19:00:01+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery, grid, renewable); progress signals: first, launch, demonstrat, announce; stage: Launch; rising versus recent days: battery.",
-        "finding": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved...",
-        "links": [
-          {
-            "source": "IEEE Spectrum",
-            "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
-            "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria"
-          }
-        ]
-      },
-      {
-        "rank": 2,
         "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
         "score": 6.0,
         "rating": "Notable",
@@ -362,7 +335,7 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 2,
         "title": "OpenAI launches new model amid growing calls to slow AI race",
         "score": 6.0,
         "rating": "Notable",
@@ -385,30 +358,30 @@
         ]
       },
       {
-        "rank": 4,
-        "title": "Three-minute test reveals battery cell health",
+        "rank": 3,
+        "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
         "score": 6.0,
         "rating": "Notable",
-        "stage": "Research",
+        "stage": "Launch",
         "fields": [
           "Energy & Climate"
         ],
         "sources": [
-          "Phys.org Technology"
+          "IEEE Spectrum"
         ],
-        "latest_utc": "2026-12-11T16:00:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (batteries, battery); progress signals: record, develop; stage: Research; rising versus recent days: battery.",
-        "finding": "Researchers at Chalmers University of Technology in Sweden have developed a rapid test to estimate how much capacity a used battery cell has lost. With a few short electrical pulses, the cell's remaining capacity can be estimated in just three minutes, without needing any record of its previous use. The method could...",
+        "latest_utc": "2026-12-11T19:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery, grid, renewable); progress signals: first, launch, demonstrat, announce; stage: Launch.",
+        "finding": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation . ISV functions as a seed fund and incubator for startups in underserved...",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Three-minute test reveals battery cell health",
-            "url": "https://techxplore.com/news/2026-12-minute-reveals-battery-cell-health.html"
+            "source": "IEEE Spectrum",
+            "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+            "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria"
           }
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "title": "AI beats humans at creative writing but has one surprising weakness",
         "score": 6.0,
         "rating": "Notable",
@@ -431,7 +404,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
         "score": 6.0,
         "rating": "Notable",
@@ -450,6 +423,29 @@
             "source": "ScienceDaily Technology",
             "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
             "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-12T10:30:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: launch, new; stage: Launch.",
+        "finding": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+            "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
           }
         ]
       },
