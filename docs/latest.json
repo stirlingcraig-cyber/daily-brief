@@ -1,17 +1,17 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-13T21:27:43.368112+00:00",
+  "generated_utc": "2026-12-14T00:09:30.426583+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 471 items from 13 of 13 sources; 57 matched a perspective and were grouped into 55 distinct issues.",
+    "Scanned 470 items from 13 of 13 sources; 57 matched a perspective and were grouped into 56 distinct issues.",
     "Top list ratings: High 1, Elevated 9 (10 threats, 0 watch items).",
     "Perspective mix: Social 9, Cultural 1, Technical 1.",
-    "Rising topics versus recent days: protest, homeless*.",
-    "Most widely reported: \"Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’\" (2 sources)."
+    "Rising topics versus recent days: protest, homeless*, housing."
   ],
   "rising_terms": [
     "protest",
-    "homeless*"
+    "homeless*",
+    "housing"
   ],
   "feed_status": {
     "BBC World": "ok (29 items)",
@@ -21,7 +21,7 @@
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (142 items)",
+    "DW (Germany)": "ok (141 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -55,7 +55,7 @@
     },
     {
       "rank": 2,
-      "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+      "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -63,22 +63,16 @@
         "Social"
       ],
       "sources": [
-        "Al Jazeera",
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-13T15:35:31+00:00",
-      "rationale": "Reported by 2 sources (Al Jazeera, The Guardian World); perspectives: Social (strike); severity wording: kill.",
-      "finding": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
+      "latest_utc": "2026-12-13T22:06:06+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (climate, election, homeless); severity wording: crisis, threat; rising versus recent days: homeless*, housing.",
+      "finding": "Raman, a progressive, says her priorities will be California city’s homelessness crisis, housing costs and public safety Nithya Raman , the progressive city councilor who beat out incumbent Democrat Karen Bass, will be sworn in on Sunday as the 44th mayor of Los Angeles . A democratic socialist, she will join the...",
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-          "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss"
-        },
-        {
           "source": "The Guardian World",
-          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+          "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in"
         }
       ]
     },
@@ -176,6 +170,52 @@
     },
     {
       "rank": 7,
+      "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-14T00:01:50+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, data breach); severity wording: attack, breach.",
+      "finding": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email , free app or daily news podcast Woolworths has suffered an estimated $180m hit after a major cyber-attack knocked its digital storefront offline, Australia’s biggest supermarket chain said on...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+          "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-14T00:00:00+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: kill, war.",
+      "finding": "Top diplomat says 'there is no military solution' to disputes as fighting rages in Yemen and Israel kills nine in Gaza.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
       "score": 5.5,
       "rating": "Elevated",
@@ -198,7 +238,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
       "score": 5.5,
       "rating": "Elevated",
@@ -219,60 +259,14 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco"
         }
       ]
-    },
-    {
-      "rank": 9,
-      "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-13T18:21:32+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Technical (ai); severity wording: deadly.",
-      "finding": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-13T16:07:42+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (ceasefire, strike); severity wording: deadly, kill, attack.",
-      "finding": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 10 advancement stories from 12 of 12 technology sources, grouped into 10 distinct developments.",
-      "Top list ratings: Notable 3, Emerging 7; stages: Research 4, Launch 3, Development 3.",
-      "Field mix: Space 4, AI & Computing 4, Materials & Science 1, Chips & Hardware 1.",
+      "Found 7 advancement stories from 11 of 12 technology sources, grouped into 7 distinct developments.",
+      "Top list ratings: Notable 3, Emerging 4; stages: Research 3, Launch 3, Development 1.",
+      "Field mix: AI & Computing 4, Space 2, Materials & Science 1.",
       "No topics rising sharply versus recent days."
     ],
     "rising_terms": [],
@@ -285,7 +279,7 @@
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
       "Phys.org Technology": "ok (30 items)",
-      "NASA News": "ok (10 items)",
+      "NASA News": "FAILED - HTTP 429",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
       "The Register": "ok (50 items)"
@@ -362,29 +356,6 @@
       },
       {
         "rank": 4,
-        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-13T16:59:26+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: record, advance; stage: Development.",
-        "finding": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-            "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
-          }
-        ]
-      },
-      {
-        "rank": 5,
         "title": "Boox’s Picco takes the tiny e-reader crown",
         "score": 5.0,
         "rating": "Emerging",
@@ -407,7 +378,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
         "score": 5.0,
         "rating": "Emerging",
@@ -430,30 +401,7 @@
         ]
       },
       {
-        "rank": 7,
-        "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-13T05:05:00+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (telescope); progress signals: discover; stage: Research.",
-        "finding": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-            "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
+        "rank": 6,
         "title": "Researchers derailed AI cyberattacks with video games",
         "score": 4.0,
         "rating": "Emerging",
@@ -476,7 +424,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 7,
         "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
         "score": 4.0,
         "rating": "Emerging",
@@ -495,29 +443,6 @@
             "source": "ScienceDaily Technology",
             "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
             "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Discord is ditching Electron for a new Rust-based client",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "Ars Technica"
-        ],
-        "latest_utc": "2026-12-11T22:24:07+00:00",
-        "rationale": "Reported by 1 source (Ars Technica); fields: Chips & Hardware (memory); progress signals: faster, new; stage: Development.",
-        "finding": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-        "links": [
-          {
-            "source": "Ars Technica",
-            "title": "Discord is ditching Electron for a new Rust-based client",
-            "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
           }
         ]
       }
