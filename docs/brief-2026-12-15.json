@@ -1,22 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-15T01:32:00.907654+00:00",
+  "generated_utc": "2026-12-15T05:41:39.509849+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 418 items from 12 of 13 sources; 79 matched a perspective and were grouped into 75 distinct issues.",
-    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
-    "Perspective mix: Social 8, Technical 5, Cultural 5.",
-    "Rising topics versus recent days: conflict, outage, satellite, culture.",
+    "Scanned 472 items from 13 of 13 sources; 94 matched a perspective and were grouped into 90 distinct issues.",
+    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
+    "Perspective mix: Social 6, Technical 5, Cultural 5.",
+    "Rising topics versus recent days: outage, conflict, human rights, unrest, ransomware, privacy, satellite, culture.",
     "Most widely reported: \"Russia confirms three Christmas and New Year ceasefires in Ukraine\" (3 sources)."
   ],
   "rising_terms": [
-    "conflict",
     "outage",
+    "conflict",
+    "human rights",
+    "unrest",
+    "ransomware",
+    "privacy",
     "satellite",
     "culture"
   ],
   "feed_status": {
-    "BBC World": "ok (27 items)",
+    "BBC World": "ok (31 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -27,36 +31,12 @@
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
-    "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22",
+    "The Register": "ok (50 items)",
     "CISA Advisories (US Gov)": "ok (30 items)"
   },
   "issues": [
     {
       "rank": 1,
-      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-15T01:20:15+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (crime); Technical (ai, cyber, hack); severity wording: attack, breach, outage; rising versus recent days: outage.",
-      "finding": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answer your questions now Australian reader...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
-          "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
       "score": 8.0,
       "rating": "High",
@@ -80,7 +60,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
       "score": 7.5,
       "rating": "High",
@@ -115,7 +95,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Houthis claim dozens killed in Saudi-led strike on prison",
       "score": 7.0,
       "rating": "High",
@@ -139,7 +119,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
       "score": 7.0,
       "rating": "High",
@@ -163,7 +143,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
       "score": 7.0,
       "rating": "High",
@@ -187,7 +167,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
       "score": 7.0,
       "rating": "High",
@@ -207,6 +187,29 @@
           "source": "The Guardian World",
           "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
           "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-15T02:33:11+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, outage, privacy); severity wording: attack, breach, outage; rising versus recent days: outage, privacy.",
+      "finding": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answered your questions Australian reader...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+          "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered"
         }
       ]
     },
@@ -235,6 +238,29 @@
     },
     {
       "rank": 9,
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Register"
+      ],
+      "latest_utc": "2026-12-14T14:31:00+00:00",
+      "rationale": "Reported by 1 source (The Register); perspectives: Technical (ransomware); severity wording: critical, exploit; rising versus recent days: ransomware.",
+      "finding": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+      "links": [
+        {
+          "source": "The Register",
+          "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories",
       "score": 6.0,
       "rating": "Elevated",
@@ -256,36 +282,12 @@
           "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
-      "score": 6.0,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-14T20:25:31+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (war); Technical (cyber); severity wording: war.",
-      "finding": "The United Kingdom blamed Russia's FSB for its first known state-sponsored cyberattack on its energy sector, as PM Andy Burnham vowed a robust response.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
-          "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 18 advancement stories from 11 of 12 technology sources, grouped into 18 distinct developments.",
+      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 17 distinct developments.",
       "Top list ratings: Major 1, Notable 5, Emerging 4; stages: Research 6, Launch 3, Development 1.",
       "Field mix: AI & Computing 6, Chips & Hardware 4, Health & Biotech 3, Space 2, Robotics & Mobility 2, Energy & Climate 1, Materials & Science 1.",
       "Rising topics versus recent days: chip, semiconductor, manufactur*."
@@ -307,7 +309,7 @@
       "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
-      "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22"
+      "The Register": "ok (50 items)"
     },
     "items": [
       {
