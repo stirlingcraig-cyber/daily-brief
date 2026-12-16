@@ -1,33 +1,32 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-15T05:41:39.509849+00:00",
+  "generated_utc": "2026-12-16T02:16:31.958706+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 472 items from 13 of 13 sources; 94 matched a perspective and were grouped into 90 distinct issues.",
-    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
-    "Perspective mix: Social 6, Technical 5, Cultural 5.",
-    "Rising topics versus recent days: outage, conflict, human rights, unrest, ransomware, privacy, satellite, culture.",
-    "Most widely reported: \"Russia confirms three Christmas and New Year ceasefires in Ukraine\" (3 sources)."
+    "Scanned 467 items from 13 of 13 sources; 145 matched a perspective and were grouped into 141 distinct issues.",
+    "Top list ratings: High 10 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 10, Cultural 9, Social 2.",
+    "Rising topics versus recent days: ai, infrastructure, vulnerabilit*, phishing, cyber*, trust, software, violence."
   ],
   "rising_terms": [
-    "outage",
-    "conflict",
-    "human rights",
-    "unrest",
-    "ransomware",
-    "privacy",
-    "satellite",
-    "culture"
+    "ai",
+    "infrastructure",
+    "vulnerabilit*",
+    "phishing",
+    "cyber*",
+    "trust",
+    "software",
+    "violence"
   ],
   "feed_status": {
-    "BBC World": "ok (31 items)",
+    "BBC World": "ok (30 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (141 items)",
+    "DW (Germany)": "ok (137 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -37,7 +36,205 @@
   "issues": [
     {
       "rank": 1,
-      "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+      "title": "Siemens Polarion",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (polari); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens Polarion",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Siemens COMOS",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, trust.",
+      "finding": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens COMOS",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (ai, automation, cyber); severity wording: critical, attack; rising versus recent days: ai, automation, cyber*, infrastructure.",
+      "finding": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Schneider Electric PowerLogic Engineering Suite",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Social (migra); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, migra*, phishing.",
+      "finding": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, software.",
+      "finding": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens SIMATIC S7 PLCs Web Server",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
+        },
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens SIMATIC S7-1500",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (ai, automation, cyber); severity wording: critical, attack, exploit, disruption; rising versus recent days: ai, automation, cyber*, infrastructure.",
+      "finding": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Schneider Electric Google Brotli Decoder",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity, trust); Technical (ai, automation, cyber); severity wording: critical, attack, disruption; rising versus recent days: ai, automation, cyber*, identity.",
+      "finding": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Schneider Electric Google Brotli Decoder",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Siemens Building X Access for Android/iOS",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, encryption, infrastructure); severity wording: critical, attack; rising versus recent days: cyber*, identity, infrastructure, phishing.",
+      "finding": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens Building X Access for Android/iOS",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Advance Care IP Nurse Call System",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -46,240 +243,40 @@
         "Technical"
       ],
       "sources": [
-        "The Guardian World"
+        "CISA Advisories (US Gov)"
       ],
-      "latest_utc": "2026-12-14T19:46:47+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, war); Technical (hack); severity wording: attack, war; rising versus recent days: conflict.",
-      "finding": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted...",
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3...",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
-          "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
-      "score": 7.5,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "BBC World",
-        "DW (Germany)",
-        "France 24"
-      ],
-      "latest_utc": "2026-12-14T16:26:00+00:00",
-      "rationale": "Reported by 3 sources (BBC World, DW (Germany), France 24); perspectives: Social (ceasefire); severity wording: kill.",
-      "finding": "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
-          "url": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "BBC World",
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "France 24",
-          "title": "Russia confirms three holiday ceasefires in Ukraine",
-          "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-15T00:33:48+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Cultural (media); Social (strike); severity wording: kill.",
-      "finding": "Footage from Houthi-run media claims to show a Saudi-led coalition strike on a prison facility in Saada, Yemen.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Houthis claim dozens killed in Saudi-led strike on prison",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-14T20:07:37+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (speech); Social (conflict, war); severity wording: war; rising versus recent days: conflict.",
-      "finding": "President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest conflict in Europe since World War II ...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
-          "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-14T13:45:09+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (crime); severity wording: kill.",
-      "finding": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “extremely...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-          "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-13T15:54:54+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (protest); severity wording: attack, protest.",
-      "finding": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-15T02:33:11+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, outage, privacy); severity wording: attack, breach, outage; rising versus recent days: outage, privacy.",
-      "finding": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answered your questions Australian reader...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
-          "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Satellite images reveal scale of Serbia blast damage",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "BBC World"
-      ],
-      "latest_utc": "2026-12-14T18:07:22+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Technical (satellite); severity wording: deadly; rising versus recent days: satellite.",
-      "finding": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Satellite images reveal scale of Serbia blast damage",
-          "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Register"
-      ],
-      "latest_utc": "2026-12-14T14:31:00+00:00",
-      "rationale": "Reported by 1 source (The Register); perspectives: Technical (ransomware); severity wording: critical, exploit; rising versus recent days: ransomware.",
-      "finding": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-      "links": [
-        {
-          "source": "The Register",
-          "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-          "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+          "source": "CISA Advisories (US Gov)",
+          "title": "Advance Care IP Nurse Call System",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories",
-      "score": 6.0,
-      "rating": "Elevated",
+      "title": "Mitsubishi Electric GX Works3",
+      "score": 8.0,
+      "rating": "High",
       "type": "Threat",
       "perspectives": [
         "Cultural",
         "Technical"
       ],
       "sources": [
-        "France 24"
+        "CISA Advisories (US Gov)"
       ],
-      "latest_utc": "2026-12-14T20:39:43+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (conspiracy, propaganda); Technical (ai); severity wording: exploit.",
-      "finding": "Notre-Dame's new stained-glass windows have fuelled satanic conspiracy theories, with a viral image appearing to show a serpent emerging from the Virgin Mary's mouth. But the photograph was inadvertently manipulated using AI. Meanwhile, a new investigation has uncovered how Russian-linked networks have exploited the...",
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, software.",
+      "finding": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view...",
       "links": [
         {
-          "source": "France 24",
-          "title": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories",
-          "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories"
+          "source": "CISA Advisories (US Gov)",
+          "title": "Mitsubishi Electric GX Works3",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
         }
       ]
     }
@@ -287,15 +284,20 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 17 distinct developments.",
-      "Top list ratings: Major 1, Notable 5, Emerging 4; stages: Research 6, Launch 3, Development 1.",
-      "Field mix: AI & Computing 6, Chips & Hardware 4, Health & Biotech 3, Space 2, Robotics & Mobility 2, Energy & Climate 1, Materials & Science 1.",
-      "Rising topics versus recent days: chip, semiconductor, manufactur*."
+      "Found 29 advancement stories from 12 of 12 technology sources, grouped into 29 distinct developments.",
+      "Top list ratings: Major 3, Notable 7; stages: Research 4, Launch 4, Development 2.",
+      "Field mix: Robotics & Mobility 6, AI & Computing 5, Chips & Hardware 4, Energy & Climate 4, Materials & Science 3, Connectivity 2, Space 2, Health & Biotech 1.",
+      "Rising topics versus recent days: artificial intelligence, material, semiconductor, robot*, manufactur*, humanoid, 6g, solar."
     ],
     "rising_terms": [
-      "chip",
+      "artificial intelligence",
+      "material",
       "semiconductor",
-      "manufactur*"
+      "robot*",
+      "manufactur*",
+      "humanoid",
+      "6g",
+      "solar"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -314,6 +316,58 @@
     "items": [
       {
         "rank": 1,
+        "title": "Scientists give robots glowing skin that lights up with every move",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Connectivity",
+          "Energy & Climate",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-15T12:17:26+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Chips & Hardware (wearable); Connectivity (fiber); Energy & Climate (batteries); Robotics & Mobility (robot); progress signals: breakthrough, develop; stage: Research; rising versus recent days: robot*.",
+        "finding": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Scientists give robots glowing skin that lights up with every move",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-15T09:00:02+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, language model, llm); Chips & Hardware (memory); Materials & Science (material); Robotics & Mobility (humanoid, manufactur, robot); progress signals: record, first, launch, demonstrat; stage: Launch; rising versus recent days: humanoid, manufactur*, material, robot*.",
+        "finding": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+            "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots"
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
         "score": 8.0,
         "rating": "Major",
@@ -331,7 +385,7 @@
           "IEEE Spectrum"
         ],
         "latest_utc": "2026-12-14T19:00:01+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, artificial intelligence); Chips & Hardware (chip, semiconductor); Energy & Climate (electric vehicle); Health & Biotech (biotech); Materials & Science (material); Robotics & Mobility (manufactur); Space (nasa, telescope); progress signals: launch, introduc, discover, demonstrat; stage: Launch; rising versus recent days: chip, manufactur*, semiconductor.",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, artificial intelligence); Chips & Hardware (chip, semiconductor); Energy & Climate (electric vehicle); Health & Biotech (biotech); Materials & Science (material); Robotics & Mobility (manufactur); Space (nasa, telescope); progress signals: launch, introduc, discover, demonstrat; stage: Launch; rising versus recent days: artificial intelligence, manufactur*, material, semiconductor.",
         "finding": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global ecosystem of...",
         "links": [
           {
@@ -342,174 +396,34 @@
         ]
       },
       {
-        "rank": 2,
-        "title": "New chip stacking method could deliver faster, denser memory for AI",
-        "score": 7.5,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-14T16:00:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (chip, gpu, memory); progress signals: first, develop, faster, new; stage: Research; rising versus recent days: chip.",
-        "finding": "Researchers from the University of Tokyo are the first to develop a new method of stacking memory devices directly on another chip such as a GPU, such that the capacity can be maximized and the cost minimized. They presented their work at the IEEE International Electron Devices Meeting.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "New chip stacking method could deliver faster, denser memory for AI",
-            "url": "https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html"
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Tiny wires that outperform copper could revolutionize computer chips",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-14T11:31:17+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Chips & Hardware (chip); progress signals: breakthrough, discover, outperform, new; stage: Research; rising versus recent days: chip.",
-        "finding": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Tiny wires that outperform copper could revolutionize computer chips",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
-          }
-        ]
-      },
-      {
         "rank": 4,
-        "title": "Kodiak launches daily driverless freight runs in Texas",
-        "score": 6.0,
+        "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+        "score": 7.5,
         "rating": "Notable",
         "stage": "Launch",
         "fields": [
-          "AI & Computing"
+          "Energy & Climate",
+          "Space"
         ],
         "sources": [
-          "The Verge"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-14T22:00:00+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: launch, milestone; stage: Launch.",
-        "finding": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads...",
+        "latest_utc": "2026-12-15T14:49:30+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (solar); Space (nasa); progress signals: first, unveil, new; stage: Launch; rising versus recent days: solar.",
+        "finding": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that...",
         "links": [
           {
-            "source": "The Verge",
-            "title": "Kodiak launches daily driverless freight runs in Texas",
-            "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+            "source": "NASA News",
+            "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+            "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
           }
         ]
       },
       {
         "rank": 5,
-        "title": "Apple’s iOS 27.3 update expands Siri AI",
-        "score": 6.0,
+        "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
+        "score": 7.0,
         "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "The Verge"
-        ],
-        "latest_utc": "2026-12-14T18:32:19+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, software); progress signals: launch, release, introduc; stage: Launch.",
-        "finding": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger...",
-        "links": [
-          {
-            "source": "The Verge",
-            "title": "Apple’s iOS 27.3 update expands Siri AI",
-            "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-13T12:14:08+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (nasa); progress signals: record, first, discover; stage: Research.",
-        "finding": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Semiconductor film boosts its resistance nearly five millionfold by switching from 3D to 2D",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Chips & Hardware",
-          "Health & Biotech"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-14T16:20:03+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (memory, semiconductor); Health & Biotech (treatment); progress signals: develop, new; stage: Research; rising versus recent days: semiconductor.",
-        "finding": "Researchers from Science Tokyo have developed (Pb₁₋ₓSnₓ)Se semiconductor thin films with electrical resistance that changes approximately 5-million-fold through a reversible transition between three-dimensional (3D) and two-dimensional (2D) crystal structures. An additional heat-treatment step enabled homogeneous...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Semiconductor film boosts its resistance nearly five millionfold by switching from 3D to 2D",
-            "url": "https://techxplore.com/news/2026-12-semiconductor-boosts-resistance-millionfold-3d.html"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Health & Biotech"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "latest_utc": "2026-12-14T13:10:00+00:00",
-        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai); Health & Biotech (drug); progress signals: breakthrough; stage: Research.",
-        "finding": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
-        "links": [
-          {
-            "source": "MIT Technology Review",
-            "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-            "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Coin-sized helicopter can lift four times its weight—a first for tiny flying robots",
-        "score": 5.0,
-        "rating": "Emerging",
         "stage": "Research",
         "fields": [
           "Robotics & Mobility"
@@ -517,37 +431,133 @@
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-14T18:40:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (drone, manufactur, robot); progress signals: first; stage: Research; rising versus recent days: manufactur*.",
-        "finding": "In industries like farming and manufacturing, tiny flying robots offer all sorts of opportunities. They can disperse across farm fields to monitor soil humidity or tuck into hard-to-reach corners of a factory to check on a possible leak. But getting devices that weigh the same as a paper clip—around 1 gram (0.04...",
+        "latest_utc": "2026-12-15T19:00:03+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (humanoid, robot); progress signals: prototype, develop, new; stage: Research; rising versus recent days: humanoid, robot*.",
+        "finding": "Kyon, named after the ancient Greek word for \"dog,\" is a new prototype of a modular quadruped robot equipped with two arms. It was developed entirely in Italy by researchers in the Humanoids & Human Centered Mechatronics unit, led by roboticist Nikolaos Tsagarakis, at the Italian Institute of Technology (IIT-Istituto...",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "Coin-sized helicopter can lift four times its weight—a first for tiny flying robots",
-            "url": "https://techxplore.com/news/2026-12-coin-sized-helicopter-weight-tiny.html"
+            "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
+            "url": "https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Laser experiments and computer models aid researchers in predicting how new aviation fuels will burn",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T17:50:02+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Materials & Science (laser); Robotics & Mobility (aircraft); progress signals: develop, faster, new; stage: Research; rising versus recent days: laser.",
+        "finding": "A single-aisle passenger jet burning conventional fuel emits about 8 metric tons of carbon dioxide per hour. With roughly 30,000 commercial aircraft in service worldwide, cutting those emissions means changing what goes in the tank. Researchers from UBC Okanagan's School of Engineering are developing tools to help the...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Laser experiments and computer models aid researchers in predicting how new aviation fuels will burn",
+            "url": "https://techxplore.com/news/2026-12-laser-aid-aviation-fuels.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "RF GaN-on-silicon HEMTs demonstrate record power density for 6G infrastructure applications",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Connectivity"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T16:20:10+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (6g); progress signals: record, demonstrat; stage: Development; rising versus recent days: 6g.",
+        "finding": "As mobile base stations—and other wireless infrastructure—evolve toward 6G, RF power amplifiers will need to operate at higher frequencies, including those targeted by the FR3 band (approximately 7–24GHz). Delivering sufficient output power and efficiency at these frequencies, however, remains a significant challenge.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "RF GaN-on-silicon HEMTs demonstrate record power density for 6G infrastructure applications",
+            "url": "https://techxplore.com/news/2026-12-rf-gan-silicon-hemts-power.html"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Muse AI now has a Windows app",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-15T18:46:25+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: launch, release; stage: Launch.",
+        "finding": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "Muse AI now has a Windows app",
+            "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T18:40:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (smartphone); Robotics & Mobility (manufactur); progress signals: faster, cheaper; stage: Development; rising versus recent days: manufactur*, smartphone.",
+        "finding": "From toys to computers and baseball bats to car engines, every object made in a factory must be inspected for quality control. This inspection compares the physical dimensions of a product against its computer-aided design (CAD) model. The science behind this process is called dimensional metrology.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing",
+            "url": "https://techxplore.com/news/2026-12-ai-generates-3d-smartphone-camera.html"
           }
         ]
       },
       {
         "rank": 10,
-        "title": "The AI clone economy",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Development",
+        "title": "UV light helps make formaldehyde—with a hydrogen bonus",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
         "fields": [
-          "AI & Computing"
+          "Energy & Climate"
         ],
         "sources": [
-          "MIT Technology Review"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-14T18:07:49+00:00",
-        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai, algorithm); progress signals: first, new; stage: Development.",
-        "finding": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+        "latest_utc": "2026-12-15T18:20:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (hydrogen); progress signals: demonstrat, new, advance; stage: Research.",
+        "finding": "Researchers in Jülich and Erlangen have demonstrated a promising new way to produce formaldehyde, a key industrial chemical. The reaction also yields a valuable byproduct: hydrogen. UV light, temperature and oxygen all influence the process, offering ways to improve it further. The work is published in the journal...",
         "links": [
           {
-            "source": "MIT Technology Review",
-            "title": "The AI clone economy",
-            "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+            "source": "Phys.org Technology",
+            "title": "UV light helps make formaldehyde—with a hydrogen bonus",
+            "url": "https://techxplore.com/news/2026-12-uv-formaldehyde-hydrogen-bonus.html"
           }
         ]
       }

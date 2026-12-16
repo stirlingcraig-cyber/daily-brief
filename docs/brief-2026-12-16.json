@@ -1,0 +1,566 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-16T02:16:31.958706+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 467 items from 13 of 13 sources; 145 matched a perspective and were grouped into 141 distinct issues.",
+    "Top list ratings: High 10 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 10, Cultural 9, Social 2.",
+    "Rising topics versus recent days: ai, infrastructure, vulnerabilit*, phishing, cyber*, trust, software, violence."
+  ],
+  "rising_terms": [
+    "ai",
+    "infrastructure",
+    "vulnerabilit*",
+    "phishing",
+    "cyber*",
+    "trust",
+    "software",
+    "violence"
+  ],
+  "feed_status": {
+    "BBC World": "ok (30 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (137 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Siemens Polarion",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (polari); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens Polarion",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Siemens COMOS",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, trust.",
+      "finding": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens COMOS",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (ai, automation, cyber); severity wording: critical, attack; rising versus recent days: ai, automation, cyber*, infrastructure.",
+      "finding": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Schneider Electric PowerLogic Engineering Suite",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Social (migra); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, migra*, phishing.",
+      "finding": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: cyber*, infrastructure, phishing, software.",
+      "finding": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens SIMATIC S7 PLCs Web Server",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
+        },
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens SIMATIC S7-1500",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (ai, automation, cyber); severity wording: critical, attack, exploit, disruption; rising versus recent days: ai, automation, cyber*, infrastructure.",
+      "finding": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Schneider Electric Google Brotli Decoder",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity, trust); Technical (ai, automation, cyber); severity wording: critical, attack, disruption; rising versus recent days: ai, automation, cyber*, identity.",
+      "finding": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Schneider Electric Google Brotli Decoder",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Siemens Building X Access for Android/iOS",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, encryption, infrastructure); severity wording: critical, attack; rising versus recent days: cyber*, identity, infrastructure, phishing.",
+      "finding": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Siemens Building X Access for Android/iOS",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Advance Care IP Nurse Call System",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Advance Care IP Nurse Call System",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Mitsubishi Electric GX Works3",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-15T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, software.",
+      "finding": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Mitsubishi Electric GX Works3",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 29 advancement stories from 12 of 12 technology sources, grouped into 29 distinct developments.",
+      "Top list ratings: Major 3, Notable 7; stages: Research 4, Launch 4, Development 2.",
+      "Field mix: Robotics & Mobility 6, AI & Computing 5, Chips & Hardware 4, Energy & Climate 4, Materials & Science 3, Connectivity 2, Space 2, Health & Biotech 1.",
+      "Rising topics versus recent days: artificial intelligence, material, semiconductor, robot*, manufactur*, humanoid, 6g, solar."
+    ],
+    "rising_terms": [
+      "artificial intelligence",
+      "material",
+      "semiconductor",
+      "robot*",
+      "manufactur*",
+      "humanoid",
+      "6g",
+      "solar"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Scientists give robots glowing skin that lights up with every move",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Connectivity",
+          "Energy & Climate",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-15T12:17:26+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Chips & Hardware (wearable); Connectivity (fiber); Energy & Climate (batteries); Robotics & Mobility (robot); progress signals: breakthrough, develop; stage: Research; rising versus recent days: robot*.",
+        "finding": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Scientists give robots glowing skin that lights up with every move",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-15T09:00:02+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, language model, llm); Chips & Hardware (memory); Materials & Science (material); Robotics & Mobility (humanoid, manufactur, robot); progress signals: record, first, launch, demonstrat; stage: Launch; rising versus recent days: humanoid, manufactur*, material, robot*.",
+        "finding": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+            "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Energy & Climate",
+          "Health & Biotech",
+          "Materials & Science",
+          "Robotics & Mobility",
+          "Space"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-14T19:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, artificial intelligence); Chips & Hardware (chip, semiconductor); Energy & Climate (electric vehicle); Health & Biotech (biotech); Materials & Science (material); Robotics & Mobility (manufactur); Space (nasa, telescope); progress signals: launch, introduc, discover, demonstrat; stage: Launch; rising versus recent days: artificial intelligence, manufactur*, material, semiconductor.",
+        "finding": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global ecosystem of...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+            "url": "https://spectrum.ieee.org/tryengineering-at-20"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Energy & Climate",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-15T14:49:30+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (solar); Space (nasa); progress signals: first, unveil, new; stage: Launch; rising versus recent days: solar.",
+        "finding": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+            "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T19:00:03+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (humanoid, robot); progress signals: prototype, develop, new; stage: Research; rising versus recent days: humanoid, robot*.",
+        "finding": "Kyon, named after the ancient Greek word for \"dog,\" is a new prototype of a modular quadruped robot equipped with two arms. It was developed entirely in Italy by researchers in the Humanoids & Human Centered Mechatronics unit, led by roboticist Nikolaos Tsagarakis, at the Italian Institute of Technology (IIT-Istituto...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
+            "url": "https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Laser experiments and computer models aid researchers in predicting how new aviation fuels will burn",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T17:50:02+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Materials & Science (laser); Robotics & Mobility (aircraft); progress signals: develop, faster, new; stage: Research; rising versus recent days: laser.",
+        "finding": "A single-aisle passenger jet burning conventional fuel emits about 8 metric tons of carbon dioxide per hour. With roughly 30,000 commercial aircraft in service worldwide, cutting those emissions means changing what goes in the tank. Researchers from UBC Okanagan's School of Engineering are developing tools to help the...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Laser experiments and computer models aid researchers in predicting how new aviation fuels will burn",
+            "url": "https://techxplore.com/news/2026-12-laser-aid-aviation-fuels.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "RF GaN-on-silicon HEMTs demonstrate record power density for 6G infrastructure applications",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Connectivity"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T16:20:10+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (6g); progress signals: record, demonstrat; stage: Development; rising versus recent days: 6g.",
+        "finding": "As mobile base stations—and other wireless infrastructure—evolve toward 6G, RF power amplifiers will need to operate at higher frequencies, including those targeted by the FR3 band (approximately 7–24GHz). Delivering sufficient output power and efficiency at these frequencies, however, remains a significant challenge.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "RF GaN-on-silicon HEMTs demonstrate record power density for 6G infrastructure applications",
+            "url": "https://techxplore.com/news/2026-12-rf-gan-silicon-hemts-power.html"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Muse AI now has a Windows app",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-15T18:46:25+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: launch, release; stage: Launch.",
+        "finding": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "Muse AI now has a Windows app",
+            "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T18:40:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (smartphone); Robotics & Mobility (manufactur); progress signals: faster, cheaper; stage: Development; rising versus recent days: manufactur*, smartphone.",
+        "finding": "From toys to computers and baseball bats to car engines, every object made in a factory must be inspected for quality control. This inspection compares the physical dimensions of a product against its computer-aided design (CAD) model. The science behind this process is called dimensional metrology.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing",
+            "url": "https://techxplore.com/news/2026-12-ai-generates-3d-smartphone-camera.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "UV light helps make formaldehyde—with a hydrogen bonus",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-15T18:20:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (hydrogen); progress signals: demonstrat, new, advance; stage: Research.",
+        "finding": "Researchers in Jülich and Erlangen have demonstrated a promising new way to produce formaldehyde, a key industrial chemical. The reaction also yields a valuable byproduct: hydrogen. UV light, temperature and oxygen all influence the process, offering ways to improve it further. The work is published in the journal...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "UV light helps make formaldehyde—with a hydrogen bonus",
+            "url": "https://techxplore.com/news/2026-12-uv-formaldehyde-hydrogen-bonus.html"
+          }
+        ]
+      }
+    ]
+  }
+}
