@@ -1931,7 +1931,7 @@
   "adv:spacex": 1,
   "adv:telescope": 1,
   "adv:wearable": 1,
-  "ai": 37,
+  "ai": 38,
   "artificial intelligence": 5,
   "asylum": 1,
   "automation": 3,
@@ -1968,17 +1968,15 @@
   "protest": 4,
   "public health": 1,
   "ransomware": 2,
-  "refugee": 1,
   "satellite": 3,
   "social media": 5,
   "software": 9,
   "speech": 3,
-  "strike": 5,
-  "surveillance": 1,
+  "strike": 6,
   "tradition": 1,
   "trust": 8,
   "violence": 10,
   "vulnerabilit*": 20,
-  "war": 19
+  "war": 18
  }
 }

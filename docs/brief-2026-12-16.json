@@ -1,9 +1,9 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-16T02:16:31.958706+00:00",
+  "generated_utc": "2026-12-16T03:57:27.894367+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 467 items from 13 of 13 sources; 145 matched a perspective and were grouped into 141 distinct issues.",
+    "Scanned 468 items from 13 of 13 sources; 143 matched a perspective and were grouped into 139 distinct issues.",
     "Top list ratings: High 10 (10 threats, 0 watch items).",
     "Perspective mix: Technical 10, Cultural 9, Social 2.",
     "Rising topics versus recent days: ai, infrastructure, vulnerabilit*, phishing, cyber*, trust, software, violence."
@@ -19,7 +19,7 @@
     "violence"
   ],
   "feed_status": {
-    "BBC World": "ok (30 items)",
+    "BBC World": "ok (31 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
