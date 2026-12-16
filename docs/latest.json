@@ -1,32 +1,32 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-16T03:57:27.894367+00:00",
+  "generated_utc": "2026-12-16T17:10:19.166889+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 468 items from 13 of 13 sources; 143 matched a perspective and were grouped into 139 distinct issues.",
+    "Scanned 466 items from 13 of 13 sources; 144 matched a perspective and were grouped into 141 distinct issues.",
     "Top list ratings: High 10 (10 threats, 0 watch items).",
-    "Perspective mix: Technical 10, Cultural 9, Social 2.",
-    "Rising topics versus recent days: ai, infrastructure, vulnerabilit*, phishing, cyber*, trust, software, violence."
+    "Perspective mix: Technical 10, Cultural 8, Social 3.",
+    "Rising topics versus recent days: cyber*, ai, infrastructure, vulnerabilit*, phishing, trust, migra*, chip."
   ],
   "rising_terms": [
+    "cyber*",
     "ai",
     "infrastructure",
     "vulnerabilit*",
     "phishing",
-    "cyber*",
     "trust",
-    "software",
-    "violence"
+    "migra*",
+    "chip"
   ],
   "feed_status": {
-    "BBC World": "ok (31 items)",
+    "BBC World": "ok (27 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (137 items)",
+    "DW (Germany)": "ok (139 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -36,6 +36,30 @@
   "issues": [
     {
       "rank": 1,
+      "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-16T11:02:10+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (crime); Technical (cyber, outage); severity wording: attack, outage; rising versus recent days: crime, cyber*, outage.",
+      "finding": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Woolworths says its online...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+          "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Siemens Polarion",
       "score": 8.0,
       "rating": "High",
@@ -59,7 +83,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Siemens COMOS",
       "score": 8.0,
       "rating": "High",
@@ -83,7 +107,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Schneider Electric PowerLogic Engineering Suite",
       "score": 8.0,
       "rating": "High",
@@ -107,7 +131,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
       "score": 8.0,
       "rating": "High",
@@ -132,7 +156,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "score": 8.0,
       "rating": "High",
@@ -161,7 +185,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
       "score": 8.0,
       "rating": "High",
@@ -185,7 +209,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Schneider Electric Google Brotli Decoder",
       "score": 8.0,
       "rating": "High",
@@ -209,7 +233,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Siemens Building X Access for Android/iOS",
       "score": 8.0,
       "rating": "High",
@@ -233,7 +257,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Advance Care IP Nurse Call System",
       "score": 8.0,
       "rating": "High",
@@ -255,49 +279,25 @@
           "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "Mitsubishi Electric GX Works3",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-15T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: cyber*, infrastructure, phishing, software.",
-      "finding": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Mitsubishi Electric GX Works3",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 29 advancement stories from 12 of 12 technology sources, grouped into 29 distinct developments.",
-      "Top list ratings: Major 3, Notable 7; stages: Research 4, Launch 4, Development 2.",
-      "Field mix: Robotics & Mobility 6, AI & Computing 5, Chips & Hardware 4, Energy & Climate 4, Materials & Science 3, Connectivity 2, Space 2, Health & Biotech 1.",
-      "Rising topics versus recent days: artificial intelligence, material, semiconductor, robot*, manufactur*, humanoid, 6g, solar."
+      "Found 35 advancement stories from 12 of 12 technology sources, grouped into 34 distinct developments.",
+      "Top list ratings: Major 3, Notable 7; stages: Research 8, Launch 2.",
+      "Field mix: Robotics & Mobility 6, Chips & Hardware 5, AI & Computing 5, Materials & Science 5, Energy & Climate 3, Connectivity 1, Health & Biotech 1, Space 1.",
+      "Rising topics versus recent days: ai, artificial intelligence, material, robot*, manufactur*, transistor, language model, humanoid."
     ],
     "rising_terms": [
+      "ai",
       "artificial intelligence",
       "material",
-      "semiconductor",
       "robot*",
       "manufactur*",
-      "humanoid",
-      "6g",
-      "solar"
+      "transistor",
+      "language model",
+      "humanoid"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -356,7 +356,7 @@
           "IEEE Spectrum"
         ],
         "latest_utc": "2026-12-15T09:00:02+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, language model, llm); Chips & Hardware (memory); Materials & Science (material); Robotics & Mobility (humanoid, manufactur, robot); progress signals: record, first, launch, demonstrat; stage: Launch; rising versus recent days: humanoid, manufactur*, material, robot*.",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, language model, llm); Chips & Hardware (memory); Materials & Science (material); Robotics & Mobility (humanoid, manufactur, robot); progress signals: record, first, launch, demonstrat; stage: Launch; rising versus recent days: ai, humanoid, language model, manufactur*.",
         "finding": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now...",
         "links": [
           {
@@ -385,7 +385,7 @@
           "IEEE Spectrum"
         ],
         "latest_utc": "2026-12-14T19:00:01+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, artificial intelligence); Chips & Hardware (chip, semiconductor); Energy & Climate (electric vehicle); Health & Biotech (biotech); Materials & Science (material); Robotics & Mobility (manufactur); Space (nasa, telescope); progress signals: launch, introduc, discover, demonstrat; stage: Launch; rising versus recent days: artificial intelligence, manufactur*, material, semiconductor.",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, artificial intelligence); Chips & Hardware (chip, semiconductor); Energy & Climate (electric vehicle); Health & Biotech (biotech); Materials & Science (material); Robotics & Mobility (manufactur); Space (nasa, telescope); progress signals: launch, introduc, discover, demonstrat; stage: Launch; rising versus recent days: ai, artificial intelligence, manufactur*, material.",
         "finding": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global ecosystem of...",
         "links": [
           {
@@ -397,30 +397,100 @@
       },
       {
         "rank": 4,
-        "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+        "title": "Electronic DNA hardware platform brings four-base logic to a chip",
         "score": 7.5,
         "rating": "Notable",
-        "stage": "Launch",
+        "stage": "Research",
         "fields": [
-          "Energy & Climate",
-          "Space"
+          "Chips & Hardware",
+          "Materials & Science"
         ],
         "sources": [
-          "NASA News"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-15T14:49:30+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (solar); Space (nasa); progress signals: first, unveil, new; stage: Launch; rising versus recent days: solar.",
-        "finding": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that...",
+        "latest_utc": "2026-12-16T17:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, transistor); Materials & Science (material); progress signals: world's first, first, develop, new; stage: Research; rising versus recent days: material, transistor.",
+        "finding": "A research team has developed the world's first electronic DNA (eDNA) hardware platform. Inspired by biological DNA logic, the platform integrates advanced materials design, monolithic fabrication, electrochemical characterization and information processing to construct multilayer arrays of vertical organic...",
         "links": [
           {
-            "source": "NASA News",
-            "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-            "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
+            "source": "Phys.org Technology",
+            "title": "Electronic DNA hardware platform brings four-base logic to a chip",
+            "url": "https://techxplore.com/news/2026-12-electronic-dna-hardware-platform-base.html"
           }
         ]
       },
       {
         "rank": 5,
+        "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-16T16:20:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); Robotics & Mobility (drone); progress signals: first, develop, new; stage: Research; rising versus recent days: ai, artificial intelligence.",
+        "finding": "Researchers at the University of Tennessee, Knoxville, and their collaborators have developed a new artificial intelligence framework, GeoWind2Plan, that quickly predicts average wind patterns around buildings and uses those predictions to help drones plan flights that consume less energy and increase the efficiency...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds",
+            "url": "https://techxplore.com/news/2026-12-drones-energy-efficient-urban-routes.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "A vision-language model that uses the trees to see the forest",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-16T15:20:03+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (language model); progress signals: first, achieve, develop, new; stage: Research; rising versus recent days: language model.",
+        "finding": "Inspired by human perception, a new vision-language model developed at University of Michigan Engineering outcompetes previous models at matching images to long, detailed captions without extra labeling by humans. CAFT, short for Cross-domain Alignment of Forest and Trees, achieves this by identifying individual...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "A vision-language model that uses the trees to see the forest",
+            "url": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-16T01:53:22+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Chips & Hardware (chip, transistor); progress signals: breakthrough, develop, new; stage: Research; rising versus recent days: transistor.",
+        "finding": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm"
+          }
+        ]
+      },
+      {
+        "rank": 8,
         "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
         "score": 7.0,
         "rating": "Notable",
@@ -443,7 +513,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 9,
         "title": "Laser experiments and computer models aid researchers in predicting how new aviation fuels will burn",
         "score": 7.0,
         "rating": "Notable",
@@ -457,7 +527,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-15T17:50:02+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Materials & Science (laser); Robotics & Mobility (aircraft); progress signals: develop, faster, new; stage: Research; rising versus recent days: laser.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Materials & Science (laser); Robotics & Mobility (aircraft); progress signals: develop, faster, new; stage: Research; rising versus recent days: ai, laser.",
         "finding": "A single-aisle passenger jet burning conventional fuel emits about 8 metric tons of carbon dioxide per hour. With roughly 30,000 commercial aircraft in service worldwide, cutting those emissions means changing what goes in the tank. Researchers from UBC Okanagan's School of Engineering are developing tools to help the...",
         "links": [
           {
@@ -468,96 +538,26 @@
         ]
       },
       {
-        "rank": 7,
-        "title": "RF GaN-on-silicon HEMTs demonstrate record power density for 6G infrastructure applications",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Development",
-        "fields": [
-          "Connectivity"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-15T16:20:10+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (6g); progress signals: record, demonstrat; stage: Development; rising versus recent days: 6g.",
-        "finding": "As mobile base stations—and other wireless infrastructure—evolve toward 6G, RF power amplifiers will need to operate at higher frequencies, including those targeted by the FR3 band (approximately 7–24GHz). Delivering sufficient output power and efficiency at these frequencies, however, remains a significant challenge.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "RF GaN-on-silicon HEMTs demonstrate record power density for 6G infrastructure applications",
-            "url": "https://techxplore.com/news/2026-12-rf-gan-silicon-hemts-power.html"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Muse AI now has a Windows app",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "The Verge"
-        ],
-        "latest_utc": "2026-12-15T18:46:25+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: launch, release; stage: Launch.",
-        "finding": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
-        "links": [
-          {
-            "source": "The Verge",
-            "title": "Muse AI now has a Windows app",
-            "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Development",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware",
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-15T18:40:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (smartphone); Robotics & Mobility (manufactur); progress signals: faster, cheaper; stage: Development; rising versus recent days: manufactur*, smartphone.",
-        "finding": "From toys to computers and baseball bats to car engines, every object made in a factory must be inspected for quality control. This inspection compares the physical dimensions of a product against its computer-aided design (CAD) model. The science behind this process is called dimensional metrology.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "AI model generates 3D measurements with smartphone camera, blazing a trail toward faster, cheaper manufacturing",
-            "url": "https://techxplore.com/news/2026-12-ai-generates-3d-smartphone-camera.html"
-          }
-        ]
-      },
-      {
         "rank": 10,
-        "title": "UV light helps make formaldehyde—with a hydrogen bonus",
-        "score": 6.0,
+        "title": "Turning carbon dioxide emissions into electronics and infrastructure",
+        "score": 6.5,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
-          "Energy & Climate"
+          "Energy & Climate",
+          "Materials & Science"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-15T18:20:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (hydrogen); progress signals: demonstrat, new, advance; stage: Research.",
-        "finding": "Researchers in Jülich and Erlangen have demonstrated a promising new way to produce formaldehyde, a key industrial chemical. The reaction also yields a valuable byproduct: hydrogen. UV light, temperature and oxygen all influence the process, offering ways to improve it further. The work is published in the journal...",
+        "latest_utc": "2026-12-16T16:40:12+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (carbon capture); Materials & Science (material); progress signals: demonstrat, new; stage: Research; rising versus recent days: material.",
+        "finding": "To curb climate change, we will need to remove excess carbon dioxide from the atmosphere. In addition to capturing and storing carbon in plants via photosynthesis, technological solutions can accelerate this drawdown. In a recent paper published in Green Chemistry, Stanford researchers demonstrated a new process for...",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "UV light helps make formaldehyde—with a hydrogen bonus",
-            "url": "https://techxplore.com/news/2026-12-uv-formaldehyde-hydrogen-bonus.html"
+            "title": "Turning carbon dioxide emissions into electronics and infrastructure",
+            "url": "https://techxplore.com/news/2026-12-carbon-dioxide-emissions-electronics-infrastructure.html"
           }
         ]
       }
