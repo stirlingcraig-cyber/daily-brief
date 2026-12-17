@@ -1,32 +1,32 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-17T12:57:31.287264+00:00",
+  "generated_utc": "2026-12-17T15:23:36.386601+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 467 items from 13 of 13 sources; 118 matched a perspective and were grouped into 114 distinct issues.",
+    "Scanned 466 items from 13 of 13 sources; 113 matched a perspective and were grouped into 111 distinct issues.",
     "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
-    "Perspective mix: Social 8, Technical 5, Cultural 3.",
-    "Rising topics versus recent days: ai, chip, artificial intelligence, migra*, outage, identity, heritage.",
-    "Most widely reported: \"Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria\" (2 sources)."
+    "Perspective mix: Social 9, Technical 4, Cultural 3.",
+    "Rising topics versus recent days: ai, chip, conflict, artificial intelligence, identity, riot, privacy, language."
   ],
   "rising_terms": [
     "ai",
     "chip",
+    "conflict",
     "artificial intelligence",
-    "migra*",
-    "outage",
     "identity",
-    "heritage"
+    "riot",
+    "privacy",
+    "language"
   ],
   "feed_status": {
-    "BBC World": "ok (28 items)",
+    "BBC World": "ok (26 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (139 items)",
+    "DW (Germany)": "ok (140 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -36,7 +36,7 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -45,45 +45,21 @@
         "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "BBC World"
       ],
-      "latest_utc": "2026-12-17T07:00:07+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (strike, war); severity wording: attack, war; rising versus recent days: heritage.",
-      "finding": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack. The priceless vessels were “burned to ashes” in...",
+      "latest_utc": "2026-12-17T07:58:48+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (journalis); Social (conflict); severity wording: kill, threat; rising versus recent days: conflict.",
+      "finding": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-          "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
+          "source": "BBC World",
+          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-17T06:45:48+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (climate); severity wording: kill, crisis, threat; rising versus recent days: heritage.",
-      "finding": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-          "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
       "score": 8.0,
       "rating": "High",
@@ -96,7 +72,7 @@
         "The Guardian World"
       ],
       "latest_utc": "2026-12-17T05:51:47+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict); Technical (cyber, infrastructure, outage); severity wording: critical, attack, crisis, outage; rising versus recent days: outage.",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict); Technical (cyber, infrastructure, outage); severity wording: critical, attack, crisis, outage; rising versus recent days: conflict.",
       "finding": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal...",
       "links": [
         {
@@ -107,8 +83,32 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-17T14:00:42+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Technical (ai, cyber, hack); severity wording: attack; rising versus recent days: ai.",
+      "finding": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbecue on Saturday afternoon, I had the sinking feeling of being unprepared. In the broiling summer...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand"
+        }
+      ]
+    },
+    {
       "rank": 4,
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
@@ -117,16 +117,16 @@
         "Social"
       ],
       "sources": [
-        "BBC World"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-17T07:58:48+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (journalis); Social (conflict); severity wording: kill, threat.",
-      "finding": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "latest_utc": "2026-12-17T06:45:48+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (climate); severity wording: kill, crisis, threat.",
+      "finding": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+          "source": "The Guardian World",
+          "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+          "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
         }
       ]
     },
@@ -144,8 +144,8 @@
         "UN News"
       ],
       "latest_utc": "2026-12-16T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, war); Technical (ai); severity wording: war; rising versus recent days: ai.",
-      "finding": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, war); Technical (ai); severity wording: war; rising versus recent days: ai, conflict.",
+      "finding": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
       "links": [
         {
           "source": "UN News",
@@ -156,7 +156,7 @@
     },
     {
       "rank": 6,
-      "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+      "title": "Zelensky gets EU show of support after Trump broadside",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -164,73 +164,44 @@
         "Social"
       ],
       "sources": [
-        "Al Jazeera",
         "France 24"
       ],
-      "latest_utc": "2026-12-17T10:52:52+00:00",
-      "rationale": "Reported by 2 sources (Al Jazeera, France 24); perspectives: Social (strike); severity wording: kill.",
-      "finding": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The killings, which took place in an area of southern Syria occupied by Israel...",
+      "latest_utc": "2026-12-17T14:16:46+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (conflict, war); severity wording: dead, war; rising versus recent days: conflict.",
+      "finding": "Ukraine's Volodymyr Zelensky said Thursday he wanted peace in 2027 as he met EU chiefs after accusing US President Donald Trump of \"taking Russia's side\" in their latest clash over the Kremlin's war in Ukraine. Now grinding through its fifth year, the conflict has devastated large parts of Ukraine's east and south...",
       "links": [
         {
           "source": "France 24",
-          "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
-          "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
+          "title": "Zelensky gets EU show of support after Trump broadside",
+          "url": "https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "title": "Bank of England leaves interest rates on hold at 4%",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-17T05:43:29+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, data breach, hack); severity wording: attack, breach, outage; rising versus recent days: outage.",
-      "finding": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your experience with the Woolworths online...",
+      "latest_utc": "2026-12-17T13:03:21+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict); severity wording: critical, concern; rising versus recent days: conflict.",
+      "finding": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+          "title": "Bank of England leaves interest rates on hold at 4%",
+          "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-17T05:32:49+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, outage); severity wording: attack, breach, outage, shortage; rising versus recent days: outage.",
-      "finding": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-          "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
       "score": 6.0,
       "rating": "Elevated",
@@ -250,6 +221,29 @@
           "source": "Al Jazeera",
           "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
           "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-17T14:54:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (conflict, inflation, outbreak); severity wording: war; rising versus recent days: conflict.",
+      "finding": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "ECB raises interest rates again amid Iran war energy inflation",
+          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
@@ -281,13 +275,13 @@
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
       "Found 28 advancement stories from 12 of 12 technology sources, grouped into 27 distinct developments.",
-      "Top list ratings: Notable 6, Emerging 4; stages: Research 5, Development 2, Approval 2, Launch 1.",
-      "Field mix: Chips & Hardware 3, Space 3, Materials & Science 2, AI & Computing 2, Robotics & Mobility 1, Energy & Climate 1, Health & Biotech 1.",
-      "Rising topics versus recent days: artificial intelligence, satellite, esa, transistor."
+      "Top list ratings: Notable 8, Emerging 2; stages: Research 7, Launch 1, Development 1, Approval 1.",
+      "Field mix: Materials & Science 4, Chips & Hardware 2, AI & Computing 2, Energy & Climate 2, Space 2, Robotics & Mobility 1, Health & Biotech 1.",
+      "Rising topics versus recent days: material, artificial intelligence, esa, transistor."
     ],
     "rising_terms": [
+      "material",
       "artificial intelligence",
-      "satellite",
       "esa",
       "transistor"
     ],
@@ -320,7 +314,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-16T17:00:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, transistor); Materials & Science (material); progress signals: world's first, first, develop, new; stage: Research; rising versus recent days: transistor.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, transistor); Materials & Science (material); progress signals: world's first, first, develop, new; stage: Research; rising versus recent days: material, transistor.",
         "finding": "A research team has developed the world's first electronic DNA (eDNA) hardware platform. Inspired by biological DNA logic, the platform integrates advanced materials design, monolithic fabrication, electrochemical characterization and information processing to construct multilayer arrays of vertical organic...",
         "links": [
           {
@@ -356,6 +350,29 @@
       },
       {
         "rank": 3,
+        "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-17T05:50:58+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new, advance; stage: Research; rising versus recent days: material.",
+        "finding": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+          }
+        ]
+      },
+      {
+        "rank": 4,
         "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
         "score": 7.0,
         "rating": "Notable",
@@ -378,7 +395,31 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "title": "Turning carbon dioxide emissions into electronics and infrastructure",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-16T16:40:12+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (carbon capture); Materials & Science (material); progress signals: demonstrat, new; stage: Research; rising versus recent days: material.",
+        "finding": "To curb climate change, we will need to remove excess carbon dioxide from the atmosphere. In addition to capturing and storing carbon in plants via photosynthesis, technological solutions can accelerate this drawdown. In a recent paper published in Green Chemistry, Stanford researchers demonstrated a new process for...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Turning carbon dioxide emissions into electronics and infrastructure",
+            "url": "https://techxplore.com/news/2026-12-carbon-dioxide-emissions-electronics-infrastructure.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
         "score": 6.0,
         "rating": "Notable",
@@ -401,7 +442,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 7,
         "title": "A vision-language model that uses the trees to see the forest",
         "score": 6.0,
         "rating": "Notable",
@@ -424,7 +465,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 8,
         "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
         "score": 6.0,
         "rating": "Notable",
@@ -447,8 +488,8 @@
         ]
       },
       {
-        "rank": 7,
-        "title": "Turning carbon dioxide emissions into electronics and infrastructure",
+        "rank": 9,
+        "title": "Beyond paper: New pulping process could give mills a source of renewable chemicals",
         "score": 5.5,
         "rating": "Emerging",
         "stage": "Research",
@@ -459,60 +500,14 @@
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-16T16:40:12+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (carbon capture); Materials & Science (material); progress signals: demonstrat, new; stage: Research.",
-        "finding": "To curb climate change, we will need to remove excess carbon dioxide from the atmosphere. In addition to capturing and storing carbon in plants via photosynthesis, technological solutions can accelerate this drawdown. In a recent paper published in Green Chemistry, Stanford researchers demonstrated a new process for...",
+        "latest_utc": "2026-12-16T16:00:09+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (renewable); Materials & Science (material); progress signals: develop, new; stage: Research; rising versus recent days: material.",
+        "finding": "A new pulping process could help mills diversify beyond paper production, turning wood components normally burned for energy into valuable ingredients for renewable chemicals and materials. The process, described in Nature, was developed by an international team led by researchers at Switzerland's École Polytechnique...",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "Turning carbon dioxide emissions into electronics and infrastructure",
-            "url": "https://techxplore.com/news/2026-12-carbon-dioxide-emissions-electronics-infrastructure.html"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "ESA member states approve 1% of funding required for human spaceflight program",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Approval",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "Ars Technica"
-        ],
-        "latest_utc": "2026-12-17T12:15:24+00:00",
-        "rationale": "Reported by 1 source (Ars Technica); fields: Space (esa); progress signals: approv; stage: Approval; rising versus recent days: esa.",
-        "finding": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-        "links": [
-          {
-            "source": "Ars Technica",
-            "title": "ESA member states approve 1% of funding required for human spaceflight program",
-            "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "BBC Technology"
-        ],
-        "latest_utc": "2026-12-17T02:23:09+00:00",
-        "rationale": "Reported by 1 source (BBC Technology); fields: Chips & Hardware (chip); progress signals: first, advance; stage: Development.",
-        "finding": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-        "links": [
-          {
-            "source": "BBC Technology",
-            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-            "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+            "title": "Beyond paper: New pulping process could give mills a source of renewable chemicals",
+            "url": "https://techxplore.com/news/2026-12-paper-pulping-mills-source-renewable.html"
           }
         ]
       },
