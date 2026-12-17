@@ -1,0 +1,544 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-17T12:57:31.287264+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 467 items from 13 of 13 sources; 118 matched a perspective and were grouped into 114 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 5, Cultural 3.",
+    "Rising topics versus recent days: ai, chip, artificial intelligence, migra*, outage, identity, heritage.",
+    "Most widely reported: \"Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria\" (2 sources)."
+  ],
+  "rising_terms": [
+    "ai",
+    "chip",
+    "artificial intelligence",
+    "migra*",
+    "outage",
+    "identity",
+    "heritage"
+  ],
+  "feed_status": {
+    "BBC World": "ok (28 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (139 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-17T07:00:07+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (strike, war); severity wording: attack, war; rising versus recent days: heritage.",
+      "finding": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack. The priceless vessels were “burned to ashes” in...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+          "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-17T06:45:48+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (climate); severity wording: kill, crisis, threat; rising versus recent days: heritage.",
+      "finding": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+          "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-17T05:51:47+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict); Technical (cyber, infrastructure, outage); severity wording: critical, attack, crisis, outage; rising versus recent days: outage.",
+      "finding": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-17T07:58:48+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (journalis); Social (conflict); severity wording: kill, threat.",
+      "finding": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-16T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, war); Technical (ai); severity wording: war; rising versus recent days: ai.",
+      "finding": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169015"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "France 24"
+      ],
+      "latest_utc": "2026-12-17T10:52:52+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, France 24); perspectives: Social (strike); severity wording: kill.",
+      "finding": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The killings, which took place in an area of southern Syria occupied by Israel...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+          "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-17T05:43:29+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, data breach, hack); severity wording: attack, breach, outage; rising versus recent days: outage.",
+      "finding": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your experience with the Woolworths online...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-17T05:32:49+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (cyber, outage); severity wording: attack, breach, outage, shortage; rising versus recent days: outage.",
+      "finding": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+          "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-17T12:23:30+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); Technical (surveillance); severity wording: war.",
+      "finding": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+          "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-17T12:30:24+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (strike); severity wording: kill, sanction.",
+      "finding": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 28 advancement stories from 12 of 12 technology sources, grouped into 27 distinct developments.",
+      "Top list ratings: Notable 6, Emerging 4; stages: Research 5, Development 2, Approval 2, Launch 1.",
+      "Field mix: Chips & Hardware 3, Space 3, Materials & Science 2, AI & Computing 2, Robotics & Mobility 1, Energy & Climate 1, Health & Biotech 1.",
+      "Rising topics versus recent days: artificial intelligence, satellite, esa, transistor."
+    ],
+    "rising_terms": [
+      "artificial intelligence",
+      "satellite",
+      "esa",
+      "transistor"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Electronic DNA hardware platform brings four-base logic to a chip",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-16T17:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, transistor); Materials & Science (material); progress signals: world's first, first, develop, new; stage: Research; rising versus recent days: transistor.",
+        "finding": "A research team has developed the world's first electronic DNA (eDNA) hardware platform. Inspired by biological DNA logic, the platform integrates advanced materials design, monolithic fabrication, electrochemical characterization and information processing to construct multilayer arrays of vertical organic...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Electronic DNA hardware platform brings four-base logic to a chip",
+            "url": "https://techxplore.com/news/2026-12-electronic-dna-hardware-platform-base.html"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-16T16:20:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); Robotics & Mobility (drone); progress signals: first, develop, new; stage: Research; rising versus recent days: artificial intelligence.",
+        "finding": "Researchers at the University of Tennessee, Knoxville, and their collaborators have developed a new artificial intelligence framework, GeoWind2Plan, that quickly predicts average wind patterns around buildings and uses those predictions to help drones plan flights that consume less energy and increase the efficiency...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds",
+            "url": "https://techxplore.com/news/2026-12-drones-energy-efficient-urban-routes.html"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-16T01:53:22+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Chips & Hardware (chip, transistor); progress signals: breakthrough, develop, new; stage: Research; rising versus recent days: transistor.",
+        "finding": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-16T21:08:26+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, telescope); progress signals: first, unveil, new; stage: Launch.",
+        "finding": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+            "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "A vision-language model that uses the trees to see the forest",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-16T15:20:03+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (language model); progress signals: first, achieve, develop, new; stage: Research.",
+        "finding": "Inspired by human perception, a new vision-language model developed at University of Michigan Engineering outcompetes previous models at matching images to long, detailed captions without extra labeling by humans. CAFT, short for Cross-domain Alignment of Forest and Trees, achieves this by identifying individual...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "A vision-language model that uses the trees to see the forest",
+            "url": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-16T00:19:24+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (nasa, telescope); progress signals: breakthrough, demonstrat; stage: Development.",
+        "finding": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Turning carbon dioxide emissions into electronics and infrastructure",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-16T16:40:12+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (carbon capture); Materials & Science (material); progress signals: demonstrat, new; stage: Research.",
+        "finding": "To curb climate change, we will need to remove excess carbon dioxide from the atmosphere. In addition to capturing and storing carbon in plants via photosynthesis, technological solutions can accelerate this drawdown. In a recent paper published in Green Chemistry, Stanford researchers demonstrated a new process for...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Turning carbon dioxide emissions into electronics and infrastructure",
+            "url": "https://techxplore.com/news/2026-12-carbon-dioxide-emissions-electronics-infrastructure.html"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "ESA member states approve 1% of funding required for human spaceflight program",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Approval",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "Ars Technica"
+        ],
+        "latest_utc": "2026-12-17T12:15:24+00:00",
+        "rationale": "Reported by 1 source (Ars Technica); fields: Space (esa); progress signals: approv; stage: Approval; rising versus recent days: esa.",
+        "finding": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+        "links": [
+          {
+            "source": "Ars Technica",
+            "title": "ESA member states approve 1% of funding required for human spaceflight program",
+            "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "BBC Technology"
+        ],
+        "latest_utc": "2026-12-17T02:23:09+00:00",
+        "rationale": "Reported by 1 source (BBC Technology); fields: Chips & Hardware (chip); progress signals: first, advance; stage: Development.",
+        "finding": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+        "links": [
+          {
+            "source": "BBC Technology",
+            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+            "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Approval",
+        "fields": [
+          "Health & Biotech"
+        ],
+        "sources": [
+          "Ars Technica"
+        ],
+        "latest_utc": "2026-12-15T23:33:33+00:00",
+        "rationale": "Reported by 1 source (Ars Technica); fields: Health & Biotech (cancer); progress signals: approv; stage: Approval.",
+        "finding": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+        "links": [
+          {
+            "source": "Ars Technica",
+            "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+            "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+          }
+        ]
+      }
+    ]
+  }
+}
