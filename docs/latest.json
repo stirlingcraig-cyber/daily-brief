@@ -1,26 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-18T12:38:56.582294+00:00",
+  "generated_utc": "2026-12-18T15:21:26.229026+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 462 items from 13 of 13 sources; 117 matched a perspective and were grouped into 111 distinct issues.",
-    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
-    "Perspective mix: Social 7, Technical 6, Cultural 5.",
-    "Rising topics versus recent days: phishing, infrastructure, vulnerabilit*, chip, climate, humanitarian, cultural, heritage.",
-    "Most widely reported: \"Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia\" (3 sources)."
+    "Scanned 437 items from 12 of 13 sources; 101 matched a perspective and were grouped into 95 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 9, Cultural 4, Social 3.",
+    "Rising topics versus recent days: phishing, infrastructure, vulnerabilit*, chip, humanitarian, identity, public health, surveillance.",
+    "Most widely reported: \"Israel strike on peacekeepers in Syria: What the investigation shows so far\" (2 sources)."
   ],
   "rising_terms": [
     "phishing",
     "infrastructure",
     "vulnerabilit*",
     "chip",
-    "climate",
     "humanitarian",
-    "cultural",
-    "heritage"
+    "identity",
+    "public health",
+    "surveillance"
   ],
   "feed_status": {
-    "BBC World": "ok (22 items)",
+    "BBC World": "ok (21 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -28,7 +28,7 @@
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
     "DW (Germany)": "ok (140 items)",
-    "France 24": "ok (24 items)",
+    "France 24": "FAILED - HTTP 403",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
     "The Register": "ok (50 items)",
@@ -134,60 +134,6 @@
     },
     {
       "rank": 5,
-      "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "BBC World",
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-18T11:43:37+00:00",
-      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (outbreak); Technical (privacy); severity wording: attack.",
-      "finding": "Todd Blanche claims new Epstein bill ‘blatantly unconstitutional’ as House and Senate unite to overrule president. Plus, the curious case of the woman who shows signs of hibernation Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump’s extraordinary last-ditch bid to veto a bill...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response"
-        },
-        {
-          "source": "BBC World",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-18T10:11:35+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (protest); severity wording: attack, protest.",
-      "finding": "Israel’s new government on Friday vowed to protect journalists after several of them reported being attacked while covering right-wing protests called for by ousted prime minister Benjamin Netanyahu.",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
-          "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests"
-        }
-      ]
-    },
-    {
-      "rank": 7,
       "title": "Two Iranian men jailed for spying on UK-based journalists",
       "score": 7.0,
       "rating": "High",
@@ -211,8 +157,8 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "rank": 6,
+      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -221,79 +167,113 @@
       ],
       "sources": [
         "Al Jazeera",
-        "DW (Germany)",
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-18T11:22:10+00:00",
-      "rationale": "Reported by 3 sources (Al Jazeera, DW (Germany), The Guardian World); perspectives: Social (strike); severity wording: attack.",
-      "finding": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a...",
+      "latest_utc": "2026-12-18T13:45:57+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack.",
+      "finding": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
-          "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
-        },
-        {
           "source": "Al Jazeera",
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+          "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+          "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Lantronix Inc. EDS5000",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Lantronix Inc. EDS5000",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "DPS Telecom NetGuardian832-G5",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "DPS Telecom NetGuardian832-G5",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Crebri Technologies ERP",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Social"
+        "Technical"
       ],
       "sources": [
-        "BBC World",
-        "France 24"
+        "CISA Advisories (US Gov)"
       ],
-      "latest_utc": "2026-12-18T10:55:10+00:00",
-      "rationale": "Reported by 2 sources (BBC World, France 24); perspectives: Social (strike, war); severity wording: attack, war.",
-      "finding": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "France 24",
-          "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
-          "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+          "source": "CISA Advisories (US Gov)",
+          "title": "Crebri Technologies ERP",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+      "title": "Tenda Technology Co. HG15",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Social"
+        "Technical"
       ],
       "sources": [
-        "France 24"
+        "CISA Advisories (US Gov)"
       ],
-      "latest_utc": "2026-12-18T11:08:17+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (climate); severity wording: kill, attack, threat; rising versus recent days: climate.",
-      "finding": "An inquiry into last year's Bondi shootings cleared Australia's intelligence agencies from blame on Friday but said that Jewish Australians face a \"significant and continuing\" threat in a climate of anti-Semitism. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens...",
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT...",
       "links": [
         {
-          "source": "France 24",
-          "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-          "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds"
+          "source": "CISA Advisories (US Gov)",
+          "title": "Tenda Technology Co. HG15",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
         }
       ]
     }
@@ -301,15 +281,17 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 30 advancement stories from 12 of 12 technology sources, grouped into 30 distinct developments.",
-      "Top list ratings: Notable 6, Emerging 4; stages: Launch 4, Research 3, Development 2, Approval 1.",
-      "Field mix: Space 3, AI & Computing 3, Materials & Science 2, Health & Biotech 1, Robotics & Mobility 1, Chips & Hardware 1, Energy & Climate 1.",
-      "Rising topics versus recent days: ai, esa, lunar."
+      "Found 26 advancement stories from 11 of 12 technology sources, grouped into 26 distinct developments.",
+      "Top list ratings: Notable 7, Emerging 3; stages: Launch 4, Research 3, Development 2, Approval 1.",
+      "Field mix: AI & Computing 4, Space 4, Energy & Climate 2, Materials & Science 1, Health & Biotech 1, Chips & Hardware 1.",
+      "Rising topics versus recent days: ai, software, lunar, hydrogen, esa."
     ],
     "rising_terms": [
       "ai",
-      "esa",
-      "lunar"
+      "software",
+      "lunar",
+      "hydrogen",
+      "esa"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -319,7 +301,7 @@
       "Wired": "ok (50 items)",
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
-      "Phys.org Technology": "ok (30 items)",
+      "Phys.org Technology": "FAILED - [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
       "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
@@ -328,6 +310,30 @@
     "items": [
       {
         "rank": 1,
+        "title": "Why Tonga Is Betting on Underwater Volcano Power",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-18T14:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (software); Energy & Climate (battery, renewable, solar); progress signals: first, develop, new; stage: Research; rising versus recent days: software.",
+        "finding": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Why Tonga Is Betting on Underwater Volcano Power",
+            "url": "https://spectrum.ieee.org/tonga-offshore-geothermal"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "title": "Northern Coalsack Nebula",
         "score": 7.0,
         "rating": "Notable",
@@ -350,7 +356,7 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "title": "NASA Updates Exploration Architecture to Align with Space Policy",
         "score": 7.0,
         "rating": "Notable",
@@ -373,7 +379,7 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 4,
         "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
         "score": 6.0,
         "rating": "Notable",
@@ -396,7 +402,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 5,
         "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
         "score": 6.0,
         "rating": "Notable",
@@ -419,7 +425,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 6,
         "title": "Mistral takes aim at China’s open AI dominance with two new models",
         "score": 6.0,
         "rating": "Notable",
@@ -442,7 +448,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
         "score": 6.0,
         "rating": "Notable",
@@ -465,7 +471,31 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 8,
+        "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-18T13:00:00+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (hydrogen); Space (nasa, telescope); progress signals: first; stage: Research; rising versus recent days: hydrogen.",
+        "finding": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+            "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
         "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
         "score": 5.5,
         "rating": "Emerging",
@@ -489,30 +519,7 @@
         ]
       },
       {
-        "rank": 8,
-        "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-18T12:10:39+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (autonomous, drone, robot); progress signals: discover, new; stage: Research.",
-        "finding": "When it comes to discovering new and efficient ways to control swarms of robotic drones in unpredictable environments, University of Florida researcher Eakta Jain looked to an unlikely source for inspiration—sheepdogs.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
-            "url": "https://techxplore.com/news/2026-12-sheepdogs-lessons-autonomous-robot-swarms.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
+        "rank": 10,
         "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
         "score": 5.0,
         "rating": "Emerging",
@@ -531,30 +538,6 @@
             "source": "BBC Technology",
             "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
             "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Laser pulses reveal how electrons shed energy in working solar cells",
-        "score": 4.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Energy & Climate",
-          "Materials & Science"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-17T20:20:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); Materials & Science (laser); progress signals: first; stage: Research.",
-        "finding": "What happens when sunlight is converted into electricity? Using ultrashort laser pulses and the solar cell's own electrical current, researchers in Lund have tracked what happens during the first trillionths of a second after a solar cell absorbs light.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Laser pulses reveal how electrons shed energy in working solar cells",
-            "url": "https://techxplore.com/news/2026-12-laser-pulses-reveal-electrons-energy.html"
           }
         ]
       }
