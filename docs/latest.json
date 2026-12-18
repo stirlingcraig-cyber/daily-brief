@@ -1,25 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-17T15:23:36.386601+00:00",
+  "generated_utc": "2026-12-18T12:38:56.582294+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 466 items from 13 of 13 sources; 113 matched a perspective and were grouped into 111 distinct issues.",
-    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
-    "Perspective mix: Social 9, Technical 4, Cultural 3.",
-    "Rising topics versus recent days: ai, chip, conflict, artificial intelligence, identity, riot, privacy, language."
+    "Scanned 462 items from 13 of 13 sources; 117 matched a perspective and were grouped into 111 distinct issues.",
+    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
+    "Perspective mix: Social 7, Technical 6, Cultural 5.",
+    "Rising topics versus recent days: phishing, infrastructure, vulnerabilit*, chip, climate, humanitarian, cultural, heritage.",
+    "Most widely reported: \"Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia\" (3 sources)."
   ],
   "rising_terms": [
-    "ai",
+    "phishing",
+    "infrastructure",
+    "vulnerabilit*",
     "chip",
-    "conflict",
-    "artificial intelligence",
-    "identity",
-    "riot",
-    "privacy",
-    "language"
+    "climate",
+    "humanitarian",
+    "cultural",
+    "heritage"
   ],
   "feed_status": {
-    "BBC World": "ok (26 items)",
+    "BBC World": "ok (22 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -36,31 +37,80 @@
   "issues": [
     {
       "rank": 1,
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "title": "Inductive Automation Ignition",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
         "Cultural",
-        "Social"
+        "Technical"
       ],
       "sources": [
-        "BBC World"
+        "CISA Advisories (US Gov)"
       ],
-      "latest_utc": "2026-12-17T07:58:48+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (journalis); Social (conflict); severity wording: kill, threat; rising versus recent days: conflict.",
-      "finding": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (automation, cyber, infrastructure); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+          "source": "CISA Advisories (US Gov)",
+          "title": "Inductive Automation Ignition",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, vulnerabilit); severity wording: attack, exploit, threat; rising versus recent days: identity, vulnerabilit*.",
+      "finding": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "OFFIS DCMTK",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: identity, infrastructure, phishing, public health.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "OFFIS DCMTK",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Oxford Instruments Imaris Viewer",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -69,70 +119,22 @@
         "Technical"
       ],
       "sources": [
-        "The Guardian World"
+        "CISA Advisories (US Gov)"
       ],
-      "latest_utc": "2026-12-17T05:51:47+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict); Technical (cyber, infrastructure, outage); severity wording: critical, attack, crisis, outage; rising versus recent days: conflict.",
-      "finding": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal...",
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, public health, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford...",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-17T14:00:42+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Technical (ai, cyber, hack); severity wording: attack; rising versus recent days: ai.",
-      "finding": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbecue on Saturday afternoon, I had the sinking feeling of being unprepared. In the broiling summer...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-17T06:45:48+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (heritage); Social (climate); severity wording: kill, crisis, threat.",
-      "finding": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-          "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
+          "source": "CISA Advisories (US Gov)",
+          "title": "Oxford Instruments Imaris Viewer",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
@@ -141,22 +143,140 @@
         "Technical"
       ],
       "sources": [
-        "UN News"
+        "BBC World",
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-16T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (conflict, war); Technical (ai); severity wording: war; rising versus recent days: ai, conflict.",
-      "finding": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+      "latest_utc": "2026-12-18T11:43:37+00:00",
+      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (outbreak); Technical (privacy); severity wording: attack.",
+      "finding": "Todd Blanche claims new Epstein bill ‘blatantly unconstitutional’ as House and Senate unite to overrule president. Plus, the curious case of the woman who shows signs of hibernation Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump’s extraordinary last-ditch bid to veto a bill...",
       "links": [
         {
-          "source": "UN News",
-          "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169015"
+          "source": "The Guardian World",
+          "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response"
+        },
+        {
+          "source": "BBC World",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Zelensky gets EU show of support after Trump broadside",
+      "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-18T10:11:35+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (protest); severity wording: attack, protest.",
+      "finding": "Israel’s new government on Friday vowed to protect journalists after several of them reported being attacked while covering right-wing protests called for by ousted prime minister Benjamin Netanyahu.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+          "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-18T01:34:24+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis, language); Technical (surveillance); severity wording: critical; rising versus recent days: surveillance.",
+      "finding": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convicted last month of carrying out...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Two Iranian men jailed for spying on UK-based journalists",
+          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "DW (Germany)",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-18T11:22:10+00:00",
+      "rationale": "Reported by 3 sources (Al Jazeera, DW (Germany), The Guardian World); perspectives: Social (strike); severity wording: attack.",
+      "finding": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the parallel roadway. The attacks led to a...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+          "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "France 24"
+      ],
+      "latest_utc": "2026-12-18T10:55:10+00:00",
+      "rationale": "Reported by 2 sources (BBC World, France 24); perspectives: Social (strike, war); severity wording: attack, war.",
+      "finding": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -166,107 +286,14 @@
       "sources": [
         "France 24"
       ],
-      "latest_utc": "2026-12-17T14:16:46+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (conflict, war); severity wording: dead, war; rising versus recent days: conflict.",
-      "finding": "Ukraine's Volodymyr Zelensky said Thursday he wanted peace in 2027 as he met EU chiefs after accusing US President Donald Trump of \"taking Russia's side\" in their latest clash over the Kremlin's war in Ukraine. Now grinding through its fifth year, the conflict has devastated large parts of Ukraine's east and south...",
+      "latest_utc": "2026-12-18T11:08:17+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (climate); severity wording: kill, attack, threat; rising versus recent days: climate.",
+      "finding": "An inquiry into last year's Bondi shootings cleared Australia's intelligence agencies from blame on Friday but said that Jewish Australians face a \"significant and continuing\" threat in a climate of anti-Semitism. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors – and dozens...",
       "links": [
         {
           "source": "France 24",
-          "title": "Zelensky gets EU show of support after Trump broadside",
-          "url": "https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Bank of England leaves interest rates on hold at 4%",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-17T13:03:21+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict); severity wording: critical, concern; rising versus recent days: conflict.",
-      "finding": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for higher winter energy bills fuelled by the conflict in...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Bank of England leaves interest rates on hold at 4%",
-          "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-      "score": 6.0,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-17T12:23:30+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); Technical (surveillance); severity wording: war.",
-      "finding": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-          "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-17T14:54:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (conflict, inflation, outbreak); severity wording: war; rising versus recent days: conflict.",
-      "finding": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "ECB raises interest rates again amid Iran war energy inflation",
-          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-17T12:30:24+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (strike); severity wording: kill, sanction.",
-      "finding": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-          "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
+          "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+          "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds"
         }
       ]
     }
@@ -274,16 +301,15 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 28 advancement stories from 12 of 12 technology sources, grouped into 27 distinct developments.",
-      "Top list ratings: Notable 8, Emerging 2; stages: Research 7, Launch 1, Development 1, Approval 1.",
-      "Field mix: Materials & Science 4, Chips & Hardware 2, AI & Computing 2, Energy & Climate 2, Space 2, Robotics & Mobility 1, Health & Biotech 1.",
-      "Rising topics versus recent days: material, artificial intelligence, esa, transistor."
+      "Found 30 advancement stories from 12 of 12 technology sources, grouped into 30 distinct developments.",
+      "Top list ratings: Notable 6, Emerging 4; stages: Launch 4, Research 3, Development 2, Approval 1.",
+      "Field mix: Space 3, AI & Computing 3, Materials & Science 2, Health & Biotech 1, Robotics & Mobility 1, Chips & Hardware 1, Energy & Climate 1.",
+      "Rising topics versus recent days: ai, esa, lunar."
     ],
     "rising_terms": [
-      "material",
-      "artificial intelligence",
+      "ai",
       "esa",
-      "transistor"
+      "lunar"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -302,56 +328,123 @@
     "items": [
       {
         "rank": 1,
-        "title": "Electronic DNA hardware platform brings four-base logic to a chip",
-        "score": 7.5,
+        "title": "Northern Coalsack Nebula",
+        "score": 7.0,
         "rating": "Notable",
-        "stage": "Research",
+        "stage": "Launch",
         "fields": [
-          "Chips & Hardware",
-          "Materials & Science"
+          "Space"
         ],
         "sources": [
-          "Phys.org Technology"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-16T17:00:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (chip, transistor); Materials & Science (material); progress signals: world's first, first, develop, new; stage: Research; rising versus recent days: material, transistor.",
-        "finding": "A research team has developed the world's first electronic DNA (eDNA) hardware platform. Inspired by biological DNA logic, the platform integrates advanced materials design, monolithic fabrication, electrochemical characterization and information processing to construct multilayer arrays of vertical organic...",
+        "latest_utc": "2026-12-17T17:13:58+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (esa, nasa, telescope); progress signals: first, release, new; stage: Launch; rising versus recent days: esa.",
+        "finding": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the...",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Electronic DNA hardware platform brings four-base logic to a chip",
-            "url": "https://techxplore.com/news/2026-12-electronic-dna-hardware-platform-base.html"
+            "source": "NASA News",
+            "title": "Northern Coalsack Nebula",
+            "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds",
-        "score": 7.5,
+        "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+        "score": 7.0,
         "rating": "Notable",
-        "stage": "Research",
+        "stage": "Launch",
         "fields": [
-          "AI & Computing",
-          "Robotics & Mobility"
+          "Space"
         ],
         "sources": [
-          "Phys.org Technology"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-16T16:20:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); Robotics & Mobility (drone); progress signals: first, develop, new; stage: Research; rising versus recent days: artificial intelligence.",
-        "finding": "Researchers at the University of Tennessee, Knoxville, and their collaborators have developed a new artificial intelligence framework, GeoWind2Plan, that quickly predicts average wind patterns around buildings and uses those predictions to help drones plan flights that consume less energy and increase the efficiency...",
+        "latest_utc": "2026-12-17T16:52:46+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (lunar, mars, nasa); progress signals: first, release; stage: Launch; rising versus recent days: lunar.",
+        "finding": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar...",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Drones can plan more energy-efficient urban routes using AI that maps winds in seconds",
-            "url": "https://techxplore.com/news/2026-12-drones-energy-efficient-urban-routes.html"
+            "source": "NASA News",
+            "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+            "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
           }
         ]
       },
       {
         "rank": 3,
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Approval",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-18T02:01:55+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, data center); progress signals: approv, new; stage: Approval; rising versus recent days: ai.",
+        "finding": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-17T18:42:51+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: release, new; stage: Launch; rising versus recent days: ai.",
+        "finding": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+            "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Mistral takes aim at China’s open AI dominance with two new models",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-17T18:29:37+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: release, new; stage: Launch; rising versus recent days: ai.",
+        "finding": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Mistral takes aim at China’s open AI dominance with two new models",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-        "score": 7.0,
+        "score": 6.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
@@ -361,7 +454,7 @@
           "ScienceDaily Technology"
         ],
         "latest_utc": "2026-12-17T05:50:58+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new, advance; stage: Research; rising versus recent days: material.",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new, advance; stage: Research.",
         "finding": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
         "links": [
           {
@@ -372,125 +465,79 @@
         ]
       },
       {
-        "rank": 4,
-        "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Research",
+        "rank": 7,
+        "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Development",
         "fields": [
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-16T01:53:22+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Chips & Hardware (chip, transistor); progress signals: breakthrough, develop, new; stage: Research; rising versus recent days: transistor.",
-        "finding": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm"
-          }
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Turning carbon dioxide emissions into electronics and infrastructure",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Energy & Climate",
-          "Materials & Science"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-16T16:40:12+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (carbon capture); Materials & Science (material); progress signals: demonstrat, new; stage: Research; rising versus recent days: material.",
-        "finding": "To curb climate change, we will need to remove excess carbon dioxide from the atmosphere. In addition to capturing and storing carbon in plants via photosynthesis, technological solutions can accelerate this drawdown. In a recent paper published in Green Chemistry, Stanford researchers demonstrated a new process for...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Turning carbon dioxide emissions into electronics and infrastructure",
-            "url": "https://techxplore.com/news/2026-12-carbon-dioxide-emissions-electronics-infrastructure.html"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
+          "Health & Biotech",
           "Space"
         ],
         "sources": [
           "NASA News"
         ],
-        "latest_utc": "2026-12-16T21:08:26+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, telescope); progress signals: first, unveil, new; stage: Launch.",
-        "finding": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries...",
+        "latest_utc": "2026-12-17T23:11:51+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Health & Biotech (gene); Space (lunar, moon, nasa); progress signals: first; stage: Development; rising versus recent days: lunar.",
+        "finding": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar...",
         "links": [
           {
             "source": "NASA News",
-            "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-            "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "A vision-language model that uses the trees to see the forest",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-16T15:20:03+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (language model); progress signals: first, achieve, develop, new; stage: Research.",
-        "finding": "Inspired by human perception, a new vision-language model developed at University of Michigan Engineering outcompetes previous models at matching images to long, detailed captions without extra labeling by humans. CAFT, short for Cross-domain Alignment of Forest and Trees, achieves this by identifying individual...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "A vision-language model that uses the trees to see the forest",
-            "url": "https://techxplore.com/news/2026-12-vision-language-trees-forest.html"
+            "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+            "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
           }
         ]
       },
       {
         "rank": 8,
-        "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Development",
+        "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
         "fields": [
-          "Space"
+          "Robotics & Mobility"
         ],
         "sources": [
-          "ScienceDaily Technology"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-16T00:19:24+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (nasa, telescope); progress signals: breakthrough, demonstrat; stage: Development.",
-        "finding": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs...",
+        "latest_utc": "2026-12-18T12:10:39+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (autonomous, drone, robot); progress signals: discover, new; stage: Research.",
+        "finding": "When it comes to discovering new and efficient ways to control swarms of robotic drones in unpredictable environments, University of Florida researcher Eakta Jain looked to an unlikely source for inspiration—sheepdogs.",
         "links": [
           {
-            "source": "ScienceDaily Technology",
-            "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+            "source": "Phys.org Technology",
+            "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
+            "url": "https://techxplore.com/news/2026-12-sheepdogs-lessons-autonomous-robot-swarms.html"
           }
         ]
       },
       {
         "rank": 9,
-        "title": "Beyond paper: New pulping process could give mills a source of renewable chemicals",
-        "score": 5.5,
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "BBC Technology"
+        ],
+        "latest_utc": "2026-12-17T02:23:09+00:00",
+        "rationale": "Reported by 1 source (BBC Technology); fields: Chips & Hardware (chip); progress signals: first, advance; stage: Development.",
+        "finding": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+        "links": [
+          {
+            "source": "BBC Technology",
+            "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+            "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Laser pulses reveal how electrons shed energy in working solar cells",
+        "score": 4.5,
         "rating": "Emerging",
         "stage": "Research",
         "fields": [
@@ -500,37 +547,14 @@
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-16T16:00:09+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (renewable); Materials & Science (material); progress signals: develop, new; stage: Research; rising versus recent days: material.",
-        "finding": "A new pulping process could help mills diversify beyond paper production, turning wood components normally burned for energy into valuable ingredients for renewable chemicals and materials. The process, described in Nature, was developed by an international team led by researchers at Switzerland's École Polytechnique...",
+        "latest_utc": "2026-12-17T20:20:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); Materials & Science (laser); progress signals: first; stage: Research.",
+        "finding": "What happens when sunlight is converted into electricity? Using ultrashort laser pulses and the solar cell's own electrical current, researchers in Lund have tracked what happens during the first trillionths of a second after a solar cell absorbs light.",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "Beyond paper: New pulping process could give mills a source of renewable chemicals",
-            "url": "https://techxplore.com/news/2026-12-paper-pulping-mills-source-renewable.html"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Approval",
-        "fields": [
-          "Health & Biotech"
-        ],
-        "sources": [
-          "Ars Technica"
-        ],
-        "latest_utc": "2026-12-15T23:33:33+00:00",
-        "rationale": "Reported by 1 source (Ars Technica); fields: Health & Biotech (cancer); progress signals: approv; stage: Approval.",
-        "finding": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-        "links": [
-          {
-            "source": "Ars Technica",
-            "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-            "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+            "title": "Laser pulses reveal how electrons shed energy in working solar cells",
+            "url": "https://techxplore.com/news/2026-12-laser-pulses-reveal-electrons-energy.html"
           }
         ]
       }
