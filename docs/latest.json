@@ -1,25 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-19T11:58:23.393663+00:00",
+  "generated_utc": "2026-12-19T14:40:41.773521+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 461 items from 13 of 13 sources; 86 matched a perspective and were grouped into 85 distinct issues.",
-    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
-    "Perspective mix: Technical 7, Social 5, Cultural 4.",
-    "Rising topics versus recent days: phishing, infrastructure, vulnerabilit*, public health, refugee, surveillance, cost of living, riot."
+    "Scanned 463 items from 13 of 13 sources; 89 matched a perspective and were grouped into 88 distinct issues.",
+    "Top list ratings: High 3, Elevated 7 (9 threats, 1 watch items).",
+    "Perspective mix: Social 9, Technical 2, Cultural 2.",
+    "Rising topics versus recent days: refugee, cost of living, displace*, riot, surveillance, blackout, outbreak, public health.",
+    "Most widely reported: \"France deploys police and imposes restrictions ahead of cost of living protests\" (2 sources)."
   ],
   "rising_terms": [
-    "phishing",
-    "infrastructure",
-    "vulnerabilit*",
-    "public health",
     "refugee",
-    "surveillance",
     "cost of living",
-    "riot"
+    "displace*",
+    "riot",
+    "surveillance",
+    "blackout",
+    "outbreak",
+    "public health"
   ],
   "feed_status": {
-    "BBC World": "ok (22 items)",
+    "BBC World": "ok (24 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -36,108 +37,54 @@
   "issues": [
     {
       "rank": 1,
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "title": "War in Gaza: Displaced families face flooding and risk of disease",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
+        "Social",
         "Technical"
       ],
       "sources": [
-        "CISA Advisories (US Gov)"
+        "France 24"
       ],
-      "latest_utc": "2026-12-18T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, vulnerabilit); severity wording: attack, exploit, threat, escalat; rising versus recent days: vulnerabilit*.",
-      "finding": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted...",
+      "latest_utc": "2026-12-19T14:03:30+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (displace, humanitarian, war); Technical (infrastructure); severity wording: critical, war; rising versus recent days: displace*.",
+      "finding": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents, leaving them particularly vulnerable to the harsh weather conditions and their impact on infrastructure and health.",
       "links": [
         {
-          "source": "CISA Advisories (US Gov)",
-          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+          "source": "France 24",
+          "title": "War in Gaza: Displaced families face flooding and risk of disease",
+          "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Inductive Automation Ignition",
-      "score": 8.0,
+      "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+      "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
         "Cultural",
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "CISA Advisories (US Gov)"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-17T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (automation, cyber, infrastructure); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive...",
+      "latest_utc": "2026-12-19T13:00:36+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (misinformation, trust); Social (outbreak); severity wording: critical; rising versus recent days: outbreak.",
+      "finding": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical moments With a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead azide in Iowa, 2026 was a year of mistrust and panic online – one that was amplified by the Trump...",
       "links": [
         {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Inductive Automation Ignition",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+          "source": "The Guardian World",
+          "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "OFFIS DCMTK",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-17T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, public health, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "OFFIS DCMTK",
-          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Oxford Instruments Imaris Viewer",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "CISA Advisories (US Gov)"
-      ],
-      "latest_utc": "2026-12-17T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, public health, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford...",
-      "links": [
-        {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Oxford Instruments Imaris Viewer",
-          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "Two Iranian men jailed for spying on UK-based journalists",
       "score": 7.0,
       "rating": "High",
@@ -161,7 +108,30 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "title": "Refugee in Hull filmed beng kicked in face launches legal bid after police shut case",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-19T14:00:39+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (refugee); severity wording: attack, warning; rising versus recent days: refugee.",
+      "finding": "Mustafa Yagoub Bashara was knocked unconscious by a white man in filmed attack Warning: this article contains graphic content that some people may find upsetting A Sudanese refugee who was kicked in the face by a white man and knocked unconscious has vowed to seek justice after police closed an investigation into the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Refugee in Hull filmed beng kicked in face launches legal bid after police shut case",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "India’s food safety crisis: A growing threat to public health",
       "score": 6.5,
       "rating": "Elevated",
@@ -184,6 +154,29 @@
       ]
     },
     {
+      "rank": 6,
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-19T06:49:56+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (climate, displace); severity wording: kill; rising versus recent days: displace*.",
+      "finding": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+        }
+      ]
+    },
+    {
       "rank": 7,
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
       "score": 6.5,
@@ -196,7 +189,7 @@
         "The Guardian World"
       ],
       "latest_utc": "2026-12-18T17:58:54+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (outbreak, public health); severity wording: kill, crisis, exploit, concern; rising versus recent days: public health.",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (outbreak, public health); severity wording: kill, crisis, exploit, concern; rising versus recent days: outbreak, public health.",
       "finding": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the...",
       "links": [
         {
@@ -231,47 +224,53 @@
     },
     {
       "rank": 9,
-      "title": "Lantronix Inc. EDS5000",
-      "score": 6.5,
+      "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+      "score": 5.5,
       "rating": "Elevated",
-      "type": "Threat",
+      "type": "Watch",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "CISA Advisories (US Gov)"
+        "Al Jazeera",
+        "France 24"
       ],
-      "latest_utc": "2026-12-17T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1...",
+      "latest_utc": "2026-12-19T14:08:11+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, France 24); perspectives: Social (cost of living, protest); severity wording: protest, ban; rising versus recent days: cost of living.",
+      "finding": "Joseph Downing, Senior Lecturer in Politics and International Relations, is our guest.",
       "links": [
         {
-          "source": "CISA Advisories (US Gov)",
-          "title": "Lantronix Inc. EDS5000",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+          "source": "France 24",
+          "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+          "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "France deploys police nationwide ahead of cost-of-living protests",
+          "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "DPS Telecom NetGuardian832-G5",
-      "score": 6.5,
+      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "CISA Advisories (US Gov)"
+        "Al Jazeera"
       ],
-      "latest_utc": "2026-12-17T12:00:00+00:00",
-      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
-      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328...",
+      "latest_utc": "2026-12-19T14:07:34+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (strike); severity wording: kill.",
+      "finding": "Headline only - open the source for detail.",
       "links": [
         {
-          "source": "CISA Advisories (US Gov)",
-          "title": "DPS Telecom NetGuardian832-G5",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+          "source": "Al Jazeera",
+          "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
         }
       ]
     }
@@ -279,14 +278,13 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 31 advancement stories from 12 of 12 technology sources, grouped into 31 distinct developments.",
-      "Top list ratings: Major 2, Notable 7, Emerging 1; stages: Launch 4, Research 4, Approval 1, Development 1.",
-      "Field mix: Space 5, AI & Computing 4, Robotics & Mobility 4, Energy & Climate 2, Connectivity 1, Health & Biotech 1, Materials & Science 1.",
-      "Rising topics versus recent days: ai, robot*, nasa, moon, aircraft, orbit*, renewable."
+      "Found 22 advancement stories from 11 of 12 technology sources, grouped into 22 distinct developments.",
+      "Top list ratings: Major 2, Notable 8; stages: Launch 6, Research 3, Approval 1.",
+      "Field mix: AI & Computing 6, Space 5, Energy & Climate 2, Robotics & Mobility 2, Connectivity 1, Health & Biotech 1.",
+      "Rising topics versus recent days: ai, nasa, moon, aircraft, orbit*, renewable."
     ],
     "rising_terms": [
       "ai",
-      "robot*",
       "nasa",
       "moon",
       "aircraft",
@@ -301,7 +299,7 @@
       "Wired": "ok (50 items)",
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
-      "Phys.org Technology": "ok (30 items)",
+      "Phys.org Technology": "FAILED - [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
       "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
@@ -348,7 +346,7 @@
           "NASA News"
         ],
         "latest_utc": "2026-12-18T15:42:24+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Health & Biotech (therapy); Robotics & Mobility (robot); Space (moon, nasa); progress signals: breakthrough, announce, new, advance; stage: Research; rising versus recent days: moon, nasa, robot*.",
+        "rationale": "Reported by 1 source (NASA News); fields: Health & Biotech (therapy); Robotics & Mobility (robot); Space (moon, nasa); progress signals: breakthrough, announce, new, advance; stage: Research; rising versus recent days: moon, nasa.",
         "finding": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase...",
         "links": [
           {
@@ -478,29 +476,6 @@
       },
       {
         "rank": 8,
-        "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-18T12:10:39+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (autonomous, drone, robot); progress signals: discover, new; stage: Research; rising versus recent days: robot*.",
-        "finding": "When it comes to discovering new and efficient ways to control swarms of robotic drones in unpredictable environments, University of Florida researcher Eakta Jain looked to an unlikely source for inspiration—sheepdogs.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
-            "url": "https://techxplore.com/news/2026-12-sheepdogs-lessons-autonomous-robot-swarms.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
         "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
         "score": 6.0,
         "rating": "Notable",
@@ -523,26 +498,48 @@
         ]
       },
       {
-        "rank": 10,
-        "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Development",
+        "rank": 9,
+        "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
         "fields": [
-          "Materials & Science",
-          "Robotics & Mobility"
+          "AI & Computing"
         ],
         "sources": [
-          "Phys.org Technology"
+          "Wired"
         ],
-        "latest_utc": "2026-12-18T15:00:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); Robotics & Mobility (robot); progress signals: faster, advance; stage: Development; rising versus recent days: robot*.",
-        "finding": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have more rigid bodies or soft tails to propel...",
+        "latest_utc": "2026-12-17T18:42:51+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: release, new; stage: Launch; rising versus recent days: ai.",
+        "finding": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-            "url": "https://techxplore.com/news/2026-12-tough-hydrogels-soft-robotic-fish.html"
+            "source": "Wired",
+            "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+            "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-17T18:29:37+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: release, new; stage: Launch; rising versus recent days: ai.",
+        "finding": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
           }
         ]
       }
