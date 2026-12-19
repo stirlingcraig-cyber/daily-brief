@@ -1,0 +1,551 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-19T11:58:23.393663+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 461 items from 13 of 13 sources; 86 matched a perspective and were grouped into 85 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
+    "Perspective mix: Technical 7, Social 5, Cultural 4.",
+    "Rising topics versus recent days: phishing, infrastructure, vulnerabilit*, public health, refugee, surveillance, cost of living, riot."
+  ],
+  "rising_terms": [
+    "phishing",
+    "infrastructure",
+    "vulnerabilit*",
+    "public health",
+    "refugee",
+    "surveillance",
+    "cost of living",
+    "riot"
+  ],
+  "feed_status": {
+    "BBC World": "ok (22 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (139 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-18T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Technical (cyber, vulnerabilit); severity wording: attack, exploit, threat, escalat; rising versus recent days: vulnerabilit*.",
+      "finding": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Inductive Automation Ignition",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (trust); Technical (automation, cyber, infrastructure); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Inductive Automation Ignition",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "OFFIS DCMTK",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Cultural (identity); Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, public health, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "OFFIS DCMTK",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Oxford Instruments Imaris Viewer",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Social (public health); Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, public health, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Oxford Instruments Imaris Viewer",
+          "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-18T01:34:24+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis, language); Technical (surveillance); severity wording: critical; rising versus recent days: surveillance.",
+      "finding": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convicted last month of carrying out...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Two Iranian men jailed for spying on UK-based journalists",
+          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "India’s food safety crisis: A growing threat to public health",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-19T11:00:00+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (public health); severity wording: crisis, threat; rising versus recent days: public health.",
+      "finding": "From toxic chemicals to unhygienic kitchens, 101 East investigates India's food safety crisis.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "India’s food safety crisis: A growing threat to public health",
+          "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-18T17:58:54+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (outbreak, public health); severity wording: kill, crisis, exploit, concern; rising versus recent days: public health.",
+      "finding": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-18T17:17:44+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (conflict, cost of living, war); severity wording: war, escalat; rising versus recent days: cost of living.",
+      "finding": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Miliband warns US against renewing hostilities against Iran",
+          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Lantronix Inc. EDS5000",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack, exploit; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "Lantronix Inc. EDS5000",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "DPS Telecom NetGuardian832-G5",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "CISA Advisories (US Gov)"
+      ],
+      "latest_utc": "2026-12-17T12:00:00+00:00",
+      "rationale": "Reported by 1 source (CISA Advisories (US Gov)); perspectives: Technical (cyber, infrastructure, phishing); severity wording: critical, attack; rising versus recent days: infrastructure, phishing, vulnerabilit*.",
+      "finding": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328...",
+      "links": [
+        {
+          "source": "CISA Advisories (US Gov)",
+          "title": "DPS Telecom NetGuardian832-G5",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 31 advancement stories from 12 of 12 technology sources, grouped into 31 distinct developments.",
+      "Top list ratings: Major 2, Notable 7, Emerging 1; stages: Launch 4, Research 4, Approval 1, Development 1.",
+      "Field mix: Space 5, AI & Computing 4, Robotics & Mobility 4, Energy & Climate 2, Connectivity 1, Health & Biotech 1, Materials & Science 1.",
+      "Rising topics versus recent days: ai, robot*, nasa, moon, aircraft, orbit*, renewable."
+    ],
+    "rising_terms": [
+      "ai",
+      "robot*",
+      "nasa",
+      "moon",
+      "aircraft",
+      "orbit*",
+      "renewable"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Powering Progress With Renewable Energy",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Connectivity",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-18T19:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, data center, neural network); Connectivity (network); Energy & Climate (grid, renewable); progress signals: release, achieve, develop, new; stage: Launch; rising versus recent days: ai, renewable.",
+        "finding": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Powering Progress With Renewable Energy",
+            "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Research",
+        "fields": [
+          "Health & Biotech",
+          "Robotics & Mobility",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-18T15:42:24+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Health & Biotech (therapy); Robotics & Mobility (robot); Space (moon, nasa); progress signals: breakthrough, announce, new, advance; stage: Research; rising versus recent days: moon, nasa, robot*.",
+        "finding": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+            "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Why Tonga Is Betting on Underwater Volcano Power",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Energy & Climate"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-18T14:00:01+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (software); Energy & Climate (battery, renewable, solar); progress signals: first, develop, new; stage: Research; rising versus recent days: renewable.",
+        "finding": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Why Tonga Is Betting on Underwater Volcano Power",
+            "url": "https://spectrum.ieee.org/tonga-offshore-geothermal"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-18T23:22:21+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: release, demonstrat, innovation; stage: Launch; rising versus recent days: nasa.",
+        "finding": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+            "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-18T22:19:44+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: launch, introduc; stage: Launch; rising versus recent days: ai.",
+        "finding": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-18T20:21:49+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, orbit); progress signals: launch, demonstrat, develop, new; stage: Launch; rising versus recent days: nasa, orbit*.",
+        "finding": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+            "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "NASA Takes Quantum Communications to Skies",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Robotics & Mobility",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-18T19:22:10+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: AI & Computing (quantum); Robotics & Mobility (aircraft); Space (nasa); progress signals: first; stage: Research; rising versus recent days: aircraft, nasa.",
+        "finding": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Takes Quantum Communications to Skies",
+            "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-18T12:10:39+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (autonomous, drone, robot); progress signals: discover, new; stage: Research; rising versus recent days: robot*.",
+        "finding": "When it comes to discovering new and efficient ways to control swarms of robotic drones in unpredictable environments, University of Florida researcher Eakta Jain looked to an unlikely source for inspiration—sheepdogs.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Looking to sheepdogs for lessons in controlling autonomous robot swarms",
+            "url": "https://techxplore.com/news/2026-12-sheepdogs-lessons-autonomous-robot-swarms.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Approval",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-18T00:34:06+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: Space (orbit); progress signals: approv, new; stage: Approval; rising versus recent days: orbit*.",
+        "finding": "Also helpfully close to ‘world’s busiest’ re-entry range",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Australia approves a new spaceport way down south with good access to desirable orbits",
+            "url": "https://www.theregister.com/offbeat/2026/12/18/australia-approves-a-new-spaceport-way-down-south-with-good-access-to-desirable-orbits/5317566"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-18T15:00:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); Robotics & Mobility (robot); progress signals: faster, advance; stage: Development; rising versus recent days: robot*.",
+        "finding": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have more rigid bodies or soft tails to propel...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
+            "url": "https://techxplore.com/news/2026-12-tough-hydrogels-soft-robotic-fish.html"
+          }
+        ]
+      }
+    ]
+  }
+}
