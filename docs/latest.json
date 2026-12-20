@@ -1,23 +1,21 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-20T12:07:46.595260+00:00",
+  "generated_utc": "2026-12-20T14:52:28.219305+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 459 items from 13 of 13 sources; 76 matched a perspective and were grouped into 69 distinct issues.",
-    "Top list ratings: High 5, Elevated 5 (9 threats, 1 watch items).",
-    "Perspective mix: Social 7, Technical 6, Cultural 3.",
-    "Rising topics versus recent days: protest, poverty, outage, unrest, blackout.",
+    "Scanned 407 items from 12 of 13 sources; 76 matched a perspective and were grouped into 71 distinct issues.",
+    "Top list ratings: High 2, Elevated 8 (9 threats, 1 watch items).",
+    "Perspective mix: Social 6, Technical 5, Cultural 1.",
+    "Rising topics versus recent days: protest, poverty, unrest.",
     "Most widely reported: \"Cyberattack hits Australia’s Home Affairs Department\" (3 sources)."
   ],
   "rising_terms": [
     "protest",
     "poverty",
-    "outage",
-    "unrest",
-    "blackout"
+    "unrest"
   ],
   "feed_status": {
-    "BBC World": "ok (24 items)",
+    "BBC World": "ok (22 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -28,36 +26,12 @@
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
-    "The Register": "ok (50 items)",
+    "The Register": "FAILED - HTTP 403",
     "CISA Advisories (US Gov)": "ok (30 items)"
   },
   "issues": [
     {
       "rank": 1,
-      "title": "Nigeria faces widespread electricity outage",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-19T21:17:44+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (famine, war); Technical (outage); severity wording: war, crisis, collapse, outage; rising versus recent days: outage.",
-      "finding": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Nigeria faces widespread electricity outage",
-          "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Cyberattack hits Australia’s Home Affairs Department",
       "score": 7.5,
       "rating": "High",
@@ -88,16 +62,11 @@
           "source": "BBC World",
           "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
           "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Australia’s Department of Home Affairs hit by cyberattack",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
         }
       ]
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
       "score": 7.0,
       "rating": "High",
@@ -126,55 +95,7 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-19T22:56:56+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (war); Technical (blackout); severity wording: war; rising versus recent days: blackout.",
-      "finding": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France 24's Mélina Huet and Assiya Hamza went to explore Ukraine's underground music scene, with the beat pulsing as war...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-          "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-19T18:33:53+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (speech); Social (crime); severity wording: kill.",
-      "finding": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison for a crime he did not commit, telling him: “The world you...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years"
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 3,
       "title": "Bangladesh deploys thousands of security personnel after protest deaths",
       "score": 6.5,
       "rating": "Elevated",
@@ -197,30 +118,7 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-20T02:27:23+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, cyber, data breach); severity wording: attack, breach, outage; rising versus recent days: outage.",
-      "finding": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 4,
       "title": "Police and courts crack down on France’s pre-Christmas protests",
       "score": 6.5,
       "rating": "Elevated",
@@ -243,33 +141,130 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
-      "score": 6.0,
+      "rank": 5,
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-19T23:05:29+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (ai); severity wording: dead.",
+      "finding": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-20T14:00:07+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, cyber, software); severity wording: attack, breach.",
+      "finding": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
         "Social"
       ],
       "sources": [
-        "France 24"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-20T05:43:51+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (culture); Social (war); severity wording: war.",
-      "finding": "In Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes. In 2023, the Some People collective opened the Centre for New Culture in a former Soviet factory, aiming to keep young creative people in Ukraine's second-largest city. The centre now hosts...",
+      "latest_utc": "2026-12-20T13:30:12+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); severity wording: attack, war, escalat.",
+      "finding": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was...",
       "links": [
         {
-          "source": "France 24",
-          "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
-          "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine"
+          "source": "The Guardian World",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-20T12:46:41+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: war, threat.",
+      "finding": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+          "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-20T12:33:11+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (displace); severity wording: deadly, kill, attack, emergency.",
+      "finding": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 10,
       "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-      "score": 6.0,
+      "score": 5.0,
       "rating": "Elevated",
       "type": "Watch",
       "perspectives": [
@@ -280,7 +275,7 @@
         "DW (Germany)"
       ],
       "latest_utc": "2026-12-19T20:47:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (tradition); Technical (outage); severity wording: outage; rising versus recent days: outage.",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (tradition); Technical (outage); severity wording: outage.",
       "finding": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
       "links": [
         {
@@ -294,12 +289,13 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 13 advancement stories from 11 of 12 technology sources, grouped into 13 distinct developments.",
-      "Top list ratings: Major 1, Notable 7, Emerging 2; stages: Launch 5, Research 3, Approval 1, Development 1.",
-      "Field mix: Space 5, AI & Computing 5, Robotics & Mobility 3, Energy & Climate 2, Health & Biotech 1, Connectivity 1, Chips & Hardware 1.",
-      "Rising topics versus recent days: aircraft, moon."
+      "Found 18 advancement stories from 11 of 12 technology sources, grouped into 18 distinct developments.",
+      "Top list ratings: Major 1, Notable 6, Emerging 3; stages: Launch 5, Research 3, Approval 1, Development 1.",
+      "Field mix: AI & Computing 5, Space 4, Robotics & Mobility 4, Health & Biotech 1, Energy & Climate 1, Connectivity 1, Chips & Hardware 1, Materials & Science 1.",
+      "Rising topics versus recent days: robot*, aircraft, moon."
     ],
     "rising_terms": [
+      "robot*",
       "aircraft",
       "moon"
     ],
@@ -311,11 +307,11 @@
       "Wired": "ok (50 items)",
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
-      "Phys.org Technology": "FAILED - [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "Phys.org Technology": "ok (30 items)",
       "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
-      "The Register": "ok (50 items)"
+      "The Register": "FAILED - HTTP 403"
     },
     "items": [
       {
@@ -333,7 +329,7 @@
           "NASA News"
         ],
         "latest_utc": "2026-12-18T15:42:24+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Health & Biotech (therapy); Robotics & Mobility (robot); Space (moon, nasa); progress signals: breakthrough, announce, new, advance; stage: Research; rising versus recent days: moon.",
+        "rationale": "Reported by 1 source (NASA News); fields: Health & Biotech (therapy); Robotics & Mobility (robot); Space (moon, nasa); progress signals: breakthrough, announce, new, advance; stage: Research; rising versus recent days: moon, robot*.",
         "finding": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase...",
         "links": [
           {
@@ -394,30 +390,6 @@
       },
       {
         "rank": 4,
-        "title": "Why Tonga Is Betting on Underwater Volcano Power",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Energy & Climate"
-        ],
-        "sources": [
-          "IEEE Spectrum"
-        ],
-        "latest_utc": "2026-12-18T14:00:01+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (software); Energy & Climate (battery, renewable, solar); progress signals: first, develop, new; stage: Research.",
-        "finding": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds...",
-        "links": [
-          {
-            "source": "IEEE Spectrum",
-            "title": "Why Tonga Is Betting on Underwater Volcano Power",
-            "url": "https://spectrum.ieee.org/tonga-offshore-geothermal"
-          }
-        ]
-      },
-      {
-        "rank": 5,
         "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
         "score": 6.0,
         "rating": "Notable",
@@ -440,7 +412,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
         "score": 6.0,
         "rating": "Notable",
@@ -463,7 +435,7 @@
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
         "score": 6.0,
         "rating": "Notable",
@@ -486,7 +458,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "title": "NASA Takes Quantum Communications to Skies",
         "score": 6.0,
         "rating": "Notable",
@@ -511,48 +483,72 @@
         ]
       },
       {
-        "rank": 9,
-        "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-        "score": 5.0,
+        "rank": 8,
+        "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
+        "score": 5.5,
         "rating": "Emerging",
         "stage": "Development",
+        "fields": [
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-18T15:00:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); Robotics & Mobility (robot); progress signals: faster, advance; stage: Development; rising versus recent days: robot*.",
+        "finding": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have more rigid bodies or soft tails to propel...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
+            "url": "https://techxplore.com/news/2026-12-tough-hydrogels-soft-robotic-fish.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
         "fields": [
           "Robotics & Mobility"
         ],
         "sources": [
-          "NASA News"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-19T03:21:02+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Robotics & Mobility (aircraft); progress signals: new, advance; stage: Development; rising versus recent days: aircraft.",
-        "finding": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft...",
+        "latest_utc": "2026-12-19T16:10:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (3d print, manufactur, robot); progress signals: develop, new; stage: Research; rising versus recent days: robot*.",
+        "finding": "Transparent, fluid-filled tubes shaped like spaghetti form the structure of newly designed artificial muscles, or actuators, developed by Northwestern University researchers. Using a simplified manufacturing method, engineers rapidly design and 3D print customizable artificial muscles in a multitude of shapes and...",
         "links": [
           {
-            "source": "NASA News",
-            "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-            "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+            "source": "Phys.org Technology",
+            "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
+            "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html"
           }
         ]
       },
       {
         "rank": 10,
-        "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+        "title": "A new machine‑resistant font confounds AI crawlers to help protect creative work",
         "score": 5.0,
         "rating": "Emerging",
         "stage": "Launch",
         "fields": [
-          "Space"
+          "AI & Computing"
         ],
         "sources": [
-          "NASA News"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-18T16:56:28+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (moon, nasa, spacecraft); progress signals: launch; stage: Launch; rising versus recent days: moon.",
-        "finding": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the...",
+        "latest_utc": "2026-12-19T13:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: introduc, new; stage: Launch.",
+        "finding": "Creatives throughout the world are calling on artificial intelligence (AI) companies to ask permission to use their work and lobbying governments to introduce protections.",
         "links": [
           {
-            "source": "NASA News",
-            "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-            "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+            "source": "Phys.org Technology",
+            "title": "A new machine‑resistant font confounds AI crawlers to help protect creative work",
+            "url": "https://techxplore.com/news/2026-12-machineresistant-font-confounds-ai-crawlers.html"
           }
         ]
       }
