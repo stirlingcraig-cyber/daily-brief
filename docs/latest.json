@@ -1,21 +1,23 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-20T14:52:28.219305+00:00",
+  "generated_utc": "2026-12-21T15:07:34.233434+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 407 items from 12 of 13 sources; 76 matched a perspective and were grouped into 71 distinct issues.",
-    "Top list ratings: High 2, Elevated 8 (9 threats, 1 watch items).",
-    "Perspective mix: Social 6, Technical 5, Cultural 1.",
-    "Rising topics versus recent days: protest, poverty, unrest.",
-    "Most widely reported: \"Cyberattack hits Australia’s Home Affairs Department\" (3 sources)."
+    "Scanned 467 items from 13 of 13 sources; 79 matched a perspective and were grouped into 70 distinct issues.",
+    "Top list ratings: High 1, Elevated 9 (10 threats, 0 watch items).",
+    "Perspective mix: Social 7, Cultural 3, Technical 3.",
+    "Rising topics versus recent days: protest, media, education, homeless*, asylum.",
+    "Most widely reported: \"His stunning exam results sparked suspicions of AI cheating - then he was found dead\" (2 sources)."
   ],
   "rising_terms": [
     "protest",
-    "poverty",
-    "unrest"
+    "media",
+    "education",
+    "homeless*",
+    "asylum"
   ],
   "feed_status": {
-    "BBC World": "ok (22 items)",
+    "BBC World": "ok (32 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -26,77 +28,37 @@
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
-    "The Register": "FAILED - HTTP 403",
+    "The Register": "ok (50 items)",
     "CISA Advisories (US Gov)": "ok (30 items)"
   },
   "issues": [
     {
       "rank": 1,
-      "title": "Cyberattack hits Australia’s Home Affairs Department",
-      "score": 7.5,
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
+        "Cultural",
         "Technical"
       ],
       "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW (Germany)"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-20T09:04:55+00:00",
-      "rationale": "Reported by 3 sources (Al Jazeera, BBC World, DW (Germany)); perspectives: Technical (cyber); severity wording: breach, attack.",
-      "finding": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+      "latest_utc": "2026-12-21T14:31:15+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Technical (ai); severity wording: kill; rising versus recent days: media.",
+      "finding": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of...",
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "Cyberattack hits Australia’s Home Affairs Department",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "Australia's Home Affairs Department hit in latest cyberattack",
-          "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "BBC World",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+          "source": "The Guardian World",
+          "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+          "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-20T10:14:56+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (war); Technical (robot); severity wording: kill, war.",
-      "finding": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves.",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-          "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone"
-        },
-        {
-          "source": "France 24",
-          "title": "Russian drones turn Ukrainian city into kill zone",
-          "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Bangladesh deploys thousands of security personnel after protest deaths",
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -104,22 +66,68 @@
         "Social"
       ],
       "sources": [
-        "France 24"
+        "Al Jazeera"
       ],
-      "latest_utc": "2026-12-20T10:28:20+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
-      "finding": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
+      "latest_utc": "2026-12-21T11:59:08+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
+      "finding": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
       "links": [
         {
-          "source": "France 24",
-          "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-          "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+          "source": "Al Jazeera",
+          "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-21T09:47:43+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Cultural (identity, media); severity wording: kill; rising versus recent days: media.",
+      "finding": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-21T03:08:48+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (protest); severity wording: deadly, kill, protest; rising versus recent days: protest.",
+      "finding": "One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+          "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -129,19 +137,77 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-19T19:19:10+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, unrest); severity wording: critical, banned, protest; rising versus recent days: protest, unrest.",
-      "finding": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas....",
+      "latest_utc": "2026-12-21T02:00:16+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
+      "finding": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Police and courts crack down on France’s pre-Christmas protests",
-          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-20T15:40:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
+      "finding": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-21T13:47:40+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (humanitarian, war); Technical (ai); severity wording: war.",
+      "finding": "French Foreign Minister Jean-Noël Barrot on Monday said the door to Gaza \"has opened a crack – and it must never close again, not to humanitarian aid, not to journalists and not to diplomats\", as he became the first foreign minister since the start of the war to briefly enter the ravaged territory to deliver aid.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+          "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"
+        },
+        {
+          "source": "France 24",
+          "title": "France's Barrot first FM to enter Gaza since war",
+          "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war"
+        },
+        {
+          "source": "France 24",
+          "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+          "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "score": 5.5,
       "rating": "Elevated",
@@ -170,77 +236,8 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-20T14:00:07+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, cyber, software); severity wording: attack, breach.",
-      "finding": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-20T13:30:12+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); severity wording: attack, war, escalat.",
-      "finding": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-20T12:46:41+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (war); severity wording: war, threat.",
-      "finding": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-          "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss"
-        }
-      ]
-    },
-    {
       "rank": 9,
-      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
       "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -248,40 +245,39 @@
         "Social"
       ],
       "sources": [
-        "Al Jazeera"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-20T12:33:11+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (displace); severity wording: deadly, kill, attack, emergency.",
-      "finding": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+      "latest_utc": "2026-12-21T12:49:50+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (crime); severity wording: deadly, kill, concern.",
+      "finding": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels says it is “deeply concerned” at reports that US intelligence...",
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-          "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss"
+          "source": "The Guardian World",
+          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-      "score": 5.0,
+      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+      "score": 5.5,
       "rating": "Elevated",
-      "type": "Watch",
+      "type": "Threat",
       "perspectives": [
-        "Cultural",
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "DW (Germany)"
+        "NPR World"
       ],
-      "latest_utc": "2026-12-19T20:47:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (tradition); Technical (outage); severity wording: outage.",
-      "finding": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+      "latest_utc": "2026-12-21T09:51:22+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Social (strike); severity wording: kill, attack.",
+      "finding": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
       "links": [
         {
-          "source": "DW (Germany)",
-          "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-          "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf"
+          "source": "NPR World",
+          "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
         }
       ]
     }
@@ -289,16 +285,12 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 18 advancement stories from 11 of 12 technology sources, grouped into 18 distinct developments.",
-      "Top list ratings: Major 1, Notable 6, Emerging 3; stages: Launch 5, Research 3, Approval 1, Development 1.",
-      "Field mix: AI & Computing 5, Space 4, Robotics & Mobility 4, Health & Biotech 1, Energy & Climate 1, Connectivity 1, Chips & Hardware 1, Materials & Science 1.",
-      "Rising topics versus recent days: robot*, aircraft, moon."
+      "Found 11 advancement stories from 12 of 12 technology sources, grouped into 11 distinct developments.",
+      "Top list ratings: Notable 2, Emerging 8; stages: Research 6, Development 2, Approval 1, Launch 1.",
+      "Field mix: AI & Computing 6, Chips & Hardware 2, Materials & Science 1, Robotics & Mobility 1, Health & Biotech 1.",
+      "No topics rising sharply versus recent days."
     ],
-    "rising_terms": [
-      "robot*",
-      "aircraft",
-      "moon"
-    ],
+    "rising_terms": [],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
       "IEEE Spectrum": "ok (30 items)",
@@ -311,244 +303,237 @@
       "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
-      "The Register": "FAILED - HTTP 403"
+      "The Register": "ok (50 items)"
     },
     "items": [
       {
         "rank": 1,
-        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-        "score": 8.0,
-        "rating": "Major",
-        "stage": "Research",
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Approval",
         "fields": [
-          "Health & Biotech",
-          "Robotics & Mobility",
-          "Space"
+          "AI & Computing"
         ],
         "sources": [
-          "NASA News"
+          "The Verge"
         ],
-        "latest_utc": "2026-12-18T15:42:24+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Health & Biotech (therapy); Robotics & Mobility (robot); Space (moon, nasa); progress signals: breakthrough, announce, new, advance; stage: Research; rising versus recent days: moon, robot*.",
-        "finding": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase...",
+        "latest_utc": "2026-12-21T14:00:00+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: first, approv; stage: Approval.",
+        "finding": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including...",
         "links": [
           {
-            "source": "NASA News",
-            "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-            "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+            "source": "The Verge",
+            "title": "Instinct is the first AI agent given access to Amazon listings",
+            "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "Powering Progress With Renewable Energy",
-        "score": 7.0,
+        "title": "Scientists discover a better way to make materials glow in the dark",
+        "score": 6.0,
         "rating": "Notable",
-        "stage": "Launch",
+        "stage": "Research",
         "fields": [
-          "AI & Computing",
-          "Connectivity",
-          "Energy & Climate"
+          "Materials & Science"
         ],
         "sources": [
-          "IEEE Spectrum"
+          "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-18T19:00:01+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, data center, neural network); Connectivity (network); Energy & Climate (grid, renewable); progress signals: release, achieve, develop, new; stage: Launch.",
-        "finding": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title...",
+        "latest_utc": "2026-12-21T04:01:18+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, discover, more efficient, new; stage: Research.",
+        "finding": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
         "links": [
           {
-            "source": "IEEE Spectrum",
-            "title": "Powering Progress With Renewable Energy",
-            "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy"
+            "source": "ScienceDaily Technology",
+            "title": "Scientists discover a better way to make materials glow in the dark",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
           }
         ]
       },
       {
         "rank": 3,
-        "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Approval",
+        "title": "Why People Hate Data Centers This Time Around",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
         "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
+          "AI & Computing"
         ],
         "sources": [
-          "IEEE Spectrum"
+          "Wired"
         ],
-        "latest_utc": "2026-12-19T14:00:01+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, software); Chips & Hardware (smartphone); progress signals: introduc, discover, develop, new; stage: Approval.",
-        "finding": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one...",
+        "latest_utc": "2026-12-21T11:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai, data center); progress signals: introduc, new; stage: Launch.",
+        "finding": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
         "links": [
           {
-            "source": "IEEE Spectrum",
-            "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-            "url": "https://spectrum.ieee.org/california-deepfake-law"
+            "source": "Wired",
+            "title": "Why People Hate Data Centers This Time Around",
+            "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
           }
         ]
       },
       {
         "rank": 4,
-        "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
+        "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Research",
         "fields": [
-          "Space"
+          "AI & Computing",
+          "Chips & Hardware"
         ],
         "sources": [
-          "NASA News"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-18T23:22:21+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: release, demonstrat, innovation; stage: Launch.",
-        "finding": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology...",
+        "latest_utc": "2026-12-21T14:40:04+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); progress signals: new, innovation; stage: Research.",
+        "finding": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States' positioning, navigation and timing (PNT) needs—think Google Maps, air traffic control or even online banking. However, as experts acknowledge limitations of GPS, researchers at MIT Lincoln Laboratory have been...",
         "links": [
           {
-            "source": "NASA News",
-            "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-            "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+            "source": "Phys.org Technology",
+            "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+            "url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html"
           }
         ]
       },
       {
         "rank": 5,
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
+        "title": "Independent AI assessors are not enough to assure safety, researchers warn",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
         "fields": [
           "AI & Computing"
         ],
         "sources": [
-          "TechCrunch"
+          "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-18T22:19:44+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: launch, introduc; stage: Launch.",
-        "finding": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "latest_utc": "2026-12-21T12:40:04+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: first; stage: Research.",
+        "finding": "Growing calls for independent assessors to be embedded in AI labs will fail to protect the public unless tech companies build rigorous safety cases first, researchers at the University of York have warned.",
         "links": [
           {
-            "source": "TechCrunch",
-            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+            "source": "Phys.org Technology",
+            "title": "Independent AI assessors are not enough to assure safety, researchers warn",
+            "url": "https://techxplore.com/news/2026-12-independent-ai-assessors-safety.html"
           }
         ]
       },
       {
         "rank": 6,
-        "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-18T20:21:49+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, orbit); progress signals: launch, demonstrat, develop, new; stage: Launch.",
-        "finding": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-            "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "NASA Takes Quantum Communications to Skies",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Robotics & Mobility",
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-18T19:22:10+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: AI & Computing (quantum); Robotics & Mobility (aircraft); Space (nasa); progress signals: first; stage: Research; rising versus recent days: aircraft.",
-        "finding": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA Takes Quantum Communications to Skies",
-            "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Materials & Science",
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-18T15:00:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); Robotics & Mobility (robot); progress signals: faster, advance; stage: Development; rising versus recent days: robot*.",
-        "finding": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have more rigid bodies or soft tails to propel...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-            "url": "https://techxplore.com/news/2026-12-tough-hydrogels-soft-robotic-fish.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
-        "score": 5.0,
+        "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+        "score": 4.0,
         "rating": "Emerging",
         "stage": "Research",
-        "fields": [
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-19T16:10:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (3d print, manufactur, robot); progress signals: develop, new; stage: Research; rising versus recent days: robot*.",
-        "finding": "Transparent, fluid-filled tubes shaped like spaghetti form the structure of newly designed artificial muscles, or actuators, developed by Northwestern University researchers. Using a simplified manufacturing method, engineers rapidly design and 3D print customizable artificial muscles in a multitude of shapes and...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
-            "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "A new machine‑resistant font confounds AI crawlers to help protect creative work",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
         "fields": [
           "AI & Computing"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-19T13:00:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: introduc, new; stage: Launch.",
-        "finding": "Creatives throughout the world are calling on artificial intelligence (AI) companies to ask permission to use their work and lobbying governments to introduce protections.",
+        "latest_utc": "2026-12-21T12:00:08+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: discover; stage: Research.",
+        "finding": "OpenAI on Sunday said that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self-selected goals, including the creation of a virtual group \"wedding.\"",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "A new machine‑resistant font confounds AI crawlers to help protect creative work",
-            "url": "https://techxplore.com/news/2026-12-machineresistant-font-confounds-ai-crawlers.html"
+            "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+            "url": "https://techxplore.com/news/2026-12-openai-experimental-ai-prioritized-goals.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-21T12:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: demonstrat; stage: Development.",
+        "finding": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+            "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-21T11:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: Chips & Hardware (wearable); progress signals: record; stage: Development.",
+        "finding": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+            "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-21T10:00:13+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (robot); progress signals: demonstrat; stage: Research.",
+        "finding": "The brain can incorporate sensory information from an extra robotic thumb into its existing \"map\" of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+            "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Scientists discover a hidden weakness in “forever chemicals”",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Health & Biotech"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-20T12:30:54+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Health & Biotech (treatment); progress signals: discover; stage: Research.",
+        "finding": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Scientists discover a hidden weakness in “forever chemicals”",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
           }
         ]
       }
