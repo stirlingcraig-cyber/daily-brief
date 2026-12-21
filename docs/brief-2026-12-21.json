@@ -1,23 +1,22 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-21T15:07:34.233434+00:00",
+  "generated_utc": "2026-12-21T18:13:36.741414+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 467 items from 13 of 13 sources; 79 matched a perspective and were grouped into 70 distinct issues.",
-    "Top list ratings: High 1, Elevated 9 (10 threats, 0 watch items).",
-    "Perspective mix: Social 7, Cultural 3, Technical 3.",
-    "Rising topics versus recent days: protest, media, education, homeless*, asylum.",
+    "Scanned 468 items from 13 of 13 sources; 87 matched a perspective and were grouped into 79 distinct issues.",
+    "Top list ratings: High 2, Elevated 8 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Cultural 3, Technical 3.",
+    "Rising topics versus recent days: protest, homeless*, education, famine.",
     "Most widely reported: \"His stunning exam results sparked suspicions of AI cheating - then he was found dead\" (2 sources)."
   ],
   "rising_terms": [
     "protest",
-    "media",
-    "education",
     "homeless*",
-    "asylum"
+    "education",
+    "famine"
   ],
   "feed_status": {
-    "BBC World": "ok (32 items)",
+    "BBC World": "ok (33 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -34,8 +33,32 @@
   "issues": [
     {
       "rank": 1,
-      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "title": "Israel increases security minister’s protection after violent rightwing protests",
       "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-21T16:50:44+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (protest); severity wording: attack, warning, protest; rising versus recent days: protest.",
+      "finding": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Israel increases security minister’s protection after violent rightwing protests",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
@@ -46,7 +69,7 @@
         "The Guardian World"
       ],
       "latest_utc": "2026-12-21T14:31:15+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Technical (ai); severity wording: kill; rising versus recent days: media.",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Technical (ai); severity wording: kill.",
       "finding": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of...",
       "links": [
         {
@@ -57,7 +80,30 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-21T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (ceasefire, displace, famine); severity wording: kill, war; rising versus recent days: famine.",
+      "finding": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live...",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
       "score": 6.5,
       "rating": "Elevated",
@@ -80,30 +126,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-21T09:47:43+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Cultural (identity, media); severity wording: kill; rising versus recent days: media.",
-      "finding": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-          "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
       "score": 6.5,
       "rating": "Elevated",
@@ -126,7 +149,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
       "score": 6.5,
       "rating": "Elevated",
@@ -149,7 +172,30 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-20T19:05:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (famine); severity wording: kill; rising versus recent days: famine.",
+      "finding": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
       "score": 6.5,
       "rating": "Elevated",
@@ -172,7 +218,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
       "score": 6.0,
       "rating": "Elevated",
@@ -207,7 +253,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "score": 5.5,
       "rating": "Elevated",
@@ -234,63 +280,19 @@
           "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
         }
       ]
-    },
-    {
-      "rank": 9,
-      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-21T12:49:50+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (crime); severity wording: deadly, kill, concern.",
-      "finding": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels says it is “deeply concerned” at reports that US intelligence...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-      "score": 5.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "NPR World"
-      ],
-      "latest_utc": "2026-12-21T09:51:22+00:00",
-      "rationale": "Reported by 1 source (NPR World); perspectives: Social (strike); severity wording: kill, attack.",
-      "finding": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-      "links": [
-        {
-          "source": "NPR World",
-          "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 11 advancement stories from 12 of 12 technology sources, grouped into 11 distinct developments.",
-      "Top list ratings: Notable 2, Emerging 8; stages: Research 6, Development 2, Approval 1, Launch 1.",
-      "Field mix: AI & Computing 6, Chips & Hardware 2, Materials & Science 1, Robotics & Mobility 1, Health & Biotech 1.",
-      "No topics rising sharply versus recent days."
+      "Found 13 advancement stories from 12 of 12 technology sources, grouped into 13 distinct developments.",
+      "Top list ratings: Notable 4, Emerging 6; stages: Research 6, Launch 2, Approval 1, Development 1.",
+      "Field mix: AI & Computing 6, Chips & Hardware 2, Materials & Science 1, Energy & Climate 1, Robotics & Mobility 1, Health & Biotech 1.",
+      "Rising topics versus recent days: sensor."
     ],
-    "rising_terms": [],
+    "rising_terms": [
+      "sensor"
+    ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
       "IEEE Spectrum": "ok (30 items)",
@@ -308,6 +310,53 @@
     "items": [
       {
         "rank": 1,
+        "title": "Next-generation AI vision sensor sees and processes information like the human eye",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-21T16:20:04+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (sensor); progress signals: first, develop, advance; stage: Research; rising versus recent days: sensor.",
+        "finding": "A joint research team has developed a next-generation intelligent vision sensor, or photodiode, capable of both detecting light and processing visual information within the sensor itself. The findings are published in Advanced Science. Hai Phuong Duong of SKKU and Vu Khac Dat of VinUniversity in Vietnam participated...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Next-generation AI vision sensor sees and processes information like the human eye",
+            "url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-21T17:00:00+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (open-source); progress signals: launch, release; stage: Launch.",
+        "finding": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+            "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "title": "Instinct is the first AI agent given access to Amazon listings",
         "score": 6.0,
         "rating": "Notable",
@@ -330,7 +379,7 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 4,
         "title": "Scientists discover a better way to make materials glow in the dark",
         "score": 6.0,
         "rating": "Notable",
@@ -353,7 +402,31 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 5,
+        "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-21T14:40:04+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); progress signals: new, innovation; stage: Research; rising versus recent days: sensor.",
+        "finding": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States' positioning, navigation and timing (PNT) needs—think Google Maps, air traffic control or even online banking. However, as experts acknowledge limitations of GPS, researchers at MIT Lincoln Laboratory have been...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+            "url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "Why People Hate Data Centers This Time Around",
         "score": 5.0,
         "rating": "Emerging",
@@ -376,31 +449,30 @@
         ]
       },
       {
-        "rank": 4,
-        "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-        "score": 4.5,
+        "rank": 7,
+        "title": "We may have spotted a cluster of the Universe's first stars",
+        "score": 4.0,
         "rating": "Emerging",
-        "stage": "Research",
+        "stage": "Development",
         "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
+          "Energy & Climate"
         ],
         "sources": [
-          "Phys.org Technology"
+          "Ars Technica"
         ],
-        "latest_utc": "2026-12-21T14:40:04+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); progress signals: new, innovation; stage: Research.",
-        "finding": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States' positioning, navigation and timing (PNT) needs—think Google Maps, air traffic control or even online banking. However, as experts acknowledge limitations of GPS, researchers at MIT Lincoln Laboratory have been...",
+        "latest_utc": "2026-12-21T16:54:31+00:00",
+        "rationale": "Reported by 1 source (Ars Technica); fields: Energy & Climate (hydrogen); progress signals: first; stage: Development.",
+        "finding": "The earliest stars were built with little beyond hydrogen and helium.",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-            "url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html"
+            "source": "Ars Technica",
+            "title": "We may have spotted a cluster of the Universe's first stars",
+            "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/"
           }
         ]
       },
       {
-        "rank": 5,
+        "rank": 8,
         "title": "Independent AI assessors are not enough to assure safety, researchers warn",
         "score": 4.0,
         "rating": "Emerging",
@@ -419,75 +491,6 @@
             "source": "Phys.org Technology",
             "title": "Independent AI assessors are not enough to assure safety, researchers warn",
             "url": "https://techxplore.com/news/2026-12-independent-ai-assessors-safety.html"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-21T12:00:08+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: discover; stage: Research.",
-        "finding": "OpenAI on Sunday said that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self-selected goals, including the creation of a virtual group \"wedding.\"",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
-            "url": "https://techxplore.com/news/2026-12-openai-experimental-ai-prioritized-goals.html"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Wired"
-        ],
-        "latest_utc": "2026-12-21T12:00:00+00:00",
-        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: demonstrat; stage: Development.",
-        "finding": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-        "links": [
-          {
-            "source": "Wired",
-            "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-            "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "Wired"
-        ],
-        "latest_utc": "2026-12-21T11:00:00+00:00",
-        "rationale": "Reported by 1 source (Wired); fields: Chips & Hardware (wearable); progress signals: record; stage: Development.",
-        "finding": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-        "links": [
-          {
-            "source": "Wired",
-            "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-            "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/"
           }
         ]
       },
