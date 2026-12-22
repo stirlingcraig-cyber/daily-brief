@@ -1,22 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-21T18:13:36.741414+00:00",
+  "generated_utc": "2026-12-22T13:55:57.881260+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 468 items from 13 of 13 sources; 87 matched a perspective and were grouped into 79 distinct issues.",
-    "Top list ratings: High 2, Elevated 8 (10 threats, 0 watch items).",
-    "Perspective mix: Social 8, Cultural 3, Technical 3.",
-    "Rising topics versus recent days: protest, homeless*, education, famine.",
-    "Most widely reported: \"His stunning exam results sparked suspicions of AI cheating - then he was found dead\" (2 sources)."
+    "Scanned 466 items from 13 of 13 sources; 109 matched a perspective and were grouped into 101 distinct issues.",
+    "Top list ratings: High 8, Elevated 2 (9 threats, 1 watch items).",
+    "Perspective mix: Social 9, Cultural 5, Technical 5.",
+    "Rising topics versus recent days: strike, chip, famine, language, journalis*, humanitarian, culture, robot*.",
+    "Most widely reported: \"India bans ‘overseas citizens’, foreigners from antigovernment protests\" (3 sources)."
   ],
   "rising_terms": [
-    "protest",
-    "homeless*",
-    "education",
-    "famine"
+    "strike",
+    "chip",
+    "famine",
+    "language",
+    "journalis*",
+    "humanitarian",
+    "culture",
+    "robot*"
   ],
   "feed_status": {
-    "BBC World": "ok (33 items)",
+    "BBC World": "ok (31 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -33,7 +37,86 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Israel increases security minister’s protection after violent rightwing protests",
+      "title": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+      "score": 9.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "France 24",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-22T11:41:12+00:00",
+      "rationale": "Reported by 2 sources (France 24, The Guardian World); perspectives: Cultural (identity, journalis, media); Social (conflict, displace, protest); Technical (chip); severity wording: kill, attack, war, protest; rising versus recent days: chip, journalis*.",
+      "finding": "Israeli government steps up protection for security minister after week of far-right violence. Plus TV drama about poisoned bear sparks row Don’t already get First Thing in your inbox? Sign up here Good morning. Israel’s new prime minister, Gadi Eisenkot, will meet Donald Trump today for a high-stakes summit that both...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel"
+        },
+        {
+          "source": "France 24",
+          "title": "Gadi Eisenkot to meet with Trump in Florida",
+          "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Chinese spies thought to have targeted US news site reporting on national security",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-22T13:13:07+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Technical (cyber, hack); severity wording: attack, threat, concern; rising versus recent days: journalis*.",
+      "finding": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber espionage...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Chinese spies thought to have targeted US news site reporting on national security",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-21T21:39:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (media); Social (strike); severity wording: kill; rising versus recent days: strike.",
+      "finding": "Local media reported that four charred bodies were found in a car amid reports the US may have carried out a strike in Iraq.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+          "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -45,183 +128,74 @@
         "The Guardian World"
       ],
       "latest_utc": "2026-12-21T16:50:44+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (protest); severity wording: attack, warning, protest; rising versus recent days: protest.",
-      "finding": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is...",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (protest); severity wording: attack, warning, protest; rising versus recent days: journalis*.",
+      "finding": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Israel increases security minister’s protection after violent rightwing protests",
+          "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
           "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
         }
       ]
     },
     {
-      "rank": 2,
-      "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-      "score": 7.0,
+      "rank": 5,
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
+        "Social",
         "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-21T14:31:15+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Technical (ai); severity wording: kill.",
-      "finding": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-          "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
       ],
       "sources": [
         "UN News"
       ],
       "latest_utc": "2026-12-21T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (ceasefire, displace, famine); severity wording: kill, war; rising versus recent days: famine.",
-      "finding": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live...",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (strike); Technical (ai); severity wording: deadly, kill, attack, concern; rising versus recent days: strike.",
+      "finding": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
       "links": [
         {
           "source": "UN News",
-          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-21T11:59:08+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
-      "finding": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-21T03:08:48+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (protest); severity wording: deadly, kill, protest; rising versus recent days: protest.",
-      "finding": "One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-          "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
+          "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-      "score": 6.5,
-      "rating": "Elevated",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "score": 7.5,
+      "rating": "High",
       "type": "Threat",
       "perspectives": [
         "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "Al Jazeera",
+        "BBC World"
       ],
-      "latest_utc": "2026-12-21T02:00:16+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
-      "finding": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said...",
+      "latest_utc": "2026-12-22T12:47:13+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, BBC World); perspectives: Social (strike); severity wording: deadly, kill, attack; rising versus recent days: strike.",
+      "finding": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+          "source": "BBC World",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-20T19:05:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (famine); severity wording: kill; rising versus recent days: famine.",
-      "finding": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-20T15:40:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
-      "finding": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
-      "score": 6.0,
-      "rating": "Elevated",
+      "title": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
+      "score": 7.0,
+      "rating": "High",
       "type": "Threat",
       "perspectives": [
         "Cultural",
@@ -231,53 +205,102 @@
       "sources": [
         "France 24"
       ],
-      "latest_utc": "2026-12-21T13:47:40+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (humanitarian, war); Technical (ai); severity wording: war.",
-      "finding": "French Foreign Minister Jean-Noël Barrot on Monday said the door to Gaza \"has opened a crack – and it must never close again, not to humanitarian aid, not to journalists and not to diplomats\", as he became the first foreign minister since the start of the war to briefly enter the ravaged territory to deliver aid.",
+      "latest_utc": "2026-12-22T06:16:48+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (war); Technical (cyber); severity wording: war; rising versus recent days: journalis*.",
+      "finding": "Daryna, 25, is a cybersecurity journalist. A music lover, she discovered techno after Russia's full-scale invasion of Ukraine. Music helps her process her emotions and feel part of a community, especially at Kyiv's legendary K41 club. FRANCE 24 met her at the Laboratorium festival in Kyiv. Portraits of Ukrainian...",
       "links": [
         {
           "source": "France 24",
-          "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
-          "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"
+          "title": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
+          "url": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-21T20:46:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Social (famine, food security, strike); Technical (ai); severity wording: crisis; rising versus recent days: famine, strike.",
+      "finding": "UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+          "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Watch",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-22T11:52:13+00:00",
+      "rationale": "Reported by 3 sources (Al Jazeera, BBC World, DW (Germany)); perspectives: Social (protest, strike); severity wording: ban, protest; rising versus recent days: strike.",
+      "finding": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+          "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss"
         },
         {
-          "source": "France 24",
-          "title": "France's Barrot first FM to enter Gaza since war",
-          "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war"
+          "source": "BBC World",
+          "title": "India bans foreigners from joining anti-government protests",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "France 24",
-          "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
-          "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"
+          "source": "DW (Germany)",
+          "title": "India news: New orders bar foreigners from joining protests",
+          "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "score": 5.5,
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
         "BBC Technology",
         "BBC World"
       ],
-      "latest_utc": "2026-12-19T23:05:29+00:00",
-      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (ai); severity wording: dead.",
-      "finding": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "latest_utc": "2026-12-22T02:55:57+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Social (war); severity wording: war, ban.",
+      "finding": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
       "links": [
         {
           "source": "BBC World",
-          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source": "BBC Technology",
-          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
@@ -285,13 +308,15 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 13 advancement stories from 12 of 12 technology sources, grouped into 13 distinct developments.",
-      "Top list ratings: Notable 4, Emerging 6; stages: Research 6, Launch 2, Approval 1, Development 1.",
-      "Field mix: AI & Computing 6, Chips & Hardware 2, Materials & Science 1, Energy & Climate 1, Robotics & Mobility 1, Health & Biotech 1.",
-      "Rising topics versus recent days: sensor."
+      "Found 24 advancement stories from 12 of 12 technology sources, grouped into 23 distinct developments.",
+      "Top list ratings: Major 1, Notable 9; stages: Research 3, Launch 3, Development 3, Approval 1.",
+      "Field mix: AI & Computing 6, Space 3, Chips & Hardware 2, Robotics & Mobility 1, Connectivity 1, Health & Biotech 1, Energy & Climate 1, Materials & Science 1.",
+      "Rising topics versus recent days: sensor, artificial intelligence.",
+      "Most widely reported: \"SpaceX launches Starship and catches a Super Heavy Booster\" (2 sources)."
     ],
     "rising_terms": [
-      "sensor"
+      "sensor",
+      "artificial intelligence"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -310,6 +335,32 @@
     "items": [
       {
         "rank": 1,
+        "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Approval",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Connectivity",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-21T19:00:02+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai); Chips & Hardware (sensor); Connectivity (network); Robotics & Mobility (robot); progress signals: record, first, achieve, develop; stage: Approval; rising versus recent days: sensor.",
+        "finding": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+            "url": "https://spectrum.ieee.org/career"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "title": "Next-generation AI vision sensor sees and processes information like the human eye",
         "score": 7.5,
         "rating": "Notable",
@@ -333,8 +384,177 @@
         ]
       },
       {
-        "rank": 2,
-        "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+        "rank": 3,
+        "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News",
+          "The Register"
+        ],
+        "latest_utc": "2026-12-22T12:02:00+00:00",
+        "rationale": "Reported by 2 sources (NASA News, The Register); fields: Space (nasa, spacex); progress signals: launch, first; stage: Launch.",
+        "finding": "Whoa, we're halfway there...",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+            "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101"
+          },
+          {
+            "source": "NASA News",
+            "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+            "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Why biologists sense an AI reckoning ahead",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech"
+        ],
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "latest_utc": "2026-12-21T19:26:41+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai, algorithm); Health & Biotech (gene); progress signals: first, release; stage: Launch.",
+        "finding": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing...",
+        "links": [
+          {
+            "source": "MIT Technology Review",
+            "title": "Why biologists sense an AI reckoning ahead",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Self-reconstructing high-entropy alloy electrodes pave way for more efficient, durable water electrolysis",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-21T19:00:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (hydrogen); Materials & Science (alloy, material); progress signals: demonstrat, more efficient, new; stage: Research.",
+        "finding": "IMDEA Materials researchers have demonstrated how a new generation of high-entropy alloy (HEA) electrodes can dynamically adapt their surface structure during operation in water electrolysis, enabling efficient and exceptionally durable oxygen evolution under industrially relevant conditions. The findings provide...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Self-reconstructing high-entropy alloy electrodes pave way for more efficient, durable water electrolysis",
+            "url": "https://techxplore.com/news/2026-12-reconstructing-high-entropy-alloy-electrodes.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "OpenAI offers some partners advanced AI models unavailable to public",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-22T08:30:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: announce, new, advance; stage: Development; rising versus recent days: artificial intelligence.",
+        "finding": "OpenAI announced on Monday a new program called Voyager that gives select partners access to artificial intelligence (AI) models that are more advanced than what it offers publicly to customers.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "OpenAI offers some partners advanced AI models unavailable to public",
+            "url": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "NASA Awards Contracts to Expand Moon Base Development",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-21T22:06:50+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (lunar, moon, nasa); progress signals: first, demonstrat, develop; stage: Development.",
+        "finding": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Awards Contracts to Expand Moon Base Development",
+            "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-21T20:25:40+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa); progress signals: achieve, milestone; stage: Research.",
+        "finding": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+            "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "In a first, Amazon opens site to external AI",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-21T19:20:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: first, announce; stage: Development; rising versus recent days: artificial intelligence.",
+        "finding": "Amazon on Monday announced a deal with artificial intelligence startup Instinct to allow its agents to connect to the e-commerce platform, a first for the U.S. giant.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "In a first, Amazon opens site to external AI",
+            "url": "https://techxplore.com/news/2026-12-amazon-site-external-ai.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
         "score": 6.0,
         "rating": "Notable",
         "stage": "Launch",
@@ -345,198 +565,13 @@
           "TechCrunch"
         ],
         "latest_utc": "2026-12-21T17:00:00+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (open-source); progress signals: launch, release; stage: Launch.",
-        "finding": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (open source); progress signals: launch, release; stage: Launch.",
+        "finding": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
         "links": [
           {
             "source": "TechCrunch",
-            "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+            "title": "Earendil releases Pi Roam, an open source agentic operating system",
             "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Approval",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "The Verge"
-        ],
-        "latest_utc": "2026-12-21T14:00:00+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: first, approv; stage: Approval.",
-        "finding": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including...",
-        "links": [
-          {
-            "source": "The Verge",
-            "title": "Instinct is the first AI agent given access to Amazon listings",
-            "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-          }
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Scientists discover a better way to make materials glow in the dark",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Materials & Science"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-21T04:01:18+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, discover, more efficient, new; stage: Research.",
-        "finding": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Scientists discover a better way to make materials glow in the dark",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
-          }
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-21T14:40:04+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (quantum); Chips & Hardware (sensor); progress signals: new, innovation; stage: Research; rising versus recent days: sensor.",
-        "finding": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States' positioning, navigation and timing (PNT) needs—think Google Maps, air traffic control or even online banking. However, as experts acknowledge limitations of GPS, researchers at MIT Lincoln Laboratory have been...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-            "url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Why People Hate Data Centers This Time Around",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Wired"
-        ],
-        "latest_utc": "2026-12-21T11:00:00+00:00",
-        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai, data center); progress signals: introduc, new; stage: Launch.",
-        "finding": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-        "links": [
-          {
-            "source": "Wired",
-            "title": "Why People Hate Data Centers This Time Around",
-            "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "We may have spotted a cluster of the Universe's first stars",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Energy & Climate"
-        ],
-        "sources": [
-          "Ars Technica"
-        ],
-        "latest_utc": "2026-12-21T16:54:31+00:00",
-        "rationale": "Reported by 1 source (Ars Technica); fields: Energy & Climate (hydrogen); progress signals: first; stage: Development.",
-        "finding": "The earliest stars were built with little beyond hydrogen and helium.",
-        "links": [
-          {
-            "source": "Ars Technica",
-            "title": "We may have spotted a cluster of the Universe's first stars",
-            "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Independent AI assessors are not enough to assure safety, researchers warn",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-21T12:40:04+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); progress signals: first; stage: Research.",
-        "finding": "Growing calls for independent assessors to be embedded in AI labs will fail to protect the public unless tech companies build rigorous safety cases first, researchers at the University of York have warned.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Independent AI assessors are not enough to assure safety, researchers warn",
-            "url": "https://techxplore.com/news/2026-12-independent-ai-assessors-safety.html"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-21T10:00:13+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Robotics & Mobility (robot); progress signals: demonstrat; stage: Research.",
-        "finding": "The brain can incorporate sensory information from an extra robotic thumb into its existing \"map\" of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-            "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Scientists discover a hidden weakness in “forever chemicals”",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Health & Biotech"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-20T12:30:54+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Health & Biotech (treatment); progress signals: discover; stage: Research.",
-        "finding": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Scientists discover a hidden weakness in “forever chemicals”",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
           }
         ]
       }
