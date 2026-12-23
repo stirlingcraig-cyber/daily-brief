@@ -1,0 +1,596 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-23T13:41:55.070472+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 458 items from 13 of 13 sources; 124 matched a perspective and were grouped into 116 distinct issues.",
+    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 5, Cultural 4.",
+    "Rising topics versus recent days: strike, ceasefire, crime, robot*, election, humanitarian, language, culture.",
+    "Most widely reported: \"Did Trump and Eisenkot strike a chord on Iran war in first meeting?\" (5 sources)."
+  ],
+  "rising_terms": [
+    "strike",
+    "ceasefire",
+    "crime",
+    "robot*",
+    "election",
+    "humanitarian",
+    "language",
+    "culture"
+  ],
+  "feed_status": {
+    "BBC World": "ok (26 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (132 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "score": 10.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "DW (Germany)",
+        "Fox News World",
+        "France 24",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T07:55:25+00:00",
+      "rationale": "Reported by 5 sources (Al Jazeera, DW (Germany), Fox News World, France 24, The Guardian World); perspectives: Social (election, strike, unrest); Technical (ai); severity wording: war, attack, escalat; rising versus recent days: election, strike.",
+      "finding": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
+        {
+          "source": "France 24",
+          "title": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+        },
+        {
+          "source": "Fox News World",
+          "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+          "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+          "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "score": 8.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW (Germany)",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T13:37:26+00:00",
+      "rationale": "Reported by 4 sources (Al Jazeera, BBC World, DW (Germany), The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, deadly, attack; rising versus recent days: ceasefire, strike.",
+      "finding": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T12:25:40+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (humanitarian); Technical (ai); severity wording: kill; rising versus recent days: humanitarian.",
+      "finding": "Actor and director, who died on his California ranch aged 96, described as ‘a towering, singular figure’. Plus: the best Black Christmas movies of all time • Don’t already get First Thing in your inbox? Sign up here Good morning. Clint Eastwood, a colossus of American cinema over eight decades, has died aged 96 . A...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-23T06:21:32+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (culture); Social (war); severity wording: kill, war; rising versus recent days: culture.",
+      "finding": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps him reconnect with civilian life amid the war. FRANCE 24 met him at the Laboratorium festival in Kyiv....",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+          "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-23T08:33:21+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Cultural (tradition); Social (displace, war); severity wording: war; rising versus recent days: tradition.",
+      "finding": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Chinese spies thought to have targeted US news site reporting on national security",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-22T13:13:07+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Technical (cyber, hack); severity wording: attack, threat, concern.",
+      "finding": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Chinese spies thought to have targeted US news site reporting on national security",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-22T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (humanitarian, war); Technical (ai); severity wording: war; rising versus recent days: humanitarian.",
+      "finding": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169046"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T12:38:02+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (crime); severity wording: kill; rising versus recent days: crime.",
+      "finding": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+          "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T10:23:24+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, chip, semiconductor); severity wording: critical, ban; rising versus recent days: semiconductor.",
+      "finding": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Trump and Eisenkot meet at Mar-a-Lago",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-23T09:42:02+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (conflict, election, war); severity wording: war, crisis; rising versus recent days: election.",
+      "finding": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in American public support for Israel. High on the agenda was the war in Iran...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Trump and Eisenkot meet at Mar-a-Lago",
+          "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 24 advancement stories from 12 of 12 technology sources, grouped into 23 distinct developments.",
+      "Top list ratings: Major 2, Notable 8; stages: Launch 4, Research 3, Development 2, Approval 1.",
+      "Field mix: AI & Computing 5, Space 4, Chips & Hardware 2, Robotics & Mobility 2, Connectivity 2, Health & Biotech 1, Energy & Climate 1, Materials & Science 1.",
+      "Rising topics versus recent days: moon, sensor, rocket, satellite, artificial intelligence, network.",
+      "Most widely reported: \"SpaceX recovered Starship and its booster together for the first time\" (2 sources)."
+    ],
+    "rising_terms": [
+      "moon",
+      "sensor",
+      "rocket",
+      "satellite",
+      "artificial intelligence",
+      "network"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "SpaceX recovered Starship and its booster together for the first time",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "TechCrunch",
+          "The Register"
+        ],
+        "latest_utc": "2026-12-22T20:30:12+00:00",
+        "rationale": "Reported by 2 sources (TechCrunch, The Register); fields: Space (rocket, spacecraft, spacex); progress signals: first, launch; stage: Launch; rising versus recent days: rocket.",
+        "finding": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "SpaceX recovered Starship and its booster together for the first time",
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+          },
+          {
+            "source": "The Register",
+            "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+            "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Approval",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Connectivity",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-21T19:00:02+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai); Chips & Hardware (sensor); Connectivity (network); Robotics & Mobility (robot); progress signals: record, first, achieve, develop; stage: Approval; rising versus recent days: network, sensor.",
+        "finding": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+            "url": "https://spectrum.ieee.org/career"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Next-generation AI vision sensor sees and processes information like the human eye",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-21T16:20:04+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (sensor); progress signals: first, develop, advance; stage: Research; rising versus recent days: sensor.",
+        "finding": "A joint research team has developed a next-generation intelligent vision sensor, or photodiode, capable of both detecting light and processing visual information within the sensor itself. The findings are published in Advanced Science. Hai Phuong Duong of SKKU and Vu Khac Dat of VinUniversity in Vietnam participated...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Next-generation AI vision sensor sees and processes information like the human eye",
+            "url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-22T20:29:55+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (mars, moon, nasa); progress signals: first, launch, announce; stage: Launch; rising versus recent days: moon.",
+        "finding": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+            "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Do more satellites mean better internet? Researchers derive a formula for optimal satellite density",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Connectivity",
+          "Robotics & Mobility",
+          "Space"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-22T17:40:12+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Robotics & Mobility (aircraft); Space (satellite); progress signals: launch, develop; stage: Launch; rising versus recent days: network, satellite.",
+        "finding": "Launching more satellites does not necessarily mean better internet service. When too many satellites are deployed, their signals can interfere with one another, degrading communication quality. A team of researchers from three South Korean universities has developed a mathematical method for determining the optimal...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Do more satellites mean better internet? Researchers derive a formula for optimal satellite density",
+            "url": "https://techxplore.com/news/2026-12-satellites-internet-derive-formula-optimal.html"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "NASA Awards Contracts to Expand Moon Base Development",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-21T22:06:50+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (lunar, moon, nasa); progress signals: first, demonstrat, develop; stage: Development; rising versus recent days: moon.",
+        "finding": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA Awards Contracts to Expand Moon Base Development",
+            "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Why biologists sense an AI reckoning ahead",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech"
+        ],
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "latest_utc": "2026-12-21T19:26:41+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai, algorithm); Health & Biotech (gene); progress signals: first, release; stage: Launch.",
+        "finding": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing...",
+        "links": [
+          {
+            "source": "MIT Technology Review",
+            "title": "Why biologists sense an AI reckoning ahead",
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Self-reconstructing high-entropy alloy electrodes pave way for more efficient, durable water electrolysis",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Energy & Climate",
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-21T19:00:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (hydrogen); Materials & Science (alloy, material); progress signals: demonstrat, more efficient, new; stage: Research.",
+        "finding": "IMDEA Materials researchers have demonstrated how a new generation of high-entropy alloy (HEA) electrodes can dynamically adapt their surface structure during operation in water electrolysis, enabling efficient and exceptionally durable oxygen evolution under industrially relevant conditions. The findings provide...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Self-reconstructing high-entropy alloy electrodes pave way for more efficient, durable water electrolysis",
+            "url": "https://techxplore.com/news/2026-12-reconstructing-high-entropy-alloy-electrodes.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "OpenAI offers some partners advanced AI models unavailable to public",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-22T08:30:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: announce, new, advance; stage: Development; rising versus recent days: artificial intelligence.",
+        "finding": "OpenAI announced on Monday a new program called Voyager that gives select partners access to artificial intelligence (AI) models that are more advanced than what it offers publicly to customers.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "OpenAI offers some partners advanced AI models unavailable to public",
+            "url": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "This bacteria-powered computer gets more powerful as it grows",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-22T03:47:23+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (artificial intelligence); progress signals: breakthrough; stage: Research; rising versus recent days: artificial intelligence.",
+        "finding": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "This bacteria-powered computer gets more powerful as it grows",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+          }
+        ]
+      }
+    ]
+  }
+}
