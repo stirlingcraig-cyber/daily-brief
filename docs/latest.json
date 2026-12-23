@@ -1,26 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-23T13:41:55.070472+00:00",
+  "generated_utc": "2026-12-23T15:59:53.318947+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 458 items from 13 of 13 sources; 124 matched a perspective and were grouped into 116 distinct issues.",
+    "Scanned 461 items from 13 of 13 sources; 126 matched a perspective and were grouped into 120 distinct issues.",
     "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
-    "Perspective mix: Social 8, Technical 5, Cultural 4.",
-    "Rising topics versus recent days: strike, ceasefire, crime, robot*, election, humanitarian, language, culture.",
-    "Most widely reported: \"Did Trump and Eisenkot strike a chord on Iran war in first meeting?\" (5 sources)."
+    "Perspective mix: Social 9, Technical 3, Cultural 2.",
+    "Rising topics versus recent days: strike, ceasefire, election, robot*, cultural, humanitarian, outbreak, unrest.",
+    "Most widely reported: \"Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest\" (2 sources)."
   ],
   "rising_terms": [
     "strike",
     "ceasefire",
-    "crime",
-    "robot*",
     "election",
+    "robot*",
+    "cultural",
     "humanitarian",
-    "language",
-    "culture"
+    "outbreak",
+    "unrest"
   ],
   "feed_status": {
-    "BBC World": "ok (26 items)",
+    "BBC World": "ok (29 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -37,8 +37,8 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "score": 10.0,
+      "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+      "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
@@ -46,31 +46,13 @@
         "Technical"
       ],
       "sources": [
-        "Al Jazeera",
         "DW (Germany)",
-        "Fox News World",
-        "France 24",
-        "The Guardian World"
+        "Fox News World"
       ],
-      "latest_utc": "2026-12-23T07:55:25+00:00",
-      "rationale": "Reported by 5 sources (Al Jazeera, DW (Germany), Fox News World, France 24, The Guardian World); perspectives: Social (election, strike, unrest); Technical (ai); severity wording: war, attack, escalat; rising versus recent days: election, strike.",
-      "finding": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+      "latest_utc": "2026-12-22T22:33:21+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), Fox News World); perspectives: Social (strike, unrest); Technical (ai); severity wording: attack; rising versus recent days: strike, unrest.",
+      "finding": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks",
       "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
-        },
-        {
-          "source": "France 24",
-          "title": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
-        },
         {
           "source": "Fox News World",
           "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
@@ -85,72 +67,6 @@
     },
     {
       "rank": 2,
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "score": 8.5,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW (Germany)",
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-23T13:37:26+00:00",
-      "rationale": "Reported by 4 sources (Al Jazeera, BBC World, DW (Germany), The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, deadly, attack; rising versus recent days: ceasefire, strike.",
-      "finding": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-23T12:25:40+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Social (humanitarian); Technical (ai); severity wording: kill; rising versus recent days: humanitarian.",
-      "finding": "Actor and director, who died on his California ranch aged 96, described as ‘a towering, singular figure’. Plus: the best Black Christmas movies of all time • Don’t already get First Thing in your inbox? Sign up here Good morning. Clint Eastwood, a colossus of American cinema over eight decades, has died aged 96 . A...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood"
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
       "score": 8.0,
       "rating": "High",
@@ -174,26 +90,89 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-      "score": 7.0,
+      "rank": 3,
+      "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+      "score": 7.5,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
         "Social"
       ],
       "sources": [
-        "Al Jazeera"
+        "Fox News World",
+        "France 24"
       ],
-      "latest_utc": "2026-12-23T08:33:21+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Cultural (tradition); Social (displace, war); severity wording: war; rising versus recent days: tradition.",
-      "finding": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
+      "latest_utc": "2026-12-23T15:19:55+00:00",
+      "rationale": "Reported by 2 sources (Fox News World, France 24); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: ceasefire, strike.",
+      "finding": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss"
+          "source": "Fox News World",
+          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+        },
+        {
+          "source": "France 24",
+          "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T14:07:25+00:00",
+      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: ceasefire, strike.",
+      "finding": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "source": "BBC World",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Russia strikes Ukraine ahead of truce",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "France 24"
+      ],
+      "latest_utc": "2026-12-23T09:22:55+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: ceasefire, strike.",
+      "finding": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Russia strikes Ukraine ahead of truce",
+          "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
@@ -247,7 +226,7 @@
     },
     {
       "rank": 8,
-      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -255,45 +234,22 @@
         "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "BBC World"
       ],
-      "latest_utc": "2026-12-23T12:38:02+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (crime); severity wording: kill; rising versus recent days: crime.",
-      "finding": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year. Authorities in the...",
+      "latest_utc": "2026-12-23T14:08:12+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Social (strike); severity wording: deadly; rising versus recent days: strike.",
+      "finding": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
-          "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico"
+          "source": "BBC World",
+          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-23T10:23:24+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, chip, semiconductor); severity wording: critical, ban; rising versus recent days: semiconductor.",
-      "finding": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Trump and Eisenkot meet at Mar-a-Lago",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -301,16 +257,39 @@
         "Social"
       ],
       "sources": [
-        "France 24"
+        "The Guardian World"
       ],
-      "latest_utc": "2026-12-23T09:42:02+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (conflict, election, war); severity wording: war, crisis; rising versus recent days: election.",
-      "finding": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in American public support for Israel. High on the agenda was the war in Iran...",
+      "latest_utc": "2026-12-23T13:35:13+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: kill, attack; rising versus recent days: strike.",
+      "finding": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug...",
       "links": [
         {
-          "source": "France 24",
-          "title": "Trump and Eisenkot meet at Mar-a-Lago",
-          "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago"
+          "source": "The Guardian World",
+          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T13:32:58+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); severity wording: deadly; rising versus recent days: election.",
+      "finding": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime minister. The vote, which took place in the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+          "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
         }
       ]
     }
@@ -318,18 +297,20 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 24 advancement stories from 12 of 12 technology sources, grouped into 23 distinct developments.",
+      "Found 25 advancement stories from 12 of 12 technology sources, grouped into 24 distinct developments.",
       "Top list ratings: Major 2, Notable 8; stages: Launch 4, Research 3, Development 2, Approval 1.",
-      "Field mix: AI & Computing 5, Space 4, Chips & Hardware 2, Robotics & Mobility 2, Connectivity 2, Health & Biotech 1, Energy & Climate 1, Materials & Science 1.",
-      "Rising topics versus recent days: moon, sensor, rocket, satellite, artificial intelligence, network.",
+      "Field mix: AI & Computing 5, Space 4, Robotics & Mobility 3, Chips & Hardware 2, Connectivity 2, Health & Biotech 2, Energy & Climate 1, Materials & Science 1.",
+      "Rising topics versus recent days: moon, robot*, rocket, spacex, satellite, artificial intelligence, sensor, network.",
       "Most widely reported: \"SpaceX recovered Starship and its booster together for the first time\" (2 sources)."
     ],
     "rising_terms": [
       "moon",
-      "sensor",
+      "robot*",
       "rocket",
+      "spacex",
       "satellite",
       "artificial intelligence",
+      "sensor",
       "network"
     ],
     "feed_status": {
@@ -361,7 +342,7 @@
           "The Register"
         ],
         "latest_utc": "2026-12-22T20:30:12+00:00",
-        "rationale": "Reported by 2 sources (TechCrunch, The Register); fields: Space (rocket, spacecraft, spacex); progress signals: first, launch; stage: Launch; rising versus recent days: rocket.",
+        "rationale": "Reported by 2 sources (TechCrunch, The Register); fields: Space (rocket, spacecraft, spacex); progress signals: first, launch; stage: Launch; rising versus recent days: rocket, spacex.",
         "finding": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
         "links": [
           {
@@ -392,7 +373,7 @@
           "IEEE Spectrum"
         ],
         "latest_utc": "2026-12-21T19:00:02+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai); Chips & Hardware (sensor); Connectivity (network); Robotics & Mobility (robot); progress signals: record, first, achieve, develop; stage: Approval; rising versus recent days: network, sensor.",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai); Chips & Hardware (sensor); Connectivity (network); Robotics & Mobility (robot); progress signals: record, first, achieve, develop; stage: Approval; rising versus recent days: network, robot*, sensor.",
         "finding": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations...",
         "links": [
           {
@@ -547,6 +528,31 @@
       },
       {
         "rank": 9,
+        "title": "AI in science: 5 existential questions, answered",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Health & Biotech",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "latest_utc": "2026-12-22T10:00:00+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai); Health & Biotech (genetic); Robotics & Mobility (robot); progress signals: first; stage: Research; rising versus recent days: robot*.",
+        "finding": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It...",
+        "links": [
+          {
+            "source": "MIT Technology Review",
+            "title": "AI in science: 5 existential questions, answered",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+          }
+        ]
+      },
+      {
+        "rank": 10,
         "title": "OpenAI offers some partners advanced AI models unavailable to public",
         "score": 6.0,
         "rating": "Notable",
@@ -565,29 +571,6 @@
             "source": "Phys.org Technology",
             "title": "OpenAI offers some partners advanced AI models unavailable to public",
             "url": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "This bacteria-powered computer gets more powerful as it grows",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-22T03:47:23+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (artificial intelligence); progress signals: breakthrough; stage: Research; rising versus recent days: artificial intelligence.",
-        "finding": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and...",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "This bacteria-powered computer gets more powerful as it grows",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
           }
         ]
       }
