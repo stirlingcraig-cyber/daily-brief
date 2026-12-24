@@ -1,23 +1,23 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-24T13:46:49.429928+00:00",
+  "generated_utc": "2026-12-24T15:56:07.531696+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 458 items from 13 of 13 sources; 100 matched a perspective and were grouped into 94 distinct issues.",
-    "Top list ratings: High 2, Elevated 8 (10 threats, 0 watch items).",
-    "Perspective mix: Social 9, Cultural 2, Technical 1.",
-    "Rising topics versus recent days: ceasefire, refugee, satellite, tradition, semiconductor.",
-    "Most widely reported: \"Ukraine and European allies call for 48-hour truce to extend into January\" (2 sources)."
+    "Scanned 461 items from 13 of 13 sources; 101 matched a perspective and were grouped into 93 distinct issues.",
+    "Top list ratings: High 1, Elevated 9 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 2, Cultural 1.",
+    "Rising topics versus recent days: ceasefire, satellite, tradition, privacy, semiconductor.",
+    "Most widely reported: \"Russia and Ukraine accuse each other of violating Christmas ceasefire\" (2 sources)."
   ],
   "rising_terms": [
     "ceasefire",
-    "refugee",
     "satellite",
     "tradition",
+    "privacy",
     "semiconductor"
   ],
   "feed_status": {
-    "BBC World": "ok (28 items)",
+    "BBC World": "ok (31 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -35,7 +35,7 @@
     {
       "rank": 1,
       "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
-      "score": 8.0,
+      "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
@@ -46,7 +46,7 @@
         "France 24"
       ],
       "latest_utc": "2026-12-24T12:21:48+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (identity, polari); Social (refugee, violence); severity wording: kill, attack; rising versus recent days: refugee.",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (identity, polari); Social (refugee, violence); severity wording: kill, attack.",
       "finding": "At least 80 people were killed, and hundreds fled their homes in Nigeria’s Plateau State during a wave of violent attacks on villages in early December. While the identity of the attackers remains uncertain, these killings took place amid a backdrop of violence and community polarisation, especially amongst farmers...",
       "links": [
         {
@@ -58,25 +58,30 @@
     },
     {
       "rank": 2,
-      "title": "When the US banned Christmas",
-      "score": 7.0,
-      "rating": "High",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
         "Social"
       ],
       "sources": [
+        "NPR World",
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-24T13:00:24+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (religio); Social (war); severity wording: war, ban, banned.",
-      "finding": "Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it Utter the phrase ‘war on Christmas’ and chances are, you’ll think of secular Scrooges saying happy holidays. But there was a time – in colonial Massachusetts – when a successful anti-Christmas campaign was waged...",
+      "latest_utc": "2026-12-24T14:40:34+00:00",
+      "rationale": "Reported by 2 sources (NPR World, The Guardian World); perspectives: Social (ceasefire); severity wording: attack; rising versus recent days: ceasefire.",
+      "finding": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
       "links": [
         {
+          "source": "NPR World",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+        },
+        {
           "source": "The Guardian World",
-          "title": "When the US banned Christmas",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history"
+          "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
         }
       ]
     },
@@ -111,7 +116,35 @@
     },
     {
       "rank": 4,
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+      "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-24T15:27:23+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike, war); severity wording: kill, war; rising versus recent days: ceasefire.",
+      "finding": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes"
+        },
+        {
+          "source": "France 24",
+          "title": "Christmas truce takes effect in war-weary Ukraine",
+          "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -121,19 +154,42 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-24T13:34:11+00:00",
+      "latest_utc": "2026-12-24T14:06:53+00:00",
       "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, war); severity wording: kill, attack, war; rising versus recent days: ceasefire.",
       "finding": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-24T14:01:14+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, privacy); severity wording: breach, ban, concern; rising versus recent days: privacy.",
+      "finding": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "score": 6.5,
       "rating": "Elevated",
@@ -156,7 +212,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
       "score": 6.5,
       "rating": "Elevated",
@@ -168,23 +224,18 @@
         "France 24"
       ],
       "latest_utc": "2026-12-24T11:03:44+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike); severity wording: deadly, kill, attack, breach; rising versus recent days: ceasefire.",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire); severity wording: deadly, kill, attack; rising versus recent days: ceasefire.",
       "finding": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald...",
       "links": [
         {
           "source": "France 24",
           "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
           "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
-        },
-        {
-          "source": "France 24",
-          "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
-          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
       "score": 6.5,
       "rating": "Elevated",
@@ -207,30 +258,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Christmas truce takes effect in war-weary Ukraine",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-24T09:53:20+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike, war); severity wording: kill, war; rising versus recent days: ceasefire.",
-      "finding": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more.",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Christmas truce takes effect in war-weary Ukraine",
-          "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine"
-        }
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "score": 6.5,
       "rating": "Elevated",
@@ -251,40 +279,20 @@
           "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-23T15:19:55+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (ceasefire); severity wording: kill, attack; rising versus recent days: ceasefire.",
-      "finding": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 17 distinct developments.",
-      "Top list ratings: Notable 4, Emerging 6; stages: Development 4, Launch 4, Research 2.",
-      "Field mix: Space 6, Robotics & Mobility 2, Energy & Climate 2, Materials & Science 1, Connectivity 1, AI & Computing 1.",
-      "Rising topics versus recent days: rocket, mars, spacex."
+      "Found 21 advancement stories from 12 of 12 technology sources, grouped into 20 distinct developments.",
+      "Top list ratings: Major 1, Notable 5, Emerging 4; stages: Development 4, Research 3, Launch 2, Approval 1.",
+      "Field mix: Robotics & Mobility 5, Space 3, Materials & Science 3, Energy & Climate 2, Connectivity 1, AI & Computing 1.",
+      "Rising topics versus recent days: robot*, material, rocket, mars, spacex.",
+      "Most widely reported: \"Curiosity rover breaks Opportunity's record for longest operating Mars surface mission\" (2 sources)."
     ],
     "rising_terms": [
+      "robot*",
+      "material",
       "rocket",
       "mars",
       "spacex"
@@ -306,20 +314,26 @@
     "items": [
       {
         "rank": 1,
-        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-        "score": 7.0,
-        "rating": "Notable",
+        "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+        "score": 8.0,
+        "rating": "Major",
         "stage": "Development",
         "fields": [
           "Space"
         ],
         "sources": [
-          "NASA News"
+          "NASA News",
+          "The Register"
         ],
-        "latest_utc": "2026-12-23T16:02:41+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (mars, nasa); progress signals: record, milestone; stage: Development; rising versus recent days: mars.",
-        "finding": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more...",
+        "latest_utc": "2026-12-24T15:44:00+00:00",
+        "rationale": "Reported by 2 sources (NASA News, The Register); fields: Space (mars, nasa); progress signals: record, milestone; stage: Development; rising versus recent days: mars.",
+        "finding": "Teenage trundlebot likes a nap or two, but still sending home the science",
         "links": [
+          {
+            "source": "The Register",
+            "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+            "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+          },
           {
             "source": "NASA News",
             "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -329,6 +343,76 @@
       },
       {
         "rank": 2,
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "score": 7.5,
+        "rating": "Notable",
+        "stage": "Approval",
+        "fields": [
+          "Energy & Climate",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-24T14:00:03+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery); Robotics & Mobility (autonomous, humanoid, robot); progress signals: first, demonstrat, achieve, announce; stage: Approval; rising versus recent days: robot*.",
+        "finding": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Humanoid Robots Take a Step Back From Legs",
+            "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-24T15:40:03+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); progress signals: discover, demonstrat; stage: Research; rising versus recent days: material.",
+        "finding": "Researchers at AIST have discovered that trace amounts of oxygen incorporated during the processing of n-type bismuth telluride thermoelectric materials significantly influence their thermoelectric properties. They also demonstrated that thermoelectric performance can be improved by appropriately controlling the...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
+            "url": "https://techxplore.com/news/2026-12-oxidation-key-reliable-production-high.html"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-23T17:27:40+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new; stage: Research; rising versus recent days: material.",
+        "finding": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+          }
+        ]
+      },
+      {
+        "rank": 5,
         "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
         "score": 7.0,
         "rating": "Notable",
@@ -351,30 +435,7 @@
         ]
       },
       {
-        "rank": 3,
-        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Materials & Science"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-23T17:27:40+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new; stage: Research.",
-        "finding": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
-          }
-        ]
-      },
-      {
-        "rank": 4,
+        "rank": 6,
         "title": "Do more satellites mean better internet? Researchers derive a formula for optimal satellite density",
         "score": 6.0,
         "rating": "Notable",
@@ -399,124 +460,9 @@
         ]
       },
       {
-        "rank": 5,
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "TechCrunch"
-        ],
-        "latest_utc": "2026-12-23T18:51:10+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: first, new; stage: Research.",
-        "finding": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-        "links": [
-          {
-            "source": "TechCrunch",
-            "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "'Anchor first, then functionalize': Scalable molecular contacts for perovskite photovoltaics",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Energy & Climate"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-23T18:00:11+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); progress signals: first, new; stage: Development.",
-        "finding": "A new Comments article published in ENGINEERING Energy examines a two-stage, potential-programmed electrochemical strategy that separates molecular anchoring from surface functionalization in inverted perovskite solar cells (PSCs).",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "'Anchor first, then functionalize': Scalable molecular contacts for perovskite photovoltaics",
-            "url": "https://techxplore.com/news/2026-12-anchor-functionalize-scalable-molecular-contacts.html"
-          }
-        ]
-      },
-      {
         "rank": 7,
-        "title": "SpaceX ticks full recovery off its Starship list",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "The Register"
-        ],
-        "latest_utc": "2026-12-23T14:12:53+00:00",
-        "rationale": "Reported by 1 source (The Register); fields: Space (spacex); progress signals: launch; stage: Launch; rising versus recent days: spacex.",
-        "finding": "Catch a falling Starship, and then launch it again",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "SpaceX ticks full recovery off its Starship list",
-            "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-22T22:28:49+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, rocket); progress signals: launch; stage: Launch; rising versus recent days: rocket.",
-        "finding": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-            "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "SpaceX recovered Starship and its booster together for the first time",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "TechCrunch"
-        ],
-        "latest_utc": "2026-12-22T20:30:12+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: Space (rocket, spacecraft, spacex); progress signals: first; stage: Development; rising versus recent days: rocket, spacex.",
-        "finding": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-        "links": [
-          {
-            "source": "TechCrunch",
-            "title": "SpaceX recovered Starship and its booster together for the first time",
-            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-          }
-        ]
-      },
-      {
-        "rank": 10,
         "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-        "score": 4.5,
+        "score": 5.5,
         "rating": "Emerging",
         "stage": "Development",
         "fields": [
@@ -527,13 +473,83 @@
           "TechCrunch"
         ],
         "latest_utc": "2026-12-23T14:24:32+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: Energy & Climate (ev); Robotics & Mobility (robot); progress signals: first; stage: Development.",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Energy & Climate (ev); Robotics & Mobility (robot); progress signals: first; stage: Development; rising versus recent days: robot*.",
         "finding": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
         "links": [
           {
             "source": "TechCrunch",
             "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
             "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Team develops new method to remove trapped bubbles from thick liquids",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-23T12:40:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); Robotics & Mobility (manufactur); progress signals: develop, new; stage: Development; rising versus recent days: material.",
+        "finding": "Viscous liquids are widely used in industrial manufacturing, including polymer production, chemical processing and slurry preparation. However, tiny air bubbles can get trapped inside these materials during mixing. The high viscosity and yield stress of the liquids restrict the movement of bubbles, making it difficult...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Team develops new method to remove trapped bubbles from thick liquids",
+            "url": "https://techxplore.com/news/2026-12-team-method-thick-liquids.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "First-order logic offers a new way to evaluate open-ended AI responses",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-24T14:00:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, language model, llm); progress signals: first, new; stage: Research.",
+        "finding": "When you ask a large language model to summarize a document, explain a concept or answer a question in its own words, there is rarely just one right phrasing. Evaluating open-ended responses is one of the hardest unsolved problems in AI. For years, the field has relied on two imperfect rulers. Either we measure word...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "First-order logic offers a new way to evaluate open-ended AI responses",
+            "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Tesla delivers its first Cybercab to a private customer",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-23T19:27:01+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Robotics & Mobility (robot); progress signals: first; stage: Development; rising versus recent days: robot*.",
+        "finding": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Tesla delivers its first Cybercab to a private customer",
+            "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
           }
         ]
       }
