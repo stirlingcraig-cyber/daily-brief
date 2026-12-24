@@ -1,33 +1,30 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-23T15:59:53.318947+00:00",
+  "generated_utc": "2026-12-24T13:46:49.429928+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 461 items from 13 of 13 sources; 126 matched a perspective and were grouped into 120 distinct issues.",
-    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
-    "Perspective mix: Social 9, Technical 3, Cultural 2.",
-    "Rising topics versus recent days: strike, ceasefire, election, robot*, cultural, humanitarian, outbreak, unrest.",
-    "Most widely reported: \"Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest\" (2 sources)."
+    "Scanned 458 items from 13 of 13 sources; 100 matched a perspective and were grouped into 94 distinct issues.",
+    "Top list ratings: High 2, Elevated 8 (10 threats, 0 watch items).",
+    "Perspective mix: Social 9, Cultural 2, Technical 1.",
+    "Rising topics versus recent days: ceasefire, refugee, satellite, tradition, semiconductor.",
+    "Most widely reported: \"Ukraine and European allies call for 48-hour truce to extend into January\" (2 sources)."
   ],
   "rising_terms": [
-    "strike",
     "ceasefire",
-    "election",
-    "robot*",
-    "cultural",
-    "humanitarian",
-    "outbreak",
-    "unrest"
+    "refugee",
+    "satellite",
+    "tradition",
+    "semiconductor"
   ],
   "feed_status": {
-    "BBC World": "ok (29 items)",
+    "BBC World": "ok (28 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (132 items)",
+    "DW (Germany)": "ok (130 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -37,37 +34,7 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "DW (Germany)",
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-22T22:33:21+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), Fox News World); perspectives: Social (strike, unrest); Technical (ai); severity wording: attack; rising versus recent days: strike, unrest.",
-      "finding": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
-          "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
-          "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+      "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -78,155 +45,170 @@
       "sources": [
         "France 24"
       ],
-      "latest_utc": "2026-12-23T06:21:32+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (culture); Social (war); severity wording: kill, war; rising versus recent days: culture.",
-      "finding": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps him reconnect with civilian life amid the war. FRANCE 24 met him at the Laboratorium festival in Kyiv....",
+      "latest_utc": "2026-12-24T12:21:48+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (identity, polari); Social (refugee, violence); severity wording: kill, attack; rising versus recent days: refugee.",
+      "finding": "At least 80 people were killed, and hundreds fled their homes in Nigeria’s Plateau State during a wave of violent attacks on villages in early December. While the identity of the attackers remains uncertain, these killings took place amid a backdrop of violence and community polarisation, especially amongst farmers...",
       "links": [
         {
           "source": "France 24",
-          "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-          "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves"
+          "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
+          "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "When the US banned Christmas",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-24T13:00:24+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (religio); Social (war); severity wording: war, ban, banned.",
+      "finding": "Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it Utter the phrase ‘war on Christmas’ and chances are, you’ll think of secular Scrooges saying happy holidays. But there was a time – in colonial Massachusetts – when a successful anti-Christmas campaign was waged...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "When the US banned Christmas",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-      "score": 7.5,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World",
-        "France 24"
-      ],
-      "latest_utc": "2026-12-23T15:19:55+00:00",
-      "rationale": "Reported by 2 sources (Fox News World, France 24); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: ceasefire, strike.",
-      "finding": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
-        },
-        {
-          "source": "France 24",
-          "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "score": 7.5,
-      "rating": "High",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
         "Social"
       ],
       "sources": [
         "BBC World",
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-24T13:27:00+00:00",
+      "rationale": "Reported by 2 sources (BBC World, DW (Germany)); perspectives: Social (ceasefire, war); severity wording: war; rising versus recent days: ceasefire.",
+      "finding": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+          "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-23T14:07:25+00:00",
-      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: ceasefire, strike.",
-      "finding": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was...",
+      "latest_utc": "2026-12-24T13:34:11+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, war); severity wording: kill, attack, war; rising versus recent days: ceasefire.",
+      "finding": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-        },
-        {
-          "source": "BBC World",
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Russia strikes Ukraine ahead of truce",
-      "score": 7.5,
-      "rating": "High",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
         "Social"
       ],
       "sources": [
-        "DW (Germany)",
-        "France 24"
+        "NPR World"
       ],
-      "latest_utc": "2026-12-23T09:22:55+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: ceasefire, strike.",
-      "finding": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian...",
+      "latest_utc": "2026-12-24T11:30:18+00:00",
+      "rationale": "Reported by 1 source (NPR World); perspectives: Social (ceasefire); severity wording: deadly, attack; rising versus recent days: ceasefire.",
+      "finding": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
       "links": [
         {
-          "source": "France 24",
-          "title": "Russia strikes Ukraine ahead of truce",
-          "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
+          "source": "NPR World",
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Chinese spies thought to have targeted US news site reporting on national security",
-      "score": 7.0,
-      "rating": "High",
+      "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "France 24"
       ],
-      "latest_utc": "2026-12-22T13:13:07+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (journalis); Technical (cyber, hack); severity wording: attack, threat, concern.",
-      "finding": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage...",
+      "latest_utc": "2026-12-24T11:03:44+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike); severity wording: deadly, kill, attack, breach; rising versus recent days: ceasefire.",
+      "finding": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald...",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Chinese spies thought to have targeted US news site reporting on national security",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network"
+          "source": "France 24",
+          "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+        },
+        {
+          "source": "France 24",
+          "title": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
+          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "score": 7.0,
-      "rating": "High",
+      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Social",
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "UN News"
+        "Al Jazeera"
       ],
-      "latest_utc": "2026-12-22T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (humanitarian, war); Technical (ai); severity wording: war; rising versus recent days: humanitarian.",
-      "finding": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "latest_utc": "2026-12-24T10:34:32+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (ceasefire); severity wording: kill, attack; rising versus recent days: ceasefire.",
+      "finding": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
       "links": [
         {
-          "source": "UN News",
-          "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169046"
+          "source": "Al Jazeera",
+          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Christmas truce takes effect in war-weary Ukraine",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -234,45 +216,45 @@
         "Social"
       ],
       "sources": [
-        "BBC World"
+        "France 24"
       ],
-      "latest_utc": "2026-12-23T14:08:12+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Social (strike); severity wording: deadly; rising versus recent days: strike.",
-      "finding": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "latest_utc": "2026-12-24T09:53:20+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike, war); severity wording: kill, war; rising versus recent days: ceasefire.",
+      "finding": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more.",
       "links": [
         {
-          "source": "BBC World",
-          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+          "source": "France 24",
+          "title": "Christmas truce takes effect in war-weary Ukraine",
+          "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Social"
+        "Technical"
       ],
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-23T13:35:13+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: kill, attack; rising versus recent days: strike.",
-      "finding": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug...",
+      "latest_utc": "2026-12-23T17:14:53+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, chip, semiconductor); severity wording: critical, ban; rising versus recent days: semiconductor.",
+      "finding": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -280,16 +262,16 @@
         "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "Fox News World"
       ],
-      "latest_utc": "2026-12-23T13:32:58+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); severity wording: deadly; rising versus recent days: election.",
-      "finding": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime minister. The vote, which took place in the...",
+      "latest_utc": "2026-12-23T15:19:55+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (ceasefire); severity wording: kill, attack; rising versus recent days: ceasefire.",
+      "finding": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-          "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+          "source": "Fox News World",
+          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
         }
       ]
     }
@@ -297,21 +279,15 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 25 advancement stories from 12 of 12 technology sources, grouped into 24 distinct developments.",
-      "Top list ratings: Major 2, Notable 8; stages: Launch 4, Research 3, Development 2, Approval 1.",
-      "Field mix: AI & Computing 5, Space 4, Robotics & Mobility 3, Chips & Hardware 2, Connectivity 2, Health & Biotech 2, Energy & Climate 1, Materials & Science 1.",
-      "Rising topics versus recent days: moon, robot*, rocket, spacex, satellite, artificial intelligence, sensor, network.",
-      "Most widely reported: \"SpaceX recovered Starship and its booster together for the first time\" (2 sources)."
+      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 17 distinct developments.",
+      "Top list ratings: Notable 4, Emerging 6; stages: Development 4, Launch 4, Research 2.",
+      "Field mix: Space 6, Robotics & Mobility 2, Energy & Climate 2, Materials & Science 1, Connectivity 1, AI & Computing 1.",
+      "Rising topics versus recent days: rocket, mars, spacex."
     ],
     "rising_terms": [
-      "moon",
-      "robot*",
       "rocket",
-      "spacex",
-      "satellite",
-      "artificial intelligence",
-      "sensor",
-      "network"
+      "mars",
+      "spacex"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -330,85 +306,29 @@
     "items": [
       {
         "rank": 1,
-        "title": "SpaceX recovered Starship and its booster together for the first time",
-        "score": 8.0,
-        "rating": "Major",
-        "stage": "Launch",
+        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Development",
         "fields": [
           "Space"
         ],
         "sources": [
-          "TechCrunch",
-          "The Register"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-22T20:30:12+00:00",
-        "rationale": "Reported by 2 sources (TechCrunch, The Register); fields: Space (rocket, spacecraft, spacex); progress signals: first, launch; stage: Launch; rising versus recent days: rocket, spacex.",
-        "finding": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+        "latest_utc": "2026-12-23T16:02:41+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (mars, nasa); progress signals: record, milestone; stage: Development; rising versus recent days: mars.",
+        "finding": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more...",
         "links": [
           {
-            "source": "TechCrunch",
-            "title": "SpaceX recovered Starship and its booster together for the first time",
-            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-          },
-          {
-            "source": "The Register",
-            "title": "SpaceX launches Starship and catches a Super Heavy Booster",
-            "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101"
+            "source": "NASA News",
+            "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+            "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
           }
         ]
       },
       {
         "rank": 2,
-        "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
-        "score": 8.0,
-        "rating": "Major",
-        "stage": "Approval",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware",
-          "Connectivity",
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "IEEE Spectrum"
-        ],
-        "latest_utc": "2026-12-21T19:00:02+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai); Chips & Hardware (sensor); Connectivity (network); Robotics & Mobility (robot); progress signals: record, first, achieve, develop; stage: Approval; rising versus recent days: network, robot*, sensor.",
-        "finding": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations...",
-        "links": [
-          {
-            "source": "IEEE Spectrum",
-            "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
-            "url": "https://spectrum.ieee.org/career"
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Next-generation AI vision sensor sees and processes information like the human eye",
-        "score": 7.5,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-21T16:20:04+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai); Chips & Hardware (sensor); progress signals: first, develop, advance; stage: Research; rising versus recent days: sensor.",
-        "finding": "A joint research team has developed a next-generation intelligent vision sensor, or photodiode, capable of both detecting light and processing visual information within the sensor itself. The findings are published in Advanced Science. Hai Phuong Duong of SKKU and Vu Khac Dat of VinUniversity in Vietnam participated...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Next-generation AI vision sensor sees and processes information like the human eye",
-            "url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html"
-          }
-        ]
-      },
-      {
-        "rank": 4,
         "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
         "score": 7.0,
         "rating": "Notable",
@@ -420,7 +340,7 @@
           "NASA News"
         ],
         "latest_utc": "2026-12-22T20:29:55+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (mars, moon, nasa); progress signals: first, launch, announce; stage: Launch; rising versus recent days: moon.",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (mars, moon, nasa); progress signals: first, launch, announce; stage: Launch; rising versus recent days: mars.",
         "finding": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace...",
         "links": [
           {
@@ -431,9 +351,32 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 3,
+        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-23T17:27:40+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new; stage: Research.",
+        "finding": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+          }
+        ]
+      },
+      {
+        "rank": 4,
         "title": "Do more satellites mean better internet? Researchers derive a formula for optimal satellite density",
-        "score": 7.0,
+        "score": 6.0,
         "rating": "Notable",
         "stage": "Launch",
         "fields": [
@@ -445,7 +388,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-22T17:40:12+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Robotics & Mobility (aircraft); Space (satellite); progress signals: launch, develop; stage: Launch; rising versus recent days: network, satellite.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Robotics & Mobility (aircraft); Space (satellite); progress signals: launch, develop; stage: Launch.",
         "finding": "Launching more satellites does not necessarily mean better internet service. When too many satellites are deployed, their signals can interfere with one another, degrading communication quality. A team of researchers from three South Korean universities has developed a mathematical method for determining the optimal...",
         "links": [
           {
@@ -456,121 +399,141 @@
         ]
       },
       {
+        "rank": 5,
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-23T18:51:10+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: first, new; stage: Research.",
+        "finding": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+          }
+        ]
+      },
+      {
         "rank": 6,
-        "title": "NASA Awards Contracts to Expand Moon Base Development",
-        "score": 7.0,
-        "rating": "Notable",
+        "title": "'Anchor first, then functionalize': Scalable molecular contacts for perovskite photovoltaics",
+        "score": 5.0,
+        "rating": "Emerging",
         "stage": "Development",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-23T18:00:11+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (solar); progress signals: first, new; stage: Development.",
+        "finding": "A new Comments article published in ENGINEERING Energy examines a two-stage, potential-programmed electrochemical strategy that separates molecular anchoring from surface functionalization in inverted perovskite solar cells (PSCs).",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "'Anchor first, then functionalize': Scalable molecular contacts for perovskite photovoltaics",
+            "url": "https://techxplore.com/news/2026-12-anchor-functionalize-scalable-molecular-contacts.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "SpaceX ticks full recovery off its Starship list",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-23T14:12:53+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: Space (spacex); progress signals: launch; stage: Launch; rising versus recent days: spacex.",
+        "finding": "Catch a falling Starship, and then launch it again",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "SpaceX ticks full recovery off its Starship list",
+            "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
         "fields": [
           "Space"
         ],
         "sources": [
           "NASA News"
         ],
-        "latest_utc": "2026-12-21T22:06:50+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (lunar, moon, nasa); progress signals: first, demonstrat, develop; stage: Development; rising versus recent days: moon.",
-        "finding": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for...",
+        "latest_utc": "2026-12-22T22:28:49+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, rocket); progress signals: launch; stage: Launch; rising versus recent days: rocket.",
+        "finding": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile...",
         "links": [
           {
             "source": "NASA News",
-            "title": "NASA Awards Contracts to Expand Moon Base Development",
-            "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Why biologists sense an AI reckoning ahead",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing",
-          "Health & Biotech"
-        ],
-        "sources": [
-          "MIT Technology Review"
-        ],
-        "latest_utc": "2026-12-21T19:26:41+00:00",
-        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai, algorithm); Health & Biotech (gene); progress signals: first, release; stage: Launch.",
-        "finding": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing...",
-        "links": [
-          {
-            "source": "MIT Technology Review",
-            "title": "Why biologists sense an AI reckoning ahead",
-            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Self-reconstructing high-entropy alloy electrodes pave way for more efficient, durable water electrolysis",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Research",
-        "fields": [
-          "Energy & Climate",
-          "Materials & Science"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-21T19:00:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Energy & Climate (hydrogen); Materials & Science (alloy, material); progress signals: demonstrat, more efficient, new; stage: Research.",
-        "finding": "IMDEA Materials researchers have demonstrated how a new generation of high-entropy alloy (HEA) electrodes can dynamically adapt their surface structure during operation in water electrolysis, enabling efficient and exceptionally durable oxygen evolution under industrially relevant conditions. The findings provide...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Self-reconstructing high-entropy alloy electrodes pave way for more efficient, durable water electrolysis",
-            "url": "https://techxplore.com/news/2026-12-reconstructing-high-entropy-alloy-electrodes.html"
+            "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+            "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
           }
         ]
       },
       {
         "rank": 9,
-        "title": "AI in science: 5 existential questions, answered",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Research",
+        "title": "SpaceX recovered Starship and its booster together for the first time",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
         "fields": [
-          "AI & Computing",
-          "Health & Biotech",
-          "Robotics & Mobility"
+          "Space"
         ],
         "sources": [
-          "MIT Technology Review"
+          "TechCrunch"
         ],
-        "latest_utc": "2026-12-22T10:00:00+00:00",
-        "rationale": "Reported by 1 source (MIT Technology Review); fields: AI & Computing (ai); Health & Biotech (genetic); Robotics & Mobility (robot); progress signals: first; stage: Research; rising versus recent days: robot*.",
-        "finding": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It...",
+        "latest_utc": "2026-12-22T20:30:12+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Space (rocket, spacecraft, spacex); progress signals: first; stage: Development; rising versus recent days: rocket, spacex.",
+        "finding": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
         "links": [
           {
-            "source": "MIT Technology Review",
-            "title": "AI in science: 5 existential questions, answered",
-            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+            "source": "TechCrunch",
+            "title": "SpaceX recovered Starship and its booster together for the first time",
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
           }
         ]
       },
       {
         "rank": 10,
-        "title": "OpenAI offers some partners advanced AI models unavailable to public",
-        "score": 6.0,
-        "rating": "Notable",
+        "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+        "score": 4.5,
+        "rating": "Emerging",
         "stage": "Development",
         "fields": [
-          "AI & Computing"
+          "Energy & Climate",
+          "Robotics & Mobility"
         ],
         "sources": [
-          "Phys.org Technology"
+          "TechCrunch"
         ],
-        "latest_utc": "2026-12-22T08:30:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, artificial intelligence); progress signals: announce, new, advance; stage: Development; rising versus recent days: artificial intelligence.",
-        "finding": "OpenAI announced on Monday a new program called Voyager that gives select partners access to artificial intelligence (AI) models that are more advanced than what it offers publicly to customers.",
+        "latest_utc": "2026-12-23T14:24:32+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: Energy & Climate (ev); Robotics & Mobility (robot); progress signals: first; stage: Development.",
+        "finding": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
         "links": [
           {
-            "source": "Phys.org Technology",
-            "title": "OpenAI offers some partners advanced AI models unavailable to public",
-            "url": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html"
+            "source": "TechCrunch",
+            "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+            "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
           }
         ]
       }
