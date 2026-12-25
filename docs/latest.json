@@ -1,18 +1,19 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-25T13:40:31.906143+00:00",
+  "generated_utc": "2026-12-25T15:59:45.571603+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 454 items from 13 of 13 sources; 89 matched a perspective and were grouped into 85 distinct issues.",
-    "Top list ratings: Elevated 10 (10 threats, 0 watch items).",
-    "Perspective mix: Social 7, Technical 4, Cultural 1.",
-    "Rising topics versus recent days: ceasefire, semiconductor, privacy.",
-    "Most widely reported: \"Ukraine: Christmas ceasefire largely holding despite minor violations\" (2 sources)."
+    "Scanned 404 items from 12 of 13 sources; 81 matched a perspective and were grouped into 75 distinct issues.",
+    "Top list ratings: High 3, Elevated 7 (10 threats, 0 watch items).",
+    "Perspective mix: Social 9, Technical 6, Cultural 1.",
+    "Rising topics versus recent days: ceasefire, conflict, tradition, satellite.",
+    "Most widely reported: \"China warns of global economic chaos over US chip law\" (2 sources)."
   ],
   "rising_terms": [
     "ceasefire",
-    "semiconductor",
-    "privacy"
+    "conflict",
+    "tradition",
+    "satellite"
   ],
   "feed_status": {
     "BBC World": "ok (26 items)",
@@ -26,12 +27,90 @@
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
-    "The Register": "ok (50 items)",
+    "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22",
     "CISA Advisories (US Gov)": "ok (30 items)"
   },
   "issues": [
     {
       "rank": 1,
+      "title": "China warns of global economic chaos over US chip law",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-25T14:01:20+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Social (war); Technical (chip); severity wording: war.",
+      "finding": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-25T14:57:53+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (humanitarian, war); Technical (ai, artificial intelligence); severity wording: war, warning.",
+      "finding": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-25T14:00:54+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Technical (ai, cyber); severity wording: attack, ban.",
+      "finding": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
       "score": 6.5,
       "rating": "Elevated",
@@ -45,7 +124,7 @@
       ],
       "latest_utc": "2026-12-25T10:03:00+00:00",
       "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (ceasefire, war); severity wording: war; rising versus recent days: ceasefire.",
-      "finding": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
+      "finding": "A Christmas ceasefire was still holding as of Friday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
       "links": [
         {
           "source": "DW (Germany)",
@@ -60,7 +139,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 5,
       "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
       "score": 6.5,
       "rating": "Elevated",
@@ -83,53 +162,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-24T14:06:53+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, war); severity wording: kill, attack, war; rising versus recent days: ceasefire.",
-      "finding": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-24T14:01:14+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, privacy); severity wording: breach, ban, concern; rising versus recent days: privacy.",
-      "finding": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
-        }
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "score": 6.5,
       "rating": "Elevated",
@@ -152,77 +185,7 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-23T17:14:53+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Technical (ai, chip, semiconductor); severity wording: critical, ban; rising versus recent days: semiconductor.",
-      "finding": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-        }
-      ]
-    },
-    {
       "rank": 7,
-      "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-23T15:19:55+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (ceasefire); severity wording: kill, attack; rising versus recent days: ceasefire.",
-      "finding": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
-      "score": 6.0,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "BBC Technology"
-      ],
-      "latest_utc": "2026-12-25T12:50:42+00:00",
-      "rationale": "Reported by 1 source (BBC Technology); perspectives: Social (war); Technical (chip); severity wording: war.",
-      "finding": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "links": [
-        {
-          "source": "BBC Technology",
-          "title": "China threatens reprisals as Trump says he'll sign chip controls law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "How to navigate hot-button debates during the Christmas holidays",
       "score": 6.0,
       "rating": "Elevated",
@@ -246,25 +209,73 @@
       ]
     },
     {
+      "rank": 8,
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "Ars Technica"
+      ],
+      "latest_utc": "2026-12-23T17:22:03+00:00",
+      "rationale": "Reported by 1 source (Ars Technica); perspectives: Social (war); Technical (chip); severity wording: war.",
+      "finding": "Feared China crackdown on rare earths could slow chip production globally.",
+      "links": [
+        {
+          "source": "Ars Technica",
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-23T16:12:28+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (war); Technical (ai); severity wording: war.",
+      "finding": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+          "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
+        }
+      ]
+    },
+    {
       "rank": 10,
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "title": "Myanmar: Tense Christmas in Karen region",
       "score": 5.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural"
+        "Social"
       ],
       "sources": [
-        "BBC World"
+        "France 24"
       ],
-      "latest_utc": "2026-12-24T15:31:12+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (media); severity wording: kill.",
-      "finding": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "latest_utc": "2026-12-25T14:50:44+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (conflict, violence, war); severity wording: war; rising versus recent days: conflict.",
+      "finding": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues to threaten their...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          "source": "France 24",
+          "title": "Myanmar: Tense Christmas in Karen region",
+          "url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region"
         }
       ]
     }
@@ -272,11 +283,10 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 16 distinct developments.",
+      "Found 13 advancement stories from 11 of 12 technology sources, grouped into 13 distinct developments.",
       "Top list ratings: Notable 6, Emerging 4; stages: Research 6, Development 2, Approval 1, Launch 1.",
-      "Field mix: AI & Computing 4, Materials & Science 3, Space 1, Energy & Climate 1, Robotics & Mobility 1, Chips & Hardware 1.",
-      "No topics rising sharply versus recent days.",
-      "Most widely reported: \"Curiosity rover breaks Opportunity's record for longest operating Mars surface mission\" (2 sources)."
+      "Field mix: AI & Computing 4, Materials & Science 3, Energy & Climate 1, Robotics & Mobility 1, Space 1, Chips & Hardware 1.",
+      "No topics rising sharply versus recent days."
     ],
     "rising_terms": [],
     "feed_status": {
@@ -291,40 +301,11 @@
       "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
-      "The Register": "ok (50 items)"
+      "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22"
     },
     "items": [
       {
         "rank": 1,
-        "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Development",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News",
-          "The Register"
-        ],
-        "latest_utc": "2026-12-24T15:44:00+00:00",
-        "rationale": "Reported by 2 sources (NASA News, The Register); fields: Space (mars, nasa); progress signals: record, milestone; stage: Development.",
-        "finding": "Teenage trundlebot likes a nap or two, but still sending home the science",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-            "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
-          },
-          {
-            "source": "NASA News",
-            "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-            "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-          }
-        ]
-      },
-      {
-        "rank": 2,
         "title": "Humanoid Robots Take a Step Back From Legs",
         "score": 6.5,
         "rating": "Notable",
@@ -348,7 +329,7 @@
         ]
       },
       {
-        "rank": 3,
+        "rank": 2,
         "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "score": 6.0,
         "rating": "Notable",
@@ -371,7 +352,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 3,
         "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
         "score": 6.0,
         "rating": "Notable",
@@ -394,7 +375,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "title": "Tiny laser-powered whirlpools could revolutionize how we see cells",
         "score": 6.0,
         "rating": "Notable",
@@ -417,7 +398,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
         "score": 6.0,
         "rating": "Notable",
@@ -436,6 +417,29 @@
             "source": "ScienceDaily Technology",
             "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
             "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-23T16:02:41+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (mars, nasa); progress signals: record, milestone; stage: Development.",
+        "finding": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+            "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
           }
         ]
       },
