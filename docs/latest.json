@@ -1,30 +1,28 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-24T15:56:07.531696+00:00",
+  "generated_utc": "2026-12-25T13:40:31.906143+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 461 items from 13 of 13 sources; 101 matched a perspective and were grouped into 93 distinct issues.",
-    "Top list ratings: High 1, Elevated 9 (10 threats, 0 watch items).",
-    "Perspective mix: Social 8, Technical 2, Cultural 1.",
-    "Rising topics versus recent days: ceasefire, satellite, tradition, privacy, semiconductor.",
-    "Most widely reported: \"Russia and Ukraine accuse each other of violating Christmas ceasefire\" (2 sources)."
+    "Scanned 454 items from 13 of 13 sources; 89 matched a perspective and were grouped into 85 distinct issues.",
+    "Top list ratings: Elevated 10 (10 threats, 0 watch items).",
+    "Perspective mix: Social 7, Technical 4, Cultural 1.",
+    "Rising topics versus recent days: ceasefire, semiconductor, privacy.",
+    "Most widely reported: \"Ukraine: Christmas ceasefire largely holding despite minor violations\" (2 sources)."
   ],
   "rising_terms": [
     "ceasefire",
-    "satellite",
-    "tradition",
-    "privacy",
-    "semiconductor"
+    "semiconductor",
+    "privacy"
   ],
   "feed_status": {
-    "BBC World": "ok (31 items)",
+    "BBC World": "ok (26 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (130 items)",
+    "DW (Germany)": "ok (128 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -34,31 +32,36 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
-      "score": 7.0,
-      "rating": "High",
+      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+      "score": 6.5,
+      "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Cultural",
         "Social"
       ],
       "sources": [
+        "DW (Germany)",
         "France 24"
       ],
-      "latest_utc": "2026-12-24T12:21:48+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (identity, polari); Social (refugee, violence); severity wording: kill, attack.",
-      "finding": "At least 80 people were killed, and hundreds fled their homes in Nigeria’s Plateau State during a wave of violent attacks on villages in early December. While the identity of the attackers remains uncertain, these killings took place amid a backdrop of violence and community polarisation, especially amongst farmers...",
+      "latest_utc": "2026-12-25T10:03:00+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (ceasefire, war); severity wording: war; rising versus recent days: ceasefire.",
+      "finding": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
       "links": [
         {
+          "source": "DW (Germany)",
+          "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+          "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf"
+        },
+        {
           "source": "France 24",
-          "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
-          "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised"
+          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -66,84 +69,21 @@
         "Social"
       ],
       "sources": [
-        "NPR World",
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-24T14:40:34+00:00",
-      "rationale": "Reported by 2 sources (NPR World, The Guardian World); perspectives: Social (ceasefire); severity wording: attack; rising versus recent days: ceasefire.",
-      "finding": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "latest_utc": "2026-12-25T11:58:39+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire); severity wording: kill, attack, breach; rising versus recent days: ceasefire.",
+      "finding": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the...",
       "links": [
         {
-          "source": "NPR World",
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-        },
-        {
           "source": "The Guardian World",
-          "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+          "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "BBC World",
-        "DW (Germany)"
-      ],
-      "latest_utc": "2026-12-24T13:27:00+00:00",
-      "rationale": "Reported by 2 sources (BBC World, DW (Germany)); perspectives: Social (ceasefire, war); severity wording: war; rising versus recent days: ceasefire.",
-      "finding": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "DW (Germany)",
-          "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-          "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-24T15:27:23+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike, war); severity wording: kill, war; rising versus recent days: ceasefire.",
-      "finding": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-          "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes"
-        },
-        {
-          "source": "France 24",
-          "title": "Christmas truce takes effect in war-weary Ukraine",
-          "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine"
-        }
-      ]
-    },
-    {
-      "rank": 5,
       "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
       "score": 6.5,
       "rating": "Elevated",
@@ -166,7 +106,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
       "score": 6.5,
       "rating": "Elevated",
@@ -189,7 +129,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "score": 6.5,
       "rating": "Elevated",
@@ -212,53 +152,7 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-24T11:03:44+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire); severity wording: deadly, kill, attack; rising versus recent days: ceasefire.",
-      "finding": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-          "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "Al Jazeera"
-      ],
-      "latest_utc": "2026-12-24T10:34:32+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (ceasefire); severity wording: kill, attack; rising versus recent days: ceasefire.",
-      "finding": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
-      "links": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "score": 6.5,
       "rating": "Elevated",
@@ -279,24 +173,112 @@
           "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
         }
       ]
+    },
+    {
+      "rank": 7,
+      "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-23T15:19:55+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (ceasefire); severity wording: kill, attack; rising versus recent days: ceasefire.",
+      "finding": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology"
+      ],
+      "latest_utc": "2026-12-25T12:50:42+00:00",
+      "rationale": "Reported by 1 source (BBC Technology); perspectives: Social (war); Technical (chip); severity wording: war.",
+      "finding": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "How to navigate hot-button debates during the Christmas holidays",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-24T15:53:37+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (war); Technical (ai); severity wording: war.",
+      "finding": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the art of disagreeing without falling out with Alexander Hurst, Europe columnist for The Guardian and...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "How to navigate hot-button debates during the Christmas holidays",
+          "url": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "score": 5.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-24T15:31:12+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (media); severity wording: kill.",
+      "finding": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 21 advancement stories from 12 of 12 technology sources, grouped into 20 distinct developments.",
-      "Top list ratings: Major 1, Notable 5, Emerging 4; stages: Development 4, Research 3, Launch 2, Approval 1.",
-      "Field mix: Robotics & Mobility 5, Space 3, Materials & Science 3, Energy & Climate 2, Connectivity 1, AI & Computing 1.",
-      "Rising topics versus recent days: robot*, material, rocket, mars, spacex.",
+      "Found 17 advancement stories from 12 of 12 technology sources, grouped into 16 distinct developments.",
+      "Top list ratings: Notable 6, Emerging 4; stages: Research 6, Development 2, Approval 1, Launch 1.",
+      "Field mix: AI & Computing 4, Materials & Science 3, Space 1, Energy & Climate 1, Robotics & Mobility 1, Chips & Hardware 1.",
+      "No topics rising sharply versus recent days.",
       "Most widely reported: \"Curiosity rover breaks Opportunity's record for longest operating Mars surface mission\" (2 sources)."
     ],
-    "rising_terms": [
-      "robot*",
-      "material",
-      "rocket",
-      "mars",
-      "spacex"
-    ],
+    "rising_terms": [],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
       "IEEE Spectrum": "ok (30 items)",
@@ -315,8 +297,8 @@
       {
         "rank": 1,
         "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
-        "score": 8.0,
-        "rating": "Major",
+        "score": 7.0,
+        "rating": "Notable",
         "stage": "Development",
         "fields": [
           "Space"
@@ -326,7 +308,7 @@
           "The Register"
         ],
         "latest_utc": "2026-12-24T15:44:00+00:00",
-        "rationale": "Reported by 2 sources (NASA News, The Register); fields: Space (mars, nasa); progress signals: record, milestone; stage: Development; rising versus recent days: mars.",
+        "rationale": "Reported by 2 sources (NASA News, The Register); fields: Space (mars, nasa); progress signals: record, milestone; stage: Development.",
         "finding": "Teenage trundlebot likes a nap or two, but still sending home the science",
         "links": [
           {
@@ -344,7 +326,7 @@
       {
         "rank": 2,
         "title": "Humanoid Robots Take a Step Back From Legs",
-        "score": 7.5,
+        "score": 6.5,
         "rating": "Notable",
         "stage": "Approval",
         "fields": [
@@ -355,7 +337,7 @@
           "IEEE Spectrum"
         ],
         "latest_utc": "2026-12-24T14:00:03+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery); Robotics & Mobility (autonomous, humanoid, robot); progress signals: first, demonstrat, achieve, announce; stage: Approval; rising versus recent days: robot*.",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery); Robotics & Mobility (autonomous, humanoid, robot); progress signals: first, demonstrat, achieve, announce; stage: Approval.",
         "finding": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial...",
         "links": [
           {
@@ -367,8 +349,31 @@
       },
       {
         "rank": 3,
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-24T18:00:00+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, software); progress signals: first, launch, new; stage: Launch.",
+        "finding": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          }
+        ]
+      },
+      {
+        "rank": 4,
         "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
-        "score": 7.0,
+        "score": 6.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
@@ -378,7 +383,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-24T15:40:03+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); progress signals: discover, demonstrat; stage: Research; rising versus recent days: material.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); progress signals: discover, demonstrat; stage: Research.",
         "finding": "Researchers at AIST have discovered that trace amounts of oxygen incorporated during the processing of n-type bismuth telluride thermoelectric materials significantly influence their thermoelectric properties. They also demonstrated that thermoelectric performance can be improved by appropriately controlling the...",
         "links": [
           {
@@ -389,9 +394,32 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "title": "Tiny laser-powered whirlpools could revolutionize how we see cells",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-24T08:13:03+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (laser, microscop); progress signals: breakthrough, develop, new; stage: Research.",
+        "finding": "Scientists have developed a clever laser-based technique that creates microscopic whirlpools to rotate cells and other tiny objects without physical contact. The breakthrough could dramatically improve 3D microscopy and enable entirely new ways of manipulating objects at microscopic scales.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Tiny laser-powered whirlpools could revolutionize how we see cells",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261211205707.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-        "score": 7.0,
+        "score": 6.0,
         "rating": "Notable",
         "stage": "Research",
         "fields": [
@@ -401,7 +429,7 @@
           "ScienceDaily Technology"
         ],
         "latest_utc": "2026-12-23T17:27:40+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new; stage: Research; rising versus recent days: material.",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: breakthrough, new; stage: Research.",
         "finding": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
         "links": [
           {
@@ -412,98 +440,48 @@
         ]
       },
       {
-        "rank": 5,
-        "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-        "score": 7.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-22T20:29:55+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (mars, moon, nasa); progress signals: first, launch, announce; stage: Launch; rising versus recent days: mars.",
-        "finding": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-            "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Do more satellites mean better internet? Researchers derive a formula for optimal satellite density",
-        "score": 6.0,
-        "rating": "Notable",
-        "stage": "Launch",
-        "fields": [
-          "Connectivity",
-          "Robotics & Mobility",
-          "Space"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-22T17:40:12+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Connectivity (network); Robotics & Mobility (aircraft); Space (satellite); progress signals: launch, develop; stage: Launch.",
-        "finding": "Launching more satellites does not necessarily mean better internet service. When too many satellites are deployed, their signals can interfere with one another, degrading communication quality. A team of researchers from three South Korean universities has developed a mathematical method for determining the optimal...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "Do more satellites mean better internet? Researchers derive a formula for optimal satellite density",
-            "url": "https://techxplore.com/news/2026-12-satellites-internet-derive-formula-optimal.html"
-          }
-        ]
-      },
-      {
         "rank": 7,
-        "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-        "score": 5.5,
+        "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+        "score": 5.0,
         "rating": "Emerging",
         "stage": "Development",
         "fields": [
-          "Energy & Climate",
-          "Robotics & Mobility"
+          "Chips & Hardware"
         ],
         "sources": [
-          "TechCrunch"
+          "Wired"
         ],
-        "latest_utc": "2026-12-23T14:24:32+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: Energy & Climate (ev); Robotics & Mobility (robot); progress signals: first; stage: Development; rising versus recent days: robot*.",
-        "finding": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+        "latest_utc": "2026-12-25T12:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: Chips & Hardware (laptop); progress signals: first, new; stage: Development.",
+        "finding": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
         "links": [
           {
-            "source": "TechCrunch",
-            "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-            "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+            "source": "Wired",
+            "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+            "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
           }
         ]
       },
       {
         "rank": 8,
-        "title": "Team develops new method to remove trapped bubbles from thick liquids",
-        "score": 5.5,
+        "title": "New software schedules quantum and classical computing tasks in a single workflow",
+        "score": 5.0,
         "rating": "Emerging",
-        "stage": "Development",
+        "stage": "Research",
         "fields": [
-          "Materials & Science",
-          "Robotics & Mobility"
+          "AI & Computing"
         ],
         "sources": [
           "Phys.org Technology"
         ],
-        "latest_utc": "2026-12-23T12:40:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); Robotics & Mobility (manufactur); progress signals: develop, new; stage: Development; rising versus recent days: material.",
-        "finding": "Viscous liquids are widely used in industrial manufacturing, including polymer production, chemical processing and slurry preparation. However, tiny air bubbles can get trapped inside these materials during mixing. The high viscosity and yield stress of the liquids restrict the movement of bubbles, making it difficult...",
+        "latest_utc": "2026-12-24T17:00:02+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (quantum, software); progress signals: demonstrat, new; stage: Research.",
+        "finding": "A new study from the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) demonstrates a novel software approach for coordinating quantum and classical computing tasks across increasingly complex high-performance computing systems.",
         "links": [
           {
             "source": "Phys.org Technology",
-            "title": "Team develops new method to remove trapped bubbles from thick liquids",
-            "url": "https://techxplore.com/news/2026-12-team-method-thick-liquids.html"
+            "title": "New software schedules quantum and classical computing tasks in a single workflow",
+            "url": "https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html"
           }
         ]
       },
@@ -532,24 +510,24 @@
       },
       {
         "rank": 10,
-        "title": "Tesla delivers its first Cybercab to a private customer",
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "score": 5.0,
         "rating": "Emerging",
-        "stage": "Development",
+        "stage": "Research",
         "fields": [
-          "Robotics & Mobility"
+          "AI & Computing"
         ],
         "sources": [
           "TechCrunch"
         ],
-        "latest_utc": "2026-12-23T19:27:01+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: Robotics & Mobility (robot); progress signals: first; stage: Development; rising versus recent days: robot*.",
-        "finding": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+        "latest_utc": "2026-12-23T18:51:10+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); progress signals: first, new; stage: Research.",
+        "finding": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
         "links": [
           {
             "source": "TechCrunch",
-            "title": "Tesla delivers its first Cybercab to a private customer",
-            "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+            "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
           }
         ]
       }
