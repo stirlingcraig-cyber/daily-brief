@@ -1,0 +1,543 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-26T12:57:19.956319+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 453 items from 13 of 13 sources; 76 matched a perspective and were grouped into 68 distinct issues.",
+    "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
+    "Perspective mix: Social 6, Technical 5, Cultural 4.",
+    "Rising topics versus recent days: infrastructure, press freedom, religio*, privacy.",
+    "Most widely reported: \"Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says\" (4 sources)."
+  ],
+  "rising_terms": [
+    "infrastructure",
+    "press freedom",
+    "religio*",
+    "privacy"
+  ],
+  "feed_status": {
+    "BBC World": "ok (26 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (127 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "France 24"
+      ],
+      "latest_utc": "2026-12-26T10:48:00+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (outbreak); Technical (surveillance); severity wording: kill, concern.",
+      "finding": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "France 24",
+        "NPR World",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-26T11:31:04+00:00",
+      "rationale": "Reported by 4 sources (DW (Germany), France 24, NPR World, The Guardian World); perspectives: Social (ceasefire, strike, war); severity wording: kill, attack, war.",
+      "finding": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "source": "NPR World",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+          "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "China warns of global economic chaos over US chip law",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-25T14:01:20+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Social (war); Technical (chip); severity wording: war.",
+      "finding": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Vucic's SNS boycotting presidential vote",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-26T09:34:27+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (boycott); Social (election); severity wording: deadly.",
+      "finding": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the reformist Students List, is the frontrunner, campaigning on advancing Serbia's integration into the European...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Vucic's SNS boycotting presidential vote",
+          "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-25T19:15:48+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (war); Technical (artificial intelligence, infrastructure); severity wording: war; rising versus recent days: infrastructure.",
+      "finding": "IRGC's Brigadier General Hossein Mohebbi says Iran would turn U.S. artificial intelligence infrastructure across the Middle East \"into ashes.\"",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-25T14:00:54+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Technical (ai, cyber); severity wording: attack, ban.",
+      "finding": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social media ban, but the...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-26T09:35:19+00:00",
+      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack, breach.",
+      "finding": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-26T07:05:51+00:00",
+      "rationale": "Reported by 1 source (BBC World); perspectives: Cultural (press freedom); severity wording: attack, banned; rising versus recent days: press freedom.",
+      "finding": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Al Jazeera network banned from operating in Pakistan",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-25T22:07:57+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis, press freedom); severity wording: attack, escalat, ban; rising versus recent days: press freedom.",
+      "finding": "Qatari broadcaster Al Jazeera on Friday condemned Pakistan’s decision to halt its operations in the country, saying the move undermined “the independence of journalism”. Pakistan’s information ministry defended the decision, saying the network had failed to meet regulatory conditions, while also hitting out at the...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+          "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Ndjili River overflows banks, causing landslides",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-25T13:54:41+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Technical (infrastructure); severity wording: kill; rising versus recent days: infrastructure.",
+      "finding": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Ndjili River overflows banks, causing landslides",
+          "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 9 advancement stories from 12 of 12 technology sources, grouped into 9 distinct developments.",
+      "Top list ratings: Notable 4, Emerging 5; stages: Research 3, Approval 2, Launch 2, Development 2.",
+      "Field mix: AI & Computing 5, Materials & Science 2, Health & Biotech 1, Connectivity 1, Energy & Climate 1, Robotics & Mobility 1, Chips & Hardware 1, Space 1.",
+      "No topics rising sharply versus recent days."
+    ],
+    "rising_terms": [],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "IEEE Commemorates 150 Years of the Telephone",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Approval",
+        "fields": [
+          "AI & Computing",
+          "Connectivity",
+          "Health & Biotech",
+          "Materials & Science"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-24T19:00:03+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (artificial intelligence); Connectivity (network); Health & Biotech (genetic); Materials & Science (material); progress signals: first, debut, release, invent; stage: Approval.",
+        "finding": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "IEEE Commemorates 150 Years of the Telephone",
+            "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "score": 6.5,
+        "rating": "Notable",
+        "stage": "Approval",
+        "fields": [
+          "Energy & Climate",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-24T14:00:03+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery); Robotics & Mobility (autonomous, humanoid, robot); progress signals: first, demonstrat, achieve, announce; stage: Approval.",
+        "finding": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Humanoid Robots Take a Step Back From Legs",
+            "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-24T18:00:00+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai, software); progress signals: first, launch, new; stage: Launch.",
+        "finding": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-24T15:40:03+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); progress signals: discover, demonstrat; stage: Research.",
+        "finding": "Researchers at AIST have discovered that trace amounts of oxygen incorporated during the processing of n-type bismuth telluride thermoelectric materials significantly influence their thermoelectric properties. They also demonstrated that thermoelectric performance can be improved by appropriately controlling the...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
+            "url": "https://techxplore.com/news/2026-12-oxidation-key-reliable-production-high.html"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-25T12:00:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: Chips & Hardware (laptop); progress signals: first, new; stage: Development.",
+        "finding": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+            "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "New software schedules quantum and classical computing tasks in a single workflow",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-24T17:00:02+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (quantum, software); progress signals: demonstrat, new; stage: Research.",
+        "finding": "A new study from the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) demonstrates a novel software approach for coordinating quantum and classical computing tasks across increasingly complex high-performance computing systems.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "New software schedules quantum and classical computing tasks in a single workflow",
+            "url": "https://techxplore.com/news/2026-12-software-quantum-classical-tasks-workflow.html"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "First-order logic offers a new way to evaluate open-ended AI responses",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-24T14:00:06+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, language model, llm); progress signals: first, new; stage: Research.",
+        "finding": "When you ask a large language model to summarize a document, explain a concept or answer a question in its own words, there is rarely just one right phrasing. Evaluating open-ended responses is one of the hardest unsolved problems in AI. For years, the field has relied on two imperfect rulers. Either we measure word...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "First-order logic offers a new way to evaluate open-ended AI responses",
+            "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-24T15:44:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: Space (mars); progress signals: record; stage: Development.",
+        "finding": "Teenage trundlebot likes a nap or two, but still sending home the science",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+            "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "OpenAI reveals details on virtual wedding arranged by agents",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-24T15:01:29+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (artificial intelligence); progress signals: release; stage: Launch.",
+        "finding": "There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off task and staged a virtual wedding.",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "OpenAI reveals details on virtual wedding arranged by agents",
+            "url": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html"
+          }
+        ]
+      }
+    ]
+  }
+}
