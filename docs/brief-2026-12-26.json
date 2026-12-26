@@ -1,22 +1,23 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-26T12:57:19.956319+00:00",
+  "generated_utc": "2026-12-26T15:17:35.380253+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 453 items from 13 of 13 sources; 76 matched a perspective and were grouped into 68 distinct issues.",
+    "Scanned 455 items from 13 of 13 sources; 79 matched a perspective and were grouped into 73 distinct issues.",
     "Top list ratings: High 6, Elevated 4 (10 threats, 0 watch items).",
-    "Perspective mix: Social 6, Technical 5, Cultural 4.",
-    "Rising topics versus recent days: infrastructure, press freedom, religio*, privacy.",
-    "Most widely reported: \"Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says\" (4 sources)."
+    "Perspective mix: Social 6, Cultural 5, Technical 4.",
+    "Rising topics versus recent days: press freedom, infrastructure, artificial intelligence, tradition, privacy.",
+    "Most widely reported: \"Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says\" (3 sources)."
   ],
   "rising_terms": [
-    "infrastructure",
     "press freedom",
-    "religio*",
+    "infrastructure",
+    "artificial intelligence",
+    "tradition",
     "privacy"
   ],
   "feed_status": {
-    "BBC World": "ok (26 items)",
+    "BBC World": "ok (28 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -72,13 +73,12 @@
       ],
       "sources": [
         "DW (Germany)",
-        "France 24",
         "NPR World",
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-26T11:31:04+00:00",
-      "rationale": "Reported by 4 sources (DW (Germany), France 24, NPR World, The Guardian World); perspectives: Social (ceasefire, strike, war); severity wording: kill, attack, war.",
-      "finding": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull...",
+      "latest_utc": "2026-12-26T14:39:23+00:00",
+      "rationale": "Reported by 3 sources (DW (Germany), NPR World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack.",
+      "finding": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a...",
       "links": [
         {
           "source": "The Guardian World",
@@ -94,11 +94,6 @@
           "source": "DW (Germany)",
           "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
           "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "France 24",
-          "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
         }
       ]
     },
@@ -170,7 +165,7 @@
         "Fox News World"
       ],
       "latest_utc": "2026-12-25T19:15:48+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (war); Technical (artificial intelligence, infrastructure); severity wording: war; rising versus recent days: infrastructure.",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (war); Technical (artificial intelligence, infrastructure); severity wording: war; rising versus recent days: artificial intelligence, infrastructure.",
       "finding": "IRGC's Brigadier General Hossein Mohebbi says Iran would turn U.S. artificial intelligence infrastructure across the Middle East \"into ashes.\"",
       "links": [
         {
@@ -206,7 +201,7 @@
     },
     {
       "rank": 7,
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Russia restarts strikes across Ukraine",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -215,26 +210,49 @@
       ],
       "sources": [
         "BBC World",
-        "The Guardian World"
+        "France 24"
       ],
-      "latest_utc": "2026-12-26T09:35:19+00:00",
-      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack, breach.",
-      "finding": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "latest_utc": "2026-12-26T14:18:37+00:00",
+      "rationale": "Reported by 2 sources (BBC World, France 24); perspectives: Social (ceasefire, strike); severity wording: kill, attack.",
+      "finding": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with...",
       "links": [
+        {
+          "source": "France 24",
+          "title": "Russia restarts strikes across Ukraine",
+          "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine"
+        },
         {
           "source": "BBC World",
           "title": "Russia resumes strikes across Ukraine after ceasefire ends",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian World",
-          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
         }
       ]
     },
     {
       "rank": 8,
+      "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-26T13:45:26+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (press freedom); severity wording: kill, attack, ban; rising versus recent days: press freedom.",
+      "finding": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Al Jazeera network banned from operating in Pakistan",
       "score": 6.5,
       "rating": "Elevated",
@@ -257,7 +275,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
       "score": 6.5,
       "rating": "Elevated",
@@ -278,37 +296,14 @@
           "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
         }
       ]
-    },
-    {
-      "rank": 10,
-      "title": "Ndjili River overflows banks, causing landslides",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-25T13:54:41+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Technical (infrastructure); severity wording: kill; rising versus recent days: infrastructure.",
-      "finding": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Ndjili River overflows banks, causing landslides",
-          "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 9 advancement stories from 12 of 12 technology sources, grouped into 9 distinct developments.",
-      "Top list ratings: Notable 4, Emerging 5; stages: Research 3, Approval 2, Launch 2, Development 2.",
-      "Field mix: AI & Computing 5, Materials & Science 2, Health & Biotech 1, Connectivity 1, Energy & Climate 1, Robotics & Mobility 1, Chips & Hardware 1, Space 1.",
+      "Found 6 advancement stories from 12 of 12 technology sources, grouped into 6 distinct developments.",
+      "Top list ratings: Notable 3, Emerging 3; stages: Research 2, Development 2, Approval 1, Launch 1.",
+      "Field mix: AI & Computing 3, Materials & Science 2, Health & Biotech 1, Connectivity 1, Chips & Hardware 1, Space 1.",
       "No topics rising sharply versus recent days."
     ],
     "rising_terms": [],
@@ -355,30 +350,6 @@
       },
       {
         "rank": 2,
-        "title": "Humanoid Robots Take a Step Back From Legs",
-        "score": 6.5,
-        "rating": "Notable",
-        "stage": "Approval",
-        "fields": [
-          "Energy & Climate",
-          "Robotics & Mobility"
-        ],
-        "sources": [
-          "IEEE Spectrum"
-        ],
-        "latest_utc": "2026-12-24T14:00:03+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: Energy & Climate (battery); Robotics & Mobility (autonomous, humanoid, robot); progress signals: first, demonstrat, achieve, announce; stage: Approval.",
-        "finding": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial...",
-        "links": [
-          {
-            "source": "IEEE Spectrum",
-            "title": "Humanoid Robots Take a Step Back From Legs",
-            "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
-          }
-        ]
-      },
-      {
-        "rank": 3,
         "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "score": 6.0,
         "rating": "Notable",
@@ -401,7 +372,7 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 3,
         "title": "Controlling oxidation is one key to the reliable production of high-performance thermoelectric materials",
         "score": 6.0,
         "rating": "Notable",
@@ -424,7 +395,7 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 4,
         "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
         "score": 5.0,
         "rating": "Emerging",
@@ -447,7 +418,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "title": "New software schedules quantum and classical computing tasks in a single workflow",
         "score": 5.0,
         "rating": "Emerging",
@@ -470,30 +441,7 @@
         ]
       },
       {
-        "rank": 7,
-        "title": "First-order logic offers a new way to evaluate open-ended AI responses",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-24T14:00:06+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (ai, language model, llm); progress signals: first, new; stage: Research.",
-        "finding": "When you ask a large language model to summarize a document, explain a concept or answer a question in its own words, there is rarely just one right phrasing. Evaluating open-ended responses is one of the hardest unsolved problems in AI. For years, the field has relied on two imperfect rulers. Either we measure word...",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "First-order logic offers a new way to evaluate open-ended AI responses",
-            "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html"
-          }
-        ]
-      },
-      {
-        "rank": 8,
+        "rank": 6,
         "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
         "score": 4.0,
         "rating": "Emerging",
@@ -512,29 +460,6 @@
             "source": "The Register",
             "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
             "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "OpenAI reveals details on virtual wedding arranged by agents",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Phys.org Technology"
-        ],
-        "latest_utc": "2026-12-24T15:01:29+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (artificial intelligence); progress signals: release; stage: Launch.",
-        "finding": "There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off task and staged a virtual wedding.",
-        "links": [
-          {
-            "source": "Phys.org Technology",
-            "title": "OpenAI reveals details on virtual wedding arranged by agents",
-            "url": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html"
           }
         ]
       }
