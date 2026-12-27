@@ -1,0 +1,407 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-27T13:09:33.343806+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 456 items from 13 of 13 sources; 83 matched a perspective and were grouped into 75 distinct issues.",
+    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Technical 3, Cultural 1.",
+    "Rising topics versus recent days: strike, election, press freedom, homeless*, heritage.",
+    "Most widely reported: \"Serbia votes for president in shadow of factory blasts\" (3 sources)."
+  ],
+  "rising_terms": [
+    "strike",
+    "election",
+    "press freedom",
+    "homeless*",
+    "heritage"
+  ],
+  "feed_status": {
+    "BBC World": "ok (33 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (123 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Serbia votes for president in shadow of factory blasts",
+      "score": 8.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "France 24",
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-27T09:46:00+00:00",
+      "rationale": "Reported by 3 sources (DW (Germany), France 24, NPR World); perspectives: Social (election, homeless, protest); severity wording: deadly, kill, protest; rising versus recent days: election, homeless*.",
+      "finding": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Serbia votes for president in shadow of factory blasts",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "title": "Serbia votes for new president in wake of deadly arms factory blast",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+        },
+        {
+          "source": "NPR World",
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "score": 8.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24",
+        "NPR World",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-26T16:58:49+00:00",
+      "rationale": "Reported by 3 sources (France 24, NPR World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill; rising versus recent days: strike.",
+      "finding": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "source": "NPR World",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "France 24"
+      ],
+      "latest_utc": "2026-12-26T10:48:00+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (outbreak); Technical (surveillance); severity wording: kill, concern.",
+      "finding": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-27T12:43:23+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Social (strike); Technical (infrastructure); severity wording: deadly, kill; rising versus recent days: strike.",
+      "finding": "Volodymyr Zelenskyy says Russia's strikes on Ukraine's energy infrastructure killed four and wounded 12, hitting regions from Zaporizhzhia to Odesa.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+          "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-27T09:45:53+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (speech); Social (election, protest); severity wording: emergency, protest; rising versus recent days: election.",
+      "finding": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-27T12:53:59+00:00",
+      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: strike.",
+      "finding": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian World",
+          "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "China warns of global economic chaos over US chip law",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-25T14:01:20+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Social (war); Technical (chip); severity wording: war.",
+      "finding": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-27T12:44:01+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, strike, war); severity wording: kill, war; rising versus recent days: strike.",
+      "finding": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-27T11:36:38+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: disruption, shortage; rising versus recent days: strike.",
+      "finding": "Strike action and train crew shortages expected to cause significant disruption, with east coast mainline particularly affected Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes. The east coast mainline...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Serbia to choose a president",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-27T11:16:30+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (election, homeless); severity wording: kill; rising versus recent days: election, homeless*.",
+      "finding": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections. Radomir Saicic, backed by the Student List movement, is the frontrunner for the largely ceremonial...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Serbia to choose a president",
+          "url": "https://www.france24.com/en/serbia-to-choose-a-president"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 3 advancement stories from 12 of 12 technology sources, grouped into 3 distinct developments.",
+      "Top list ratings: Emerging 3; stages: Research 2, Development 1.",
+      "Field mix: AI & Computing 1, Energy & Climate 1, Space 1.",
+      "No topics rising sharply versus recent days."
+    ],
+    "rising_terms": [],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "TechCrunch"
+        ],
+        "latest_utc": "2026-12-26T18:25:12+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai, chatbot); progress signals: first, new; stage: Research.",
+        "finding": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "links": [
+          {
+            "source": "TechCrunch",
+            "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+            "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "How China’s EVs became an existential threat to the US",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-27T12:00:00+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: Energy & Climate (ev); progress signals: prototype; stage: Development.",
+        "finding": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "How China’s EVs became an existential threat to the US",
+            "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "James Webb spots a monster black hole from the dawn of time",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-26T10:08:27+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (telescope); progress signals: discover; stage: Research.",
+        "finding": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at...",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "James Webb spots a monster black hole from the dawn of time",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm"
+          }
+        ]
+      }
+    ]
+  }
+}
