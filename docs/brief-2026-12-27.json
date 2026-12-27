@@ -1,23 +1,26 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-27T13:09:33.343806+00:00",
+  "generated_utc": "2026-12-27T15:40:10.481895+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 456 items from 13 of 13 sources; 83 matched a perspective and were grouped into 75 distinct issues.",
+    "Scanned 449 items from 13 of 13 sources; 86 matched a perspective and were grouped into 79 distinct issues.",
     "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
-    "Perspective mix: Social 10, Technical 3, Cultural 1.",
-    "Rising topics versus recent days: strike, election, press freedom, homeless*, heritage.",
+    "Perspective mix: Social 10, Cultural 3, Technical 1.",
+    "Rising topics versus recent days: strike, election, protest, crime, heritage, software, press freedom, homeless*.",
     "Most widely reported: \"Serbia votes for president in shadow of factory blasts\" (3 sources)."
   ],
   "rising_terms": [
     "strike",
     "election",
+    "protest",
+    "crime",
+    "heritage",
+    "software",
     "press freedom",
-    "homeless*",
-    "heritage"
+    "homeless*"
   ],
   "feed_status": {
-    "BBC World": "ok (33 items)",
+    "BBC World": "ok (26 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
@@ -47,7 +50,7 @@
         "NPR World"
       ],
       "latest_utc": "2026-12-27T09:46:00+00:00",
-      "rationale": "Reported by 3 sources (DW (Germany), France 24, NPR World); perspectives: Social (election, homeless, protest); severity wording: deadly, kill, protest; rising versus recent days: election, homeless*.",
+      "rationale": "Reported by 3 sources (DW (Germany), France 24, NPR World); perspectives: Social (election, homeless, protest); severity wording: deadly, kill, protest; rising versus recent days: election, homeless*, protest.",
       "finding": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
       "links": [
         {
@@ -104,31 +107,25 @@
     },
     {
       "rank": 3,
-      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "title": "Voting underway in Serbia",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Social",
-        "Technical"
+        "Cultural",
+        "Social"
       ],
       "sources": [
-        "DW (Germany)",
         "France 24"
       ],
-      "latest_utc": "2026-12-26T10:48:00+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (outbreak); Technical (surveillance); severity wording: kill, concern.",
-      "finding": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+      "latest_utc": "2026-12-27T13:16:36+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (boycott); Social (election); severity wording: kill; rising versus recent days: election.",
+      "finding": "Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemistry professor Radomir Saičić, is the frontrunner in a three-way race, which former leader Aleksandar Vučić’s party is boycotting. The vote...",
       "links": [
         {
-          "source": "DW (Germany)",
-          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf"
-        },
-        {
           "source": "France 24",
-          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+          "title": "Voting underway in Serbia",
+          "url": "https://www.france24.com/en/voting-underway-in-serbia"
         }
       ]
     },
@@ -170,7 +167,7 @@
         "The Guardian World"
       ],
       "latest_utc": "2026-12-27T09:45:53+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (speech); Social (election, protest); severity wording: emergency, protest; rising versus recent days: election.",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (speech); Social (election, protest); severity wording: emergency, protest; rising versus recent days: election, protest.",
       "finding": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent...",
       "links": [
         {
@@ -182,7 +179,7 @@
     },
     {
       "rank": 6,
-      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Hezbollah commander killed near Beirut",
       "score": 7.5,
       "rating": "High",
       "type": "Threat",
@@ -190,17 +187,17 @@
         "Social"
       ],
       "sources": [
-        "BBC World",
+        "France 24",
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-27T12:53:59+00:00",
-      "rationale": "Reported by 2 sources (BBC World, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: strike.",
-      "finding": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "latest_utc": "2026-12-27T13:36:18+00:00",
+      "rationale": "Reported by 2 sources (France 24, The Guardian World); perspectives: Social (ceasefire, strike); severity wording: kill, attack, threat; rising versus recent days: strike.",
+      "finding": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior...",
       "links": [
         {
-          "source": "BBC World",
-          "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          "source": "France 24",
+          "title": "Hezbollah commander killed near Beirut",
+          "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
         },
         {
           "source": "The Guardian World",
@@ -211,59 +208,30 @@
     },
     {
       "rank": 7,
-      "title": "China warns of global economic chaos over US chip law",
+      "title": "Germany news: Police probe homophobic attack at Berlin bar",
       "score": 7.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
-        "Social",
-        "Technical"
+        "Cultural",
+        "Social"
       ],
       "sources": [
-        "BBC Technology",
-        "BBC World"
+        "DW (Germany)"
       ],
-      "latest_utc": "2026-12-25T14:01:20+00:00",
-      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Social (war); Technical (chip); severity wording: war.",
-      "finding": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "latest_utc": "2026-12-27T13:53:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (hate); Social (crime); severity wording: attack; rising versus recent days: crime, hate.",
+      "finding": "After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives. DW has more.",
       "links": [
         {
-          "source": "BBC World",
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          "source": "DW (Germany)",
+          "title": "Germany news: Police probe homophobic attack at Berlin bar",
+          "url": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-27T12:44:01+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, strike, war); severity wording: kill, war; rising versus recent days: strike.",
-      "finding": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
-        }
-      ]
-    },
-    {
-      "rank": 9,
       "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
       "score": 6.5,
       "rating": "Elevated",
@@ -274,7 +242,7 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-27T11:36:38+00:00",
+      "latest_utc": "2026-12-27T15:28:41+00:00",
       "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: disruption, shortage; rising versus recent days: strike.",
       "finding": "Strike action and train crew shortages expected to cause significant disruption, with east coast mainline particularly affected Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes. The east coast mainline...",
       "links": [
@@ -286,8 +254,31 @@
       ]
     },
     {
+      "rank": 9,
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera"
+      ],
+      "latest_utc": "2026-12-27T15:00:43+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (protest); severity wording: kill, protest; rising versus recent days: protest.",
+      "finding": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+        }
+      ]
+    },
+    {
       "rank": 10,
-      "title": "Serbia to choose a president",
+      "title": "Ex PM Hasina to return to Bangladesh",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -297,14 +288,14 @@
       "sources": [
         "France 24"
       ],
-      "latest_utc": "2026-12-27T11:16:30+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (election, homeless); severity wording: kill; rising versus recent days: election, homeless*.",
-      "finding": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections. Radomir Saicic, backed by the Student List movement, is the frontrunner for the largely ceremonial...",
+      "latest_utc": "2026-12-27T13:17:31+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (crime); severity wording: deadly, warning; rising versus recent days: crime.",
+      "finding": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in...",
       "links": [
         {
           "source": "France 24",
-          "title": "Serbia to choose a president",
-          "url": "https://www.france24.com/en/serbia-to-choose-a-president"
+          "title": "Ex PM Hasina to return to Bangladesh",
+          "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
         }
       ]
     }
