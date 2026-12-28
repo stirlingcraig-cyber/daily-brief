@@ -1,16 +1,17 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-28T16:30:26.100646+00:00",
+  "generated_utc": "2026-12-28T19:27:00.062876+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 421 items from 12 of 13 sources; 81 matched a perspective and were grouped into 77 distinct issues.",
-    "Top list ratings: High 3, Elevated 7 (10 threats, 0 watch items).",
-    "Perspective mix: Social 10, Technical 2, Cultural 1.",
-    "Rising topics versus recent days: strike, conflict."
+    "Scanned 445 items from 13 of 13 sources; 106 matched a perspective and were grouped into 103 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Technical 3, Cultural 2.",
+    "Rising topics versus recent days: strike, conflict, blackout."
   ],
   "rising_terms": [
     "strike",
-    "conflict"
+    "conflict",
+    "blackout"
   ],
   "feed_status": {
     "BBC World": "ok (23 items)",
@@ -21,7 +22,7 @@
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
     "DW (Germany)": "ok (122 items)",
-    "France 24": "FAILED - HTTP 403",
+    "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
     "The Register": "ok (50 items)",
@@ -30,6 +31,30 @@
   "issues": [
     {
       "rank": 1,
+      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-28T17:07:01+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike); Technical (blackout); severity wording: kill; rising versus recent days: blackout, strike.",
+      "finding": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+          "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "First Thing: Trump says US has attacked Cuba",
       "score": 8.0,
       "rating": "High",
@@ -53,7 +78,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
       "score": 8.0,
       "rating": "High",
@@ -77,7 +102,31 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "Seen and heard in Havana after US strikes on Cuba",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-28T13:47:40+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Cultural (journalis); Social (strike); severity wording: attack; rising versus recent days: strike.",
+      "finding": "A US attack on military facilities in Havana's port sparked panic in the Cuban capital's historic Old Havana district on Monday, AFP journalists on the ground reported, although many residents were still unaware of the strikes as the city awoke.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Seen and heard in Havana after US strikes on Cuba",
+          "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
       "score": 7.0,
       "rating": "High",
@@ -101,8 +150,31 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Indian students detained during protest against US strike on Cuba",
+      "rank": 6,
+      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-28T18:37:22+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: attack, breach, concern; rising versus recent days: strike.",
+      "finding": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -112,135 +184,20 @@
       "sources": [
         "Al Jazeera"
       ],
-      "latest_utc": "2026-12-28T15:04:43+00:00",
-      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (protest, strike); severity wording: attack, protest; rising versus recent days: strike.",
-      "finding": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
+      "latest_utc": "2026-12-28T18:15:48+00:00",
+      "rationale": "Reported by 1 source (Al Jazeera); perspectives: Social (strike); severity wording: kill; rising versus recent days: strike.",
+      "finding": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
       "links": [
         {
           "source": "Al Jazeera",
-          "title": "Indian students detained during protest against US strike on Cuba",
-          "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-28T13:51:09+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: attack, escalat; rising versus recent days: strike.",
-      "finding": "Miguel Díaz-Canel says Havana will ‘do everything in its power’ to prevent escalation as he seeks to defuse tensions US attacks Cuba – live updates Why has the US attacked Cuba? Cuba’s president has accused the US of launching a “treacherous” and unjustified attack on his country, but said the island would “do...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-28T12:18:18+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, strike); severity wording: attack, protest; rising versus recent days: strike.",
-      "finding": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "NPR World"
-      ],
-      "latest_utc": "2026-12-28T09:49:18+00:00",
-      "rationale": "Reported by 1 source (NPR World); perspectives: Social (conflict, war); severity wording: attack, war; rising versus recent days: conflict.",
-      "finding": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
-      "links": [
-        {
-          "source": "NPR World",
-          "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "BBC World"
-      ],
-      "latest_utc": "2026-12-28T09:35:35+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Social (strike); severity wording: attack, threat; rising versus recent days: strike.",
-      "finding": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "BBC World"
-      ],
-      "latest_utc": "2026-12-27T17:51:10+00:00",
-      "rationale": "Reported by 1 source (BBC World); perspectives: Social (strike); severity wording: kill, attack; rising versus recent days: strike.",
-      "finding": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -250,14 +207,60 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-27T12:44:01+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, strike, war); severity wording: kill, war; rising versus recent days: strike.",
-      "finding": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s...",
+      "latest_utc": "2026-12-28T16:58:45+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: attack, escalat; rising versus recent days: strike.",
+      "finding": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+          "title": "Why has the US attacked Cuba, and what might happen next?",
+          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-28T16:52:09+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: attack, threat; rising versus recent days: strike.",
+      "finding": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-28T16:45:10+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike); severity wording: threat, escalat; rising versus recent days: strike.",
+      "finding": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
         }
       ]
     }
@@ -265,13 +268,15 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 11 advancement stories from 12 of 12 technology sources, grouped into 11 distinct developments.",
-      "Top list ratings: Major 2, Notable 1, Emerging 7; stages: Development 4, Launch 3, Research 2, Approval 1.",
-      "Field mix: AI & Computing 5, Space 4, Chips & Hardware 3, Energy & Climate 2, Robotics & Mobility 2, Connectivity 2, Health & Biotech 1, Materials & Science 1.",
-      "Rising topics versus recent days: chip, algorithm, software."
+      "Found 13 advancement stories from 12 of 12 technology sources, grouped into 13 distinct developments.",
+      "Top list ratings: Major 2, Notable 3, Emerging 5; stages: Launch 4, Development 3, Research 2, Approval 1.",
+      "Field mix: AI & Computing 5, Chips & Hardware 4, Materials & Science 4, Energy & Climate 3, Robotics & Mobility 3, Connectivity 3, Space 3, Health & Biotech 1.",
+      "Rising topics versus recent days: chip, material, manufactur*, algorithm, software."
     ],
     "rising_terms": [
       "chip",
+      "material",
+      "manufactur*",
       "algorithm",
       "software"
     ],
@@ -334,7 +339,7 @@
           "IEEE Spectrum"
         ],
         "latest_utc": "2026-12-27T15:00:02+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (algorithm, software); Connectivity (fiber); Robotics & Mobility (aircraft, manufactur); Space (nasa); progress signals: record, first, demonstrat, achieve; stage: Approval; rising versus recent days: algorithm, software.",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (algorithm, software); Connectivity (fiber); Robotics & Mobility (aircraft, manufactur); Space (nasa); progress signals: record, first, demonstrat, achieve; stage: Approval; rising versus recent days: algorithm, manufactur*, software.",
         "finding": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a...",
         "links": [
           {
@@ -346,6 +351,34 @@
       },
       {
         "rank": 3,
+        "title": "Current gallium arsenide safety limits fail to protect semiconductor workers",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Connectivity",
+          "Energy & Climate",
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-28T19:00:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (artificial intelligence); Chips & Hardware (chip, semiconductor); Connectivity (5g, network); Energy & Climate (solar); Materials & Science (material); Robotics & Mobility (manufactur); progress signals: outperform; stage: Launch; rising versus recent days: chip, manufactur*, material.",
+        "finding": "Gallium arsenide (GaAs) is a vital material powering modern electronics, 5G networks, solar cells and artificial intelligence technologies. Because it outperforms silicon in several key ways, global demand is growing rapidly. However, during chip manufacturing processes such as slicing, grinding and polishing, workers...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Current gallium arsenide safety limits fail to protect semiconductor workers",
+            "url": "https://techxplore.com/news/2026-12-current-gallium-arsenide-safety-limits.html"
+          }
+        ]
+      },
+      {
+        "rank": 4,
         "title": "What’s next in space for 2027",
         "score": 6.0,
         "rating": "Notable",
@@ -368,7 +401,30 @@
         ]
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-27T11:04:16+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: release, new; stage: Launch; rising versus recent days: material.",
+        "finding": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
         "score": 5.5,
         "rating": "Emerging",
@@ -392,7 +448,54 @@
         ]
       },
       {
-        "rank": 5,
+        "rank": 7,
+        "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-28T01:38:02+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Materials & Science (material); progress signals: discover; stage: Research; rising versus recent days: material.",
+        "finding": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Color-coded hologram brings two-factor authentication to anti-counterfeiting",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "Materials & Science"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-28T17:40:02+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Materials & Science (material); progress signals: develop, advance; stage: Research; rising versus recent days: material.",
+        "finding": "A research team led by Professor Junsuk Rho of the Department of Mechanical Engineering, the Department of Chemical Engineering, the Department of Electrical Engineering, and the Graduate School of Convergence at POSTECH has developed a \"dual-credential\" optical security element. A single device holds both a public...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Color-coded hologram brings two-factor authentication to anti-counterfeiting",
+            "url": "https://techxplore.com/news/2026-12-coded-hologram-factor-authentication-anti.html"
+          }
+        ]
+      },
+      {
+        "rank": 9,
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "score": 5.0,
         "rating": "Emerging",
@@ -415,53 +518,7 @@
         ]
       },
       {
-        "rank": 6,
-        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "Materials & Science"
-        ],
-        "sources": [
-          "ScienceDaily Technology"
-        ],
-        "latest_utc": "2026-12-27T11:04:16+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (material); progress signals: release, new; stage: Launch.",
-        "finding": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
-        "links": [
-          {
-            "source": "ScienceDaily Technology",
-            "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "TechCrunch"
-        ],
-        "latest_utc": "2026-12-26T18:25:12+00:00",
-        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai, chatbot); progress signals: first, new; stage: Research.",
-        "finding": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-        "links": [
-          {
-            "source": "TechCrunch",
-            "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-            "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-          }
-        ]
-      },
-      {
-        "rank": 8,
+        "rank": 10,
         "title": "Webb Telescope Brings Hidden Stars to Light",
         "score": 4.5,
         "rating": "Emerging",
@@ -481,52 +538,6 @@
             "source": "NASA News",
             "title": "Webb Telescope Brings Hidden Stars to Light",
             "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "The AI race to where?",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "The Verge"
-        ],
-        "latest_utc": "2026-12-28T12:00:00+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); progress signals: achieve; stage: Development.",
-        "finding": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the...",
-        "links": [
-          {
-            "source": "The Verge",
-            "title": "The AI race to where?",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Research",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-28T05:05:00+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (moon); progress signals: discover; stage: Research.",
-        "finding": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-            "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
           }
         ]
       }
