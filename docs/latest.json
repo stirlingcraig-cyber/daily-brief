@@ -1,29 +1,28 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-29T14:57:31.634487+00:00",
+  "generated_utc": "2026-12-29T16:48:06.974501+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 446 items from 13 of 13 sources; 92 matched a perspective and were grouped into 89 distinct issues.",
-    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
-    "Perspective mix: Social 10, Cultural 4, Technical 4.",
-    "Rising topics versus recent days: strike, humanitarian, propaganda, social media, blackout."
+    "Scanned 448 items from 13 of 13 sources; 90 matched a perspective and were grouped into 88 distinct issues.",
+    "Top list ratings: High 4, Elevated 6 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Cultural 3, Technical 2.",
+    "Rising topics versus recent days: strike, propaganda, social media, blackout."
   ],
   "rising_terms": [
     "strike",
-    "humanitarian",
     "propaganda",
     "social media",
     "blackout"
   ],
   "feed_status": {
-    "BBC World": "ok (26 items)",
+    "BBC World": "ok (27 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (120 items)",
+    "DW (Germany)": "ok (121 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -33,54 +32,6 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-29T12:12:57+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (strike); severity wording: attack, escalat; rising versus recent days: social media, strike.",
-      "finding": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US president’s actions. A day after the American...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Andy Burnham says UK cannot support US strikes against Cuba",
-          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "France 24"
-      ],
-      "latest_utc": "2026-12-29T07:16:16+00:00",
-      "rationale": "Reported by 1 source (France 24); perspectives: Social (humanitarian, strike); Technical (ai); severity wording: attack, crisis; rising versus recent days: humanitarian, strike.",
-      "finding": "Mexican leftist President Claudia Sheinbaum on Monday slammed US strikes against Cuba, demanding an end to further attacks. Mexico is an ally of Cuba, sending it humanitarian aid and until 2025 supplying oil to help ease the island's energy crisis. There has been a mixed reaction among Latin American leaders to US...",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
-          "url": "https://www.france24.com/en/latin-america-divided-over-us-strikes-on-cuba"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
       "score": 7.0,
       "rating": "High",
@@ -104,7 +55,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
       "score": 7.0,
       "rating": "High",
@@ -129,7 +80,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "Fact check: Old videos falsely linked to US attack on Cuba",
       "score": 7.0,
       "rating": "High",
@@ -153,7 +104,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "Ukraine on track to connect most renewable energy in almost five years",
       "score": 7.0,
       "rating": "High",
@@ -177,32 +128,8 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "UN News"
-      ],
-      "latest_utc": "2026-12-28T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (humanitarian); Technical (ai); severity wording: crisis; rising versus recent days: humanitarian.",
-      "finding": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-      "links": [
-        {
-          "source": "UN News",
-          "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+      "rank": 5,
+      "title": "UN chief condemns US strikes on Cuba and warns of ‘real’ risk of escalation – live",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -212,19 +139,42 @@
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2026-12-29T14:51:27+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, strike); severity wording: attack, protest; rising versus recent days: strike.",
-      "finding": "UK and China among nations to criticise US use of military force against Cuba Explainer: what next for Cuba’s government? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military...",
+      "latest_utc": "2026-12-29T16:30:12+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, strike); severity wording: attack, escalat, protest; rising versus recent days: strike.",
+      "finding": "UN secretary general Antonio Guterres says Trump’s use of military force against Cuba is ‘a violation of international law’ Explainer: what next for Cuba’s government? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+          "title": "UN chief condemns US strikes on Cuba and warns of ‘real’ risk of escalation – live",
           "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
         }
       ]
     },
     {
-      "rank": 9,
+      "rank": 6,
+      "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-29T14:57:07+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike); severity wording: attack, breach, escalat; rising versus recent days: strike.",
+      "finding": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of international law. The prime...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Russian strikes kill three in battered southern Ukrainian city",
       "score": 6.5,
       "rating": "Elevated",
@@ -247,7 +197,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 8,
       "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
       "score": 6.5,
       "rating": "Elevated",
@@ -268,21 +218,66 @@
           "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
         }
       ]
+    },
+    {
+      "rank": 9,
+      "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-29T12:18:02+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike); severity wording: threat, escalat; rising versus recent days: strike.",
+      "finding": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action against Cuba since the 1961 Bay of Pigs invasion, followed months of threats from Washington. For more on this historic escalation, FRANCE...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+          "url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-29T12:08:45+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike, war); severity wording: war, threat; rising versus recent days: strike.",
+      "finding": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+          "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
+        }
+      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 13 advancement stories from 12 of 12 technology sources, grouped into 13 distinct developments.",
-      "Top list ratings: Major 2, Notable 3, Emerging 5; stages: Development 4, Launch 3, Research 2, Approval 1.",
-      "Field mix: AI & Computing 5, Chips & Hardware 5, Space 4, Energy & Climate 3, Robotics & Mobility 3, Connectivity 3, Materials & Science 2, Health & Biotech 1.",
-      "Rising topics versus recent days: chip, sensor, manufactur*, algorithm."
+      "Found 14 advancement stories from 12 of 12 technology sources, grouped into 14 distinct developments.",
+      "Top list ratings: Major 1, Notable 4, Emerging 5; stages: Launch 4, Research 3, Development 3.",
+      "Field mix: AI & Computing 4, Chips & Hardware 4, Space 4, Energy & Climate 3, Robotics & Mobility 2, Connectivity 2, Materials & Science 2, Health & Biotech 1.",
+      "Rising topics versus recent days: chip, quantum, sensor."
     ],
     "rising_terms": [
       "chip",
-      "sensor",
-      "manufactur*",
-      "algorithm"
+      "quantum",
+      "sensor"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -317,7 +312,7 @@
           "IEEE Spectrum"
         ],
         "latest_utc": "2026-12-28T15:00:03+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, algorithm, data center); Chips & Hardware (chip, gpu, sensor); Connectivity (network); Energy & Climate (battery); Health & Biotech (brain-computer); Robotics & Mobility (robot); progress signals: first, release, announce, develop; stage: Launch; rising versus recent days: algorithm, chip, sensor.",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, algorithm, data center); Chips & Hardware (chip, gpu, sensor); Connectivity (network); Energy & Climate (battery); Health & Biotech (brain-computer); Robotics & Mobility (robot); progress signals: first, release, announce, develop; stage: Launch; rising versus recent days: chip, sensor.",
         "finding": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most...",
         "links": [
           {
@@ -329,27 +324,24 @@
       },
       {
         "rank": 2,
-        "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-        "score": 8.0,
-        "rating": "Major",
-        "stage": "Approval",
+        "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+        "score": 7.0,
+        "rating": "Notable",
+        "stage": "Research",
         "fields": [
-          "AI & Computing",
-          "Connectivity",
-          "Robotics & Mobility",
-          "Space"
+          "AI & Computing"
         ],
         "sources": [
-          "IEEE Spectrum"
+          "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-27T15:00:02+00:00",
-        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (algorithm, software); Connectivity (fiber); Robotics & Mobility (aircraft, manufactur); Space (nasa); progress signals: record, first, demonstrat, achieve; stage: Approval; rising versus recent days: algorithm, manufactur*.",
-        "finding": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a...",
+        "latest_utc": "2026-12-29T06:13:07+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); progress signals: breakthrough, demonstrat, successful; stage: Research; rising versus recent days: quantum.",
+        "finding": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum internet.",
         "links": [
           {
-            "source": "IEEE Spectrum",
-            "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-            "url": "https://spectrum.ieee.org/jetzero-blended-wing-body"
+            "source": "ScienceDaily Technology",
+            "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm"
           }
         ]
       },
@@ -394,7 +386,7 @@
           "Phys.org Technology"
         ],
         "latest_utc": "2026-12-28T19:00:01+00:00",
-        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (artificial intelligence); Chips & Hardware (chip, semiconductor); Connectivity (5g, network); Energy & Climate (solar); Materials & Science (material); Robotics & Mobility (manufactur); progress signals: outperform; stage: Launch; rising versus recent days: chip, manufactur*.",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (artificial intelligence); Chips & Hardware (chip, semiconductor); Connectivity (5g, network); Energy & Climate (solar); Materials & Science (material); Robotics & Mobility (manufactur); progress signals: outperform; stage: Launch; rising versus recent days: chip.",
         "finding": "Gallium arsenide (GaAs) is a vital material powering modern electronics, 5G networks, solar cells and artificial intelligence technologies. Because it outperforms silicon in several key ways, global demand is growing rapidly. However, during chip manufacturing processes such as slicing, grinding and polishing, workers...",
         "links": [
           {
@@ -429,25 +421,25 @@
       },
       {
         "rank": 6,
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
         "score": 5.5,
         "rating": "Emerging",
-        "stage": "Development",
+        "stage": "Research",
         "fields": [
           "AI & Computing",
-          "Chips & Hardware"
+          "Materials & Science"
         ],
         "sources": [
-          "The Verge"
+          "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-28T15:13:10+00:00",
-        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); Chips & Hardware (chip); progress signals: new, advance; stage: Development; rising versus recent days: chip.",
-        "finding": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with...",
+        "latest_utc": "2026-12-28T01:38:02+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Materials & Science (material); progress signals: discover; stage: Research; rising versus recent days: quantum.",
+        "finding": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
         "links": [
           {
-            "source": "The Verge",
-            "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+            "source": "ScienceDaily Technology",
+            "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm"
           }
         ]
       },
@@ -523,25 +515,24 @@
       },
       {
         "rank": 10,
-        "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-        "score": 4.5,
+        "title": "Dramatic, Colorful Scene in Orion A",
+        "score": 4.0,
         "rating": "Emerging",
-        "stage": "Research",
+        "stage": "Launch",
         "fields": [
-          "AI & Computing",
-          "Materials & Science"
+          "Space"
         ],
         "sources": [
-          "ScienceDaily Technology"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-28T01:38:02+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Materials & Science (material); progress signals: discover; stage: Research.",
-        "finding": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+        "latest_utc": "2026-12-29T15:23:02+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (esa); progress signals: release; stage: Launch.",
+        "finding": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and...",
         "links": [
           {
-            "source": "ScienceDaily Technology",
-            "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm"
+            "source": "NASA News",
+            "title": "Dramatic, Colorful Scene in Orion A",
+            "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
           }
         ]
       }
