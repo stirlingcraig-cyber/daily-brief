@@ -1,0 +1,550 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-29T14:57:31.634487+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 446 items from 13 of 13 sources; 92 matched a perspective and were grouped into 89 distinct issues.",
+    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Cultural 4, Technical 4.",
+    "Rising topics versus recent days: strike, humanitarian, propaganda, social media, blackout."
+  ],
+  "rising_terms": [
+    "strike",
+    "humanitarian",
+    "propaganda",
+    "social media",
+    "blackout"
+  ],
+  "feed_status": {
+    "BBC World": "ok (26 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (120 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "ok (50 items)",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-29T12:12:57+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (strike); severity wording: attack, escalat; rising versus recent days: social media, strike.",
+      "finding": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US president’s actions. A day after the American...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-29T07:16:16+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (humanitarian, strike); Technical (ai); severity wording: attack, crisis; rising versus recent days: humanitarian, strike.",
+      "finding": "Mexican leftist President Claudia Sheinbaum on Monday slammed US strikes against Cuba, demanding an end to further attacks. Mexico is an ally of Cuba, sending it humanitarian aid and until 2025 supplying oil to help ease the island's energy crisis. There has been a mixed reaction among Latin American leaders to US...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
+          "url": "https://www.france24.com/en/latin-america-divided-over-us-strikes-on-cuba"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-29T13:28:39+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (culture); Social (strike); severity wording: attack; rising versus recent days: strike.",
+      "finding": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump administration against Cuba, the response...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-29T13:00:54+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, misinformation, social media); Social (strike); Technical (ai); severity wording: attack; rising versus recent days: social media, strike.",
+      "finding": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)"
+      ],
+      "latest_utc": "2026-12-29T11:51:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (media, social media); Social (strike); severity wording: attack; rising versus recent days: social media, strike.",
+      "finding": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+      "links": [
+        {
+          "source": "DW (Germany)",
+          "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+          "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-29T06:00:42+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (strike, war); Technical (infrastructure); severity wording: war; rising versus recent days: strike.",
+      "finding": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures. The war-torn country is expected to add...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Ukraine on track to connect most renewable energy in almost five years",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-28T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (humanitarian); Technical (ai); severity wording: crisis; rising versus recent days: humanitarian.",
+      "finding": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-29T14:51:27+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, strike); severity wording: attack, protest; rising versus recent days: strike.",
+      "finding": "UK and China among nations to criticise US use of military force against Cuba Explainer: what next for Cuba’s government? Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Russian strikes kill three in battered southern Ukrainian city",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-29T14:47:37+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike); severity wording: kill; rising versus recent days: strike.",
+      "finding": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and Kyiv have agreed to within the next fortnight. The second...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Russian strikes kill three in battered southern Ukrainian city",
+          "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2026-12-29T14:43:12+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (ceasefire, strike); severity wording: kill, attack; rising versus recent days: strike.",
+      "finding": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+          "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 13 advancement stories from 12 of 12 technology sources, grouped into 13 distinct developments.",
+      "Top list ratings: Major 2, Notable 3, Emerging 5; stages: Development 4, Launch 3, Research 2, Approval 1.",
+      "Field mix: AI & Computing 5, Chips & Hardware 5, Space 4, Energy & Climate 3, Robotics & Mobility 3, Connectivity 3, Materials & Science 2, Health & Biotech 1.",
+      "Rising topics versus recent days: chip, sensor, manufactur*, algorithm."
+    ],
+    "rising_terms": [
+      "chip",
+      "sensor",
+      "manufactur*",
+      "algorithm"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "ok (50 items)"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Connectivity",
+          "Energy & Climate",
+          "Health & Biotech",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-28T15:00:03+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, algorithm, data center); Chips & Hardware (chip, gpu, sensor); Connectivity (network); Energy & Climate (battery); Health & Biotech (brain-computer); Robotics & Mobility (robot); progress signals: first, release, announce, develop; stage: Launch; rising versus recent days: algorithm, chip, sensor.",
+        "finding": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+            "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Approval",
+        "fields": [
+          "AI & Computing",
+          "Connectivity",
+          "Robotics & Mobility",
+          "Space"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-27T15:00:02+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (algorithm, software); Connectivity (fiber); Robotics & Mobility (aircraft, manufactur); Space (nasa); progress signals: record, first, demonstrat, achieve; stage: Approval; rising versus recent days: algorithm, manufactur*.",
+        "finding": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+            "url": "https://spectrum.ieee.org/jetzero-blended-wing-body"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Flexible sensor reveals veins and pulse waves using only natural light",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-29T14:20:10+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: Chips & Hardware (sensor); progress signals: demonstrat, develop; stage: Research; rising versus recent days: sensor.",
+        "finding": "Imagine visualizing blood vessels beneath the skin without bulky optical equipment or a dedicated light source. This possibility has been demonstrated by a research team led by Professor Takao Someya (The University of Tokyo and RIKEN) and Associate Professor Tomoyuki Yokota (The University of Tokyo). They developed a...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Flexible sensor reveals veins and pulse waves using only natural light",
+            "url": "https://techxplore.com/news/2026-12-flexible-sensor-reveals-veins-pulse.html"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Current gallium arsenide safety limits fail to protect semiconductor workers",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Connectivity",
+          "Energy & Climate",
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "Phys.org Technology"
+        ],
+        "latest_utc": "2026-12-28T19:00:01+00:00",
+        "rationale": "Reported by 1 source (Phys.org Technology); fields: AI & Computing (artificial intelligence); Chips & Hardware (chip, semiconductor); Connectivity (5g, network); Energy & Climate (solar); Materials & Science (material); Robotics & Mobility (manufactur); progress signals: outperform; stage: Launch; rising versus recent days: chip, manufactur*.",
+        "finding": "Gallium arsenide (GaAs) is a vital material powering modern electronics, 5G networks, solar cells and artificial intelligence technologies. Because it outperforms silicon in several key ways, global demand is growing rapidly. However, during chip manufacturing processes such as slicing, grinding and polishing, workers...",
+        "links": [
+          {
+            "source": "Phys.org Technology",
+            "title": "Current gallium arsenide safety limits fail to protect semiconductor workers",
+            "url": "https://techxplore.com/news/2026-12-current-gallium-arsenide-safety-limits.html"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "What’s next in space for 2027",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "latest_utc": "2026-12-28T10:00:00+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: Space (orbit, satellite); progress signals: first, launch; stage: Launch.",
+        "finding": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+        "links": [
+          {
+            "source": "MIT Technology Review",
+            "title": "What’s next in space for 2027",
+            "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "The Verge"
+        ],
+        "latest_utc": "2026-12-28T15:13:10+00:00",
+        "rationale": "Reported by 1 source (The Verge); fields: AI & Computing (ai); Chips & Hardware (chip); progress signals: new, advance; stage: Development; rising versus recent days: chip.",
+        "finding": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with...",
+        "links": [
+          {
+            "source": "The Verge",
+            "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-28T20:58:44+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (lunar, nasa); progress signals: record, advance; stage: Development.",
+        "finding": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+            "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "BBC Technology"
+        ],
+        "latest_utc": "2026-12-28T03:37:58+00:00",
+        "rationale": "Reported by 1 source (BBC Technology); fields: Chips & Hardware (chip); progress signals: first; stage: Development; rising versus recent days: chip.",
+        "finding": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "links": [
+          {
+            "source": "BBC Technology",
+            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Energy & Climate",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-28T15:13:01+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Energy & Climate (hydrogen); Space (nasa, telescope); progress signals: first; stage: Development.",
+        "finding": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Webb Telescope Brings Hidden Stars to Light",
+            "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-28T01:38:02+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Materials & Science (material); progress signals: discover; stage: Research.",
+        "finding": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm"
+          }
+        ]
+      }
+    ]
+  }
+}
