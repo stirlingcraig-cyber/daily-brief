@@ -1,0 +1,559 @@
+{
+  "version": "2.1.0",
+  "generated_utc": "2026-12-31T14:28:03.122521+00:00",
+  "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
+  "summary": [
+    "Scanned 401 items from 12 of 13 sources; 86 matched a perspective and were grouped into 81 distinct issues.",
+    "Top list ratings: High 5, Elevated 5 (9 threats, 1 watch items).",
+    "Perspective mix: Technical 7, Social 7, Cultural 2.",
+    "Rising topics versus recent days: election, hack*, speech, migra*.",
+    "Most widely reported: \"Google says cutting-edge AI code stolen in Christmas hack\" (2 sources)."
+  ],
+  "rising_terms": [
+    "election",
+    "hack*",
+    "speech",
+    "migra*"
+  ],
+  "feed_status": {
+    "BBC World": "ok (33 items)",
+    "BBC Technology": "ok (21 items)",
+    "The Guardian World": "ok (45 items)",
+    "NPR World": "ok (10 items)",
+    "Fox News World": "ok (25 items)",
+    "WSJ World": "ok (20 items)",
+    "Al Jazeera": "ok (25 items)",
+    "DW (Germany)": "ok (118 items)",
+    "France 24": "ok (24 items)",
+    "UN News": "ok (30 items)",
+    "Ars Technica": "ok (20 items)",
+    "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22",
+    "CISA Advisories (US Gov)": "ok (30 items)"
+  },
+  "issues": [
+    {
+      "rank": 1,
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-30T10:47:35+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (ai, cyber, hack); severity wording: attack, breach; rising versus recent days: hack*.",
+      "finding": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-31T13:41:41+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Social (crime); severity wording: kill, attack, threat.",
+      "finding": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-31T13:13:28+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, conflict, war); Technical (outage); severity wording: attack, war, outage, threat.",
+      "finding": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. As Kyiv...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-31T11:56:18+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (protest, strike); Technical (ai); severity wording: attack, escalat, protest.",
+      "finding": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox? Sign up here Good morning and happy last day of 2026. The Cuban president, Miguel Díaz-Canel, has accused the US of seeking geopolitical...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-31T11:43:09+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Social (conflict, war); severity wording: attack, war.",
+      "finding": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "BBC World",
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-31T11:25:36+00:00",
+      "rationale": "Reported by 2 sources (BBC World, NPR World); perspectives: Social (ceasefire, strike); severity wording: deadly.",
+      "finding": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "BBC Technology",
+        "BBC World"
+      ],
+      "latest_utc": "2026-12-31T01:52:39+00:00",
+      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (cyber, hack); severity wording: attack; rising versus recent days: hack*.",
+      "finding": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "links": [
+        {
+          "source": "BBC World",
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Technical"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2026-12-30T21:05:45+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Technical (hack); severity wording: attack, threat; rising versus recent days: hack*.",
+      "finding": "Latvia's defense ministry says proactive threat hunting and NATO cooperation helped the Baltic state repel hundreds of Russian-linked website attacks.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
+          "url": "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Gaza farmers slowly return to damaged fields",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "UN News"
+      ],
+      "latest_utc": "2026-12-31T12:00:00+00:00",
+      "rationale": "Reported by 1 source (UN News); perspectives: Social (war); Technical (infrastructure); severity wording: war.",
+      "finding": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Gaza farmers slowly return to damaged fields",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169094"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+      "score": 6.0,
+      "rating": "Elevated",
+      "type": "Watch",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-31T06:00:43+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); Technical (surveillance); severity wording: ban, banned; rising versus recent days: election.",
+      "finding": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+          "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+        }
+      ]
+    }
+  ],
+  "advancements": {
+    "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
+    "summary": [
+      "Found 10 advancement stories from 11 of 12 technology sources, grouped into 10 distinct developments.",
+      "Top list ratings: Major 1, Notable 5, Emerging 4; stages: Development 5, Launch 3, Research 2.",
+      "Field mix: AI & Computing 4, Chips & Hardware 3, Health & Biotech 3, Materials & Science 3, Space 3, Robotics & Mobility 2, Energy & Climate 2, Connectivity 1.",
+      "Rising topics versus recent days: memory, esa."
+    ],
+    "rising_terms": [
+      "memory",
+      "esa"
+    ],
+    "feed_status": {
+      "MIT Technology Review": "ok (10 items)",
+      "IEEE Spectrum": "ok (30 items)",
+      "TechCrunch": "ok (20 items)",
+      "The Verge": "ok (10 items)",
+      "Wired": "ok (50 items)",
+      "New Scientist Technology": "ok (10 items)",
+      "ScienceDaily Technology": "ok (60 items)",
+      "Phys.org Technology": "ok (30 items)",
+      "NASA News": "ok (10 items)",
+      "BBC Technology": "ok (21 items)",
+      "Ars Technica": "ok (20 items)",
+      "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22"
+    },
+    "items": [
+      {
+        "rank": 1,
+        "title": "Teen Mentors Open the Door to STEM Research",
+        "score": 8.0,
+        "rating": "Major",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Connectivity",
+          "Health & Biotech",
+          "Materials & Science",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-29T19:00:03+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, machine learning); Chips & Hardware (memory); Connectivity (fiber); Health & Biotech (gene, genetic); Materials & Science (material); Robotics & Mobility (robot); progress signals: first, launch, discover, develop; stage: Launch; rising versus recent days: memory.",
+        "finding": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Teen Mentors Open the Door to STEM Research",
+            "url": "https://spectrum.ieee.org/teen-mentors-stem-research"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Materials & Science"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-30T15:20:12+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: AI & Computing (quantum); Chips & Hardware (memory, sensor); Materials & Science (physicist); progress signals: discover; stage: Research; rising versus recent days: memory.",
+        "finding": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Top Tech 2027",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware",
+          "Energy & Climate",
+          "Robotics & Mobility"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2026-12-30T13:51:35+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (ai, data center); Chips & Hardware (chip, memory); Energy & Climate (grid); Robotics & Mobility (humanoid, robot); progress signals: faster, cheaper; stage: Development; rising versus recent days: memory.",
+        "finding": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Top Tech 2027",
+            "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Job titles of the future: Neural implant trainer",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Health & Biotech"
+        ],
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "latest_utc": "2026-12-30T10:00:00+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: Health & Biotech (implant); progress signals: record, first; stage: Development.",
+        "finding": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned...",
+        "links": [
+          {
+            "source": "MIT Technology Review",
+            "title": "Job titles of the future: Neural implant trainer",
+            "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Here are the climate highs and lows of 2026",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "Energy & Climate"
+        ],
+        "sources": [
+          "MIT Technology Review"
+        ],
+        "latest_utc": "2026-12-30T10:00:00+00:00",
+        "rationale": "Reported by 1 source (MIT Technology Review); fields: Energy & Climate (renewable); progress signals: breakthrough, record, new, advance; stage: Development.",
+        "finding": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed...",
+        "links": [
+          {
+            "source": "MIT Technology Review",
+            "title": "Here are the climate highs and lows of 2026",
+            "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "The “impossible” LED breakthrough that could change everything",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Research",
+        "fields": [
+          "Health & Biotech"
+        ],
+        "sources": [
+          "ScienceDaily Technology"
+        ],
+        "latest_utc": "2026-12-29T23:07:29+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Health & Biotech (cancer); progress signals: breakthrough, new; stage: Research.",
+        "finding": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
+        "links": [
+          {
+            "source": "ScienceDaily Technology",
+            "title": "The “impossible” LED breakthrough that could change everything",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-30T19:21:39+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (esa, nasa, orbit); progress signals: launch; stage: Launch; rising versus recent days: esa.",
+        "finding": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+            "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Dramatic, Colorful Scene in Orion A",
+        "score": 5.0,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-29T15:23:02+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (esa); progress signals: release; stage: Launch; rising versus recent days: esa.",
+        "finding": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "Dramatic, Colorful Scene in Orion A",
+            "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "2026 NASA Engineering & Safety Center Honor Awards",
+        "score": 4.5,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "Materials & Science",
+          "Space"
+        ],
+        "sources": [
+          "NASA News"
+        ],
+        "latest_utc": "2026-12-30T20:20:27+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Materials & Science (material); Space (nasa); progress signals: advance, innovation; stage: Development.",
+        "finding": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and...",
+        "links": [
+          {
+            "source": "NASA News",
+            "title": "2026 NASA Engineering & Safety Center Honor Awards",
+            "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "score": 4.0,
+        "rating": "Emerging",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "Wired"
+        ],
+        "latest_utc": "2026-12-31T10:30:00+00:00",
+        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: record; stage: Development.",
+        "finding": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+        "links": [
+          {
+            "source": "Wired",
+            "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+            "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
+          }
+        ]
+      }
+    ]
+  }
+}
