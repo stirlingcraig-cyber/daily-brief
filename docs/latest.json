@@ -1,18 +1,18 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2026-12-31T14:28:03.122521+00:00",
+  "generated_utc": "2026-12-31T16:47:19.402369+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 401 items from 12 of 13 sources; 86 matched a perspective and were grouped into 81 distinct issues.",
-    "Top list ratings: High 5, Elevated 5 (9 threats, 1 watch items).",
-    "Perspective mix: Technical 7, Social 7, Cultural 2.",
-    "Rising topics versus recent days: election, hack*, speech, migra*.",
-    "Most widely reported: \"Google says cutting-edge AI code stolen in Christmas hack\" (2 sources)."
+    "Scanned 452 items from 13 of 13 sources; 99 matched a perspective and were grouped into 90 distinct issues.",
+    "Top list ratings: High 7, Elevated 3 (10 threats, 0 watch items).",
+    "Perspective mix: Social 8, Technical 5, Cultural 2.",
+    "Rising topics versus recent days: election, unemployment, hack*, migra*.",
+    "Most widely reported: \"Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners\" (5 sources)."
   ],
   "rising_terms": [
     "election",
+    "unemployment",
     "hack*",
-    "speech",
     "migra*"
   ],
   "feed_status": {
@@ -23,16 +23,63 @@
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (118 items)",
+    "DW (Germany)": "ok (119 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
-    "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22",
+    "The Register": "ok (50 items)",
     "CISA Advisories (US Gov)": "ok (30 items)"
   },
   "issues": [
     {
       "rank": 1,
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "score": 7.5,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW (Germany)",
+        "France 24",
+        "NPR World"
+      ],
+      "latest_utc": "2026-12-31T16:05:31+00:00",
+      "rationale": "Reported by 5 sources (Al Jazeera, BBC World, DW (Germany), France 24, NPR World); perspectives: Social (ceasefire, war); severity wording: kill, war, breach.",
+      "finding": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "links": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "title": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+          "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange"
+        },
+        {
+          "source": "NPR World",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "score": 7.5,
       "rating": "High",
@@ -61,7 +108,55 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-31T15:55:50+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, conflict, strike); Technical (outage); severity wording: kill, attack, outage, threat.",
+      "finding": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
+      "score": 7.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2026-12-31T15:02:37+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (violence); Technical (ai); severity wording: kill, dead.",
+      "finding": "Prominent former family lawyer Melanie Carew was found dead at her home in south London on Monday A prominent former family lawyer who was allegedly murdered by her son helped “countless women flee the violence of men” through her work with the Women’s Aid charity, her family have said. Joseph Carew, 43, is accused of...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family"
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
       "score": 7.0,
       "rating": "High",
@@ -85,31 +180,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-31T13:13:28+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (ceasefire, conflict, war); Technical (outage); severity wording: attack, war, outage, threat.",
-      "finding": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. As Kyiv...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 6,
       "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
       "score": 7.0,
       "rating": "High",
@@ -133,7 +204,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
       "score": 7.0,
       "rating": "High",
@@ -157,8 +228,8 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "rank": 8,
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -166,27 +237,56 @@
         "Social"
       ],
       "sources": [
-        "BBC World",
-        "NPR World"
+        "Al Jazeera",
+        "BBC World"
       ],
-      "latest_utc": "2026-12-31T11:25:36+00:00",
-      "rationale": "Reported by 2 sources (BBC World, NPR World); perspectives: Social (ceasefire, strike); severity wording: deadly.",
-      "finding": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "latest_utc": "2026-12-31T16:12:15+00:00",
+      "rationale": "Reported by 2 sources (Al Jazeera, BBC World); perspectives: Social (strike); severity wording: kill, attack.",
+      "finding": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
       "links": [
         {
-          "source": "BBC World",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
         },
         {
-          "source": "NPR World",
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+          "source": "BBC World",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
+      "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "France 24"
+      ],
+      "latest_utc": "2026-12-31T14:47:30+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (strike, war); severity wording: attack, war.",
+      "finding": "Iran's top diplomat on Thursday warned Tehran was \"loaded and locked\" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, which fired thousands of drones and missiles at America's Gulf allies in the early weeks of the war...",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+          "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "score": 6.5,
       "rating": "Elevated",
@@ -213,90 +313,19 @@
           "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
         }
       ]
-    },
-    {
-      "rank": 8,
-      "title": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
-      "score": 6.5,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Technical"
-      ],
-      "sources": [
-        "Fox News World"
-      ],
-      "latest_utc": "2026-12-30T21:05:45+00:00",
-      "rationale": "Reported by 1 source (Fox News World); perspectives: Technical (hack); severity wording: attack, threat; rising versus recent days: hack*.",
-      "finding": "Latvia's defense ministry says proactive threat hunting and NATO cooperation helped the Baltic state repel hundreds of Russian-linked website attacks.",
-      "links": [
-        {
-          "source": "Fox News World",
-          "title": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
-          "url": "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Gaza farmers slowly return to damaged fields",
-      "score": 6.0,
-      "rating": "Elevated",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "UN News"
-      ],
-      "latest_utc": "2026-12-31T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (war); Technical (infrastructure); severity wording: war.",
-      "finding": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
-      "links": [
-        {
-          "source": "UN News",
-          "title": "Gaza farmers slowly return to damaged fields",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169094"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-      "score": 6.0,
-      "rating": "Elevated",
-      "type": "Watch",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "The Guardian World"
-      ],
-      "latest_utc": "2026-12-31T06:00:43+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (election); Technical (surveillance); severity wording: ban, banned; rising versus recent days: election.",
-      "finding": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary...",
-      "links": [
-        {
-          "source": "The Guardian World",
-          "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-          "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
-        }
-      ]
     }
   ],
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 10 advancement stories from 11 of 12 technology sources, grouped into 10 distinct developments.",
-      "Top list ratings: Major 1, Notable 5, Emerging 4; stages: Development 5, Launch 3, Research 2.",
-      "Field mix: AI & Computing 4, Chips & Hardware 3, Health & Biotech 3, Materials & Science 3, Space 3, Robotics & Mobility 2, Energy & Climate 2, Connectivity 1.",
-      "Rising topics versus recent days: memory, esa."
+      "Found 14 advancement stories from 12 of 12 technology sources, grouped into 13 distinct developments.",
+      "Top list ratings: Major 1, Notable 5, Emerging 4; stages: Launch 4, Development 4, Research 2.",
+      "Field mix: AI & Computing 5, Chips & Hardware 4, Health & Biotech 3, Energy & Climate 3, Robotics & Mobility 2, Materials & Science 2, Connectivity 2, Space 2.",
+      "Rising topics versus recent days: memory, orbit*."
     ],
     "rising_terms": [
       "memory",
-      "esa"
+      "orbit*"
     ],
     "feed_status": {
       "MIT Technology Review": "ok (10 items)",
@@ -310,7 +339,7 @@
       "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
-      "The Register": "FAILED - invalid XML: not well-formed (invalid token): line 7, column 22"
+      "The Register": "ok (50 items)"
     },
     "items": [
       {
@@ -463,30 +492,79 @@
       },
       {
         "rank": 7,
-        "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-        "score": 5.0,
+        "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+        "score": 5.5,
         "rating": "Emerging",
-        "stage": "Launch",
+        "stage": "Development",
         "fields": [
-          "Space"
+          "AI & Computing",
+          "Energy & Climate"
         ],
         "sources": [
-          "NASA News"
+          "TechCrunch"
         ],
-        "latest_utc": "2026-12-30T19:21:39+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (esa, nasa, orbit); progress signals: launch; stage: Launch; rising versus recent days: esa.",
-        "finding": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy...",
+        "latest_utc": "2026-12-31T16:10:00+00:00",
+        "rationale": "Reported by 1 source (TechCrunch); fields: AI & Computing (ai); Energy & Climate (fusion); progress signals: faster, cheaper, new; stage: Development.",
+        "finding": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
         "links": [
           {
-            "source": "NASA News",
-            "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-            "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+            "source": "TechCrunch",
+            "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+            "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
           }
         ]
       },
       {
         "rank": 8,
-        "title": "Dramatic, Colorful Scene in Orion A",
+        "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "AI & Computing",
+          "Chips & Hardware"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-31T12:30:00+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (quantum); Chips & Hardware (memory); progress signals: release; stage: Launch; rising versus recent days: memory.",
+        "finding": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+            "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "SpaceX unveils plans to sling satellites at the Moon",
+        "score": 5.5,
+        "rating": "Emerging",
+        "stage": "Launch",
+        "fields": [
+          "Connectivity",
+          "Space"
+        ],
+        "sources": [
+          "The Register"
+        ],
+        "latest_utc": "2026-12-30T15:26:56+00:00",
+        "rationale": "Reported by 1 source (The Register); fields: Connectivity (starlink); Space (moon, orbit, satellite); progress signals: unveil; stage: Launch; rising versus recent days: orbit*.",
+        "finding": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
+        "links": [
+          {
+            "source": "The Register",
+            "title": "SpaceX unveils plans to sling satellites at the Moon",
+            "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Artemis III SLS Short Stack Rolls Out",
         "score": 5.0,
         "rating": "Emerging",
         "stage": "Launch",
@@ -496,61 +574,19 @@
         "sources": [
           "NASA News"
         ],
-        "latest_utc": "2026-12-29T15:23:02+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (esa); progress signals: release; stage: Launch; rising versus recent days: esa.",
-        "finding": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and...",
+        "latest_utc": "2026-12-31T15:38:20+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (esa, nasa, orbit); progress signals: launch; stage: Launch; rising versus recent days: orbit*.",
+        "finding": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket...",
         "links": [
           {
             "source": "NASA News",
-            "title": "Dramatic, Colorful Scene in Orion A",
-            "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "2026 NASA Engineering & Safety Center Honor Awards",
-        "score": 4.5,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Materials & Science",
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-30T20:20:27+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Materials & Science (material); Space (nasa); progress signals: advance, innovation; stage: Development.",
-        "finding": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and...",
-        "links": [
+            "title": "Artemis III SLS Short Stack Rolls Out",
+            "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+          },
           {
             "source": "NASA News",
-            "title": "2026 NASA Engineering & Safety Center Honor Awards",
-            "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
-          }
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Wired"
-        ],
-        "latest_utc": "2026-12-31T10:30:00+00:00",
-        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: record; stage: Development.",
-        "finding": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-        "links": [
-          {
-            "source": "Wired",
-            "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-            "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
+            "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+            "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
           }
         ]
       }
