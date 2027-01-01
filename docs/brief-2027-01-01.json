@@ -1,31 +1,31 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2027-01-01T14:54:46.079642+00:00",
+  "generated_utc": "2027-01-01T16:55:53.841041+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 454 items from 13 of 13 sources; 105 matched a perspective and were grouped into 98 distinct issues.",
+    "Scanned 456 items from 13 of 13 sources; 99 matched a perspective and were grouped into 92 distinct issues.",
     "Top list ratings: High 9, Elevated 1 (10 threats, 0 watch items).",
-    "Perspective mix: Social 9, Technical 4, Cultural 3.",
-    "Rising topics versus recent days: war, hack*, speech, free speech, displace*, language.",
-    "Most widely reported: \"Trump raises Canada car tariffs: Why it’s a major escalation of trade war\" (3 sources)."
+    "Perspective mix: Social 10, Technical 4, Cultural 3.",
+    "Rising topics versus recent days: war, hack*, free speech, displace*, speech, language.",
+    "Most widely reported: \"Trump escalates trade war with Canada over vehicle tariffs\" (4 sources)."
   ],
   "rising_terms": [
     "war",
     "hack*",
-    "speech",
     "free speech",
     "displace*",
+    "speech",
     "language"
   ],
   "feed_status": {
-    "BBC World": "ok (40 items)",
+    "BBC World": "ok (41 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (114 items)",
+    "DW (Germany)": "ok (115 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -35,7 +35,37 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+      "score": 9.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "DW (Germany)",
+        "The Guardian World"
+      ],
+      "latest_utc": "2027-01-01T16:36:22+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), The Guardian World); perspectives: Cultural (free speech, speech); Social (war); severity wording: war, attack, concern; rising versus recent days: free speech, speech, war.",
+      "finding": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from legal experts and members and...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "Trump revives anti-communist Cold War law",
+          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Trump escalates trade war with Canada over vehicle tariffs",
       "score": 8.5,
       "rating": "High",
       "type": "Threat",
@@ -45,12 +75,18 @@
       "sources": [
         "Al Jazeera",
         "BBC World",
+        "France 24",
         "The Guardian World"
       ],
-      "latest_utc": "2027-01-01T14:16:47+00:00",
-      "rationale": "Reported by 3 sources (Al Jazeera, BBC World, The Guardian World); perspectives: Social (war); severity wording: war, escalat, threat; rising versus recent days: war.",
-      "finding": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+      "latest_utc": "2027-01-01T15:07:29+00:00",
+      "rationale": "Reported by 4 sources (Al Jazeera, BBC World, France 24, The Guardian World); perspectives: Social (war); severity wording: war, escalat, threat; rising versus recent days: war.",
+      "finding": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
       "links": [
+        {
+          "source": "France 24",
+          "title": "Trump escalates trade war with Canada over vehicle tariffs",
+          "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+        },
         {
           "source": "Al Jazeera",
           "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
@@ -69,7 +105,31 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Social",
+        "Technical"
+      ],
+      "sources": [
+        "The Guardian World"
+      ],
+      "latest_utc": "2027-01-01T15:00:22+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (climate, war); Technical (ai, cloud); severity wording: war, crisis; rising versus recent days: war.",
+      "finding": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and the climate crisis...",
+      "links": [
+        {
+          "source": "The Guardian World",
+          "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+          "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "score": 8.0,
       "rating": "High",
@@ -93,31 +153,7 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Trump revives anti-communist Cold War law",
-      "score": 8.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Cultural",
-        "Social"
-      ],
-      "sources": [
-        "DW (Germany)"
-      ],
-      "latest_utc": "2027-01-01T06:10:00+00:00",
-      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (free speech, speech); Social (war); severity wording: attack, war, concern; rising versus recent days: free speech, speech, war.",
-      "finding": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Trump revives anti-communist Cold War law",
-          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf"
-        }
-      ]
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
       "score": 8.0,
       "rating": "High",
@@ -137,41 +173,6 @@
           "source": "The Guardian World",
           "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
           "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Family killed as Israeli strikes on Gaza continue",
-      "score": 7.5,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "BBC World",
-        "DW (Germany)",
-        "France 24"
-      ],
-      "latest_utc": "2027-01-01T12:49:00+00:00",
-      "rationale": "Reported by 3 sources (BBC World, DW (Germany), France 24); perspectives: Social (protest, strike); severity wording: kill, attack, protest.",
-      "finding": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
-      "links": [
-        {
-          "source": "DW (Germany)",
-          "title": "Family killed as Israeli strikes on Gaza continue",
-          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
-        },
-        {
-          "source": "France 24",
-          "title": "14 killed in Israeli strikes on Gaza",
-          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
-        },
-        {
-          "source": "BBC World",
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -278,30 +279,30 @@
     },
     {
       "rank": 10,
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "title": "Family killed as Israeli strikes on Gaza continue",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
       "perspectives": [
-        "Technical"
+        "Social"
       ],
       "sources": [
-        "BBC Technology",
-        "BBC World"
+        "DW (Germany)",
+        "France 24"
       ],
-      "latest_utc": "2026-12-31T01:52:39+00:00",
-      "rationale": "Reported by 2 sources (BBC Technology, BBC World); perspectives: Technical (cyber, hack); severity wording: attack; rising versus recent days: hack*.",
-      "finding": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "latest_utc": "2027-01-01T12:49:00+00:00",
+      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (protest, strike); severity wording: kill, protest.",
+      "finding": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
       "links": [
         {
-          "source": "BBC World",
-          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+          "source": "DW (Germany)",
+          "title": "Family killed as Israeli strikes on Gaza continue",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
         },
         {
-          "source": "BBC Technology",
-          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+          "source": "France 24",
+          "title": "14 killed in Israeli strikes on Gaza",
+          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
         }
       ]
     }
@@ -309,14 +310,12 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 10 advancement stories from 11 of 12 technology sources, grouped into 9 distinct developments.",
-      "Top list ratings: Notable 1, Emerging 8; stages: Development 4, Launch 4, Research 1.",
-      "Field mix: Space 5, AI & Computing 4, Energy & Climate 1, Materials & Science 1, Chips & Hardware 1, Connectivity 1.",
-      "Rising topics versus recent days: nasa."
+      "Found 6 advancement stories from 10 of 12 technology sources, grouped into 6 distinct developments.",
+      "Top list ratings: Notable 1, Emerging 5; stages: Research 2, Development 2, Launch 2.",
+      "Field mix: AI & Computing 4, Materials & Science 1, Energy & Climate 1, Chips & Hardware 1, Space 1.",
+      "No topics rising sharply versus recent days."
     ],
-    "rising_terms": [
-      "nasa"
-    ],
+    "rising_terms": [],
     "feed_status": {
       "MIT Technology Review": "FAILED - invalid XML: not well-formed (invalid token): line 262, column 245",
       "IEEE Spectrum": "ok (30 items)",
@@ -326,7 +325,7 @@
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
       "Phys.org Technology": "ok (30 items)",
-      "NASA News": "ok (10 items)",
+      "NASA News": "FAILED - HTTP 429",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
       "The Register": "ok (50 items)"
@@ -334,24 +333,24 @@
     "items": [
       {
         "rank": 1,
-        "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+        "title": "CERN may have just uncovered the hidden structure of empty space",
         "score": 6.0,
         "rating": "Notable",
-        "stage": "Development",
+        "stage": "Research",
         "fields": [
-          "Space"
+          "Materials & Science"
         ],
         "sources": [
-          "NASA News"
+          "ScienceDaily Technology"
         ],
-        "latest_utc": "2026-12-31T17:00:05+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (moon, nasa); progress signals: first, new; stage: Development; rising versus recent days: nasa.",
-        "finding": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a...",
+        "latest_utc": "2027-01-01T13:46:05+00:00",
+        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Materials & Science (physicist); progress signals: first, discover, demonstrat; stage: Research.",
+        "finding": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential...",
         "links": [
           {
-            "source": "NASA News",
-            "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-            "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+            "source": "ScienceDaily Technology",
+            "title": "CERN may have just uncovered the hidden structure of empty space",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm"
           }
         ]
       },
@@ -381,58 +380,6 @@
       },
       {
         "rank": 3,
-        "title": "2026 NASA Engineering & Safety Center Honor Awards",
-        "score": 5.5,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "Materials & Science",
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-30T20:20:27+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Materials & Science (material); Space (nasa); progress signals: advance, innovation; stage: Development; rising versus recent days: nasa.",
-        "finding": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "2026 NASA Engineering & Safety Center Honor Awards",
-            "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
-          }
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Artemis III SLS Short Stack Rolls Out",
-        "score": 5.0,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "Space"
-        ],
-        "sources": [
-          "NASA News"
-        ],
-        "latest_utc": "2026-12-31T15:38:20+00:00",
-        "rationale": "Reported by 1 source (NASA News); fields: Space (esa, nasa, orbit); progress signals: launch; stage: Launch; rising versus recent days: nasa.",
-        "finding": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket...",
-        "links": [
-          {
-            "source": "NASA News",
-            "title": "Artemis III SLS Short Stack Rolls Out",
-            "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
-          },
-          {
-            "source": "NASA News",
-            "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-            "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
-          }
-        ]
-      },
-      {
-        "rank": 5,
         "title": "Ruby 4.1.0 addresses the RAMpocalypse",
         "score": 4.5,
         "rating": "Emerging",
@@ -456,31 +403,7 @@
         ]
       },
       {
-        "rank": 6,
-        "title": "SpaceX unveils plans to sling satellites at the Moon",
-        "score": 4.5,
-        "rating": "Emerging",
-        "stage": "Launch",
-        "fields": [
-          "Connectivity",
-          "Space"
-        ],
-        "sources": [
-          "The Register"
-        ],
-        "latest_utc": "2026-12-30T15:26:56+00:00",
-        "rationale": "Reported by 1 source (The Register); fields: Connectivity (starlink); Space (moon, orbit, satellite); progress signals: unveil; stage: Launch.",
-        "finding": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
-        "links": [
-          {
-            "source": "The Register",
-            "title": "SpaceX unveils plans to sling satellites at the Moon",
-            "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627"
-          }
-        ]
-      },
-      {
-        "rank": 7,
+        "rank": 4,
         "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
         "score": 4.0,
         "rating": "Emerging",
@@ -503,7 +426,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 5,
         "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
         "score": 4.0,
         "rating": "Emerging",
@@ -526,7 +449,7 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 6,
         "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
         "score": 4.0,
         "rating": "Emerging",
