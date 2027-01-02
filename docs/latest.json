@@ -1,31 +1,28 @@
 {
   "version": "2.1.0",
-  "generated_utc": "2027-01-01T16:55:53.841041+00:00",
+  "generated_utc": "2027-01-02T13:37:18.792085+00:00",
   "method": "Scores (0-10) combine perspective breadth, severity wording, cross-source corroboration and momentum. They measure attention and concern in public reporting - not probability, not a forecast. Read the sources before acting.",
   "summary": [
-    "Scanned 456 items from 13 of 13 sources; 99 matched a perspective and were grouped into 92 distinct issues.",
-    "Top list ratings: High 9, Elevated 1 (10 threats, 0 watch items).",
-    "Perspective mix: Social 10, Technical 4, Cultural 3.",
-    "Rising topics versus recent days: war, hack*, free speech, displace*, speech, language.",
-    "Most widely reported: \"Trump escalates trade war with Canada over vehicle tariffs\" (4 sources)."
+    "Scanned 450 items from 13 of 13 sources; 105 matched a perspective and were grouped into 95 distinct issues.",
+    "Top list ratings: High 8, Elevated 2 (10 threats, 0 watch items).",
+    "Perspective mix: Social 10, Cultural 6, Technical 3.",
+    "Rising topics versus recent days: strike, war, free speech.",
+    "Most widely reported: \"Iran: US and Israel escalate war with major new strikes\" (4 sources)."
   ],
   "rising_terms": [
+    "strike",
     "war",
-    "hack*",
-    "free speech",
-    "displace*",
-    "speech",
-    "language"
+    "free speech"
   ],
   "feed_status": {
-    "BBC World": "ok (41 items)",
+    "BBC World": "ok (42 items)",
     "BBC Technology": "ok (21 items)",
     "The Guardian World": "ok (45 items)",
     "NPR World": "ok (10 items)",
     "Fox News World": "ok (25 items)",
     "WSJ World": "ok (20 items)",
     "Al Jazeera": "ok (25 items)",
-    "DW (Germany)": "ok (115 items)",
+    "DW (Germany)": "ok (108 items)",
     "France 24": "ok (24 items)",
     "UN News": "ok (30 items)",
     "Ars Technica": "ok (20 items)",
@@ -35,8 +32,8 @@
   "issues": [
     {
       "rank": 1,
-      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
-      "score": 9.0,
+      "title": "Iran: US and Israel escalate war with major new strikes",
+      "score": 10.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
@@ -44,92 +41,132 @@
         "Social"
       ],
       "sources": [
+        "Al Jazeera",
         "DW (Germany)",
-        "The Guardian World"
+        "France 24",
+        "NPR World"
       ],
-      "latest_utc": "2027-01-01T16:36:22+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), The Guardian World); perspectives: Cultural (free speech, speech); Social (war); severity wording: war, attack, concern; rising versus recent days: free speech, speech, war.",
-      "finding": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from legal experts and members and...",
+      "latest_utc": "2027-01-02T12:57:10+00:00",
+      "rationale": "Reported by 4 sources (Al Jazeera, DW (Germany), France 24, NPR World); perspectives: Cultural (media); Social (conflict, strike, war); severity wording: kill, attack, war, escalat; rising versus recent days: strike, war.",
+      "finding": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has...",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction"
+          "source": "France 24",
+          "title": "Iran: US and Israel escalate war with major new strikes",
+          "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes"
         },
         {
           "source": "DW (Germany)",
-          "title": "Trump revives anti-communist Cold War law",
-          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf"
+          "title": "Iran retaliates after US, Israel launch new strikes",
+          "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source": "France 24",
+          "title": "Iran war reignited with new strikes from US and Israel",
+          "url": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "As US, Israel resume strikes on Iran, what happens next?",
+          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+          "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+        },
+        {
+          "source": "France 24",
+          "title": "US and Israel launch new strikes on Iran as Tehran fires back",
+          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back"
+        },
+        {
+          "source": "NPR World",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "source": "DW (Germany)",
+          "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+          "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Trump escalates trade war with Canada over vehicle tariffs",
-      "score": 8.5,
+      "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
+      "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
+        "Cultural",
         "Social"
       ],
       "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "France 24",
         "The Guardian World"
       ],
-      "latest_utc": "2027-01-01T15:07:29+00:00",
-      "rationale": "Reported by 4 sources (Al Jazeera, BBC World, France 24, The Guardian World); perspectives: Social (war); severity wording: war, escalat, threat; rising versus recent days: war.",
-      "finding": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
+      "latest_utc": "2027-01-02T13:16:00+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media, social media); Social (strike, war); severity wording: dead, attack, war; rising versus recent days: strike, war.",
+      "finding": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer...",
       "links": [
         {
-          "source": "France 24",
-          "title": "Trump escalates trade war with Canada over vehicle tariffs",
-          "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
-        },
-        {
-          "source": "BBC World",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "source": "The Guardian World",
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+          "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+      "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
       "perspectives": [
+        "Cultural",
+        "Social"
+      ],
+      "sources": [
+        "Fox News World"
+      ],
+      "latest_utc": "2027-01-02T04:16:13+00:00",
+      "rationale": "Reported by 1 source (Fox News World); perspectives: Cultural (media); Social (strike); severity wording: kill; rising versus recent days: strike.",
+      "finding": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+      "links": [
+        {
+          "source": "Fox News World",
+          "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+          "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "score": 8.0,
+      "rating": "High",
+      "type": "Threat",
+      "perspectives": [
+        "Cultural",
         "Social",
         "Technical"
       ],
       "sources": [
         "The Guardian World"
       ],
-      "latest_utc": "2027-01-01T15:00:22+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Social (climate, war); Technical (ai, cloud); severity wording: war, crisis; rising versus recent days: war.",
-      "finding": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and the climate crisis...",
+      "latest_utc": "2027-01-02T03:52:06+00:00",
+      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (language); Social (conflict, strike, war); Technical (infrastructure); severity wording: attack, war, escalat, concern; rising versus recent days: strike, war.",
+      "finding": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as...",
       "links": [
         {
           "source": "The Guardian World",
-          "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-          "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices"
+          "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb"
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "score": 8.0,
       "rating": "High",
@@ -153,8 +190,8 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "rank": 6,
+      "title": "Trump revives anti-communist Cold War law",
       "score": 8.0,
       "rating": "High",
       "type": "Threat",
@@ -163,45 +200,16 @@
         "Social"
       ],
       "sources": [
-        "The Guardian World"
+        "DW (Germany)"
       ],
-      "latest_utc": "2026-12-31T11:43:09+00:00",
-      "rationale": "Reported by 1 source (The Guardian World); perspectives: Cultural (media); Social (conflict, war); severity wording: attack, war; rising versus recent days: war.",
-      "finding": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to...",
+      "latest_utc": "2027-01-01T06:10:00+00:00",
+      "rationale": "Reported by 1 source (DW (Germany)); perspectives: Cultural (free speech, speech); Social (war); severity wording: attack, war, concern; rising versus recent days: free speech, war.",
+      "finding": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
       "links": [
         {
-          "source": "The Guardian World",
-          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-      "score": 7.5,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social"
-      ],
-      "sources": [
-        "France 24",
-        "NPR World"
-      ],
-      "latest_utc": "2026-12-31T21:51:20+00:00",
-      "rationale": "Reported by 2 sources (France 24, NPR World); perspectives: Social (ceasefire, strike, war); severity wording: deadly, war; rising versus recent days: war.",
-      "finding": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv.",
-      "links": [
-        {
-          "source": "France 24",
-          "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
-        },
-        {
-          "source": "NPR World",
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+          "source": "DW (Germany)",
+          "title": "Trump revives anti-communist Cold War law",
+          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf"
         }
       ]
     },
@@ -255,31 +263,7 @@
     },
     {
       "rank": 9,
-      "title": "Gaza farmers slowly return to damaged fields",
-      "score": 7.0,
-      "rating": "High",
-      "type": "Threat",
-      "perspectives": [
-        "Social",
-        "Technical"
-      ],
-      "sources": [
-        "UN News"
-      ],
-      "latest_utc": "2026-12-31T12:00:00+00:00",
-      "rationale": "Reported by 1 source (UN News); perspectives: Social (war); Technical (infrastructure); severity wording: war; rising versus recent days: war.",
-      "finding": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
-      "links": [
-        {
-          "source": "UN News",
-          "title": "Gaza farmers slowly return to damaged fields",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169094"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Family killed as Israeli strikes on Gaza continue",
+      "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
       "score": 6.5,
       "rating": "Elevated",
       "type": "Threat",
@@ -287,22 +271,49 @@
         "Social"
       ],
       "sources": [
-        "DW (Germany)",
         "France 24"
       ],
-      "latest_utc": "2027-01-01T12:49:00+00:00",
-      "rationale": "Reported by 2 sources (DW (Germany), France 24); perspectives: Social (protest, strike); severity wording: kill, protest.",
-      "finding": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
+      "latest_utc": "2027-01-02T12:34:56+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike); severity wording: kill; rising versus recent days: strike.",
+      "finding": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of 97 killed and 389 injured, adding that the casualties included women and children.",
       "links": [
         {
-          "source": "DW (Germany)",
-          "title": "Family killed as Israeli strikes on Gaza continue",
-          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf"
+          "source": "France 24",
+          "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+          "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds"
         },
         {
           "source": "France 24",
-          "title": "14 killed in Israeli strikes on Gaza",
-          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
+          "title": "🔴 Live: 97 people killed, 389 wounded in US and Israeli strikes, Iran’s health ministry says",
+          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+      "score": 6.5,
+      "rating": "Elevated",
+      "type": "Threat",
+      "perspectives": [
+        "Social"
+      ],
+      "sources": [
+        "France 24"
+      ],
+      "latest_utc": "2027-01-02T12:32:21+00:00",
+      "rationale": "Reported by 1 source (France 24); perspectives: Social (strike); severity wording: kill; rising versus recent days: strike.",
+      "finding": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
+      "links": [
+        {
+          "source": "France 24",
+          "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+          "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday"
+        },
+        {
+          "source": "France 24",
+          "title": "Live: Nearly 100 people killed and 389 wounded in US-Israeli strikes, Iran says",
+          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
         }
       ]
     }
@@ -310,9 +321,9 @@
   "advancements": {
     "method": "Scores (0-10) combine the technology field, progress wording (breakthrough, unveils, first, approved...), cross-source corroboration and momentum. They show how strongly a development is being reported - not its proven impact or commercial success.",
     "summary": [
-      "Found 6 advancement stories from 10 of 12 technology sources, grouped into 6 distinct developments.",
-      "Top list ratings: Notable 1, Emerging 5; stages: Research 2, Development 2, Launch 2.",
-      "Field mix: AI & Computing 4, Materials & Science 1, Energy & Climate 1, Chips & Hardware 1, Space 1.",
+      "Found 6 advancement stories from 11 of 12 technology sources, grouped into 6 distinct developments.",
+      "Top list ratings: Notable 2, Emerging 4; stages: Development 3, Launch 2, Research 1.",
+      "Field mix: AI & Computing 3, Space 2, Materials & Science 1, Energy & Climate 1.",
       "No topics rising sharply versus recent days."
     ],
     "rising_terms": [],
@@ -325,7 +336,7 @@
       "New Scientist Technology": "ok (10 items)",
       "ScienceDaily Technology": "ok (60 items)",
       "Phys.org Technology": "ok (30 items)",
-      "NASA News": "FAILED - HTTP 429",
+      "NASA News": "ok (10 items)",
       "BBC Technology": "ok (21 items)",
       "Ars Technica": "ok (20 items)",
       "The Register": "ok (50 items)"
@@ -333,6 +344,29 @@
     "items": [
       {
         "rank": 1,
+        "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+        "score": 6.0,
+        "rating": "Notable",
+        "stage": "Development",
+        "fields": [
+          "AI & Computing"
+        ],
+        "sources": [
+          "IEEE Spectrum"
+        ],
+        "latest_utc": "2027-01-02T13:00:02+00:00",
+        "rationale": "Reported by 1 source (IEEE Spectrum); fields: AI & Computing (software); progress signals: invent, develop, new; stage: Development.",
+        "finding": "The week of his 96th birthday he fell in the unfamiliar hallway of his new wife’s home. From his sunlit bed, he told me about the Able Mouse he was developing for arthritic hands, how it could register a single pixel, how slowly the patent process went. He explained how his new software responded to the user’s...",
+        "links": [
+          {
+            "source": "IEEE Spectrum",
+            "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+            "url": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "title": "CERN may have just uncovered the hidden structure of empty space",
         "score": 6.0,
         "rating": "Notable",
@@ -355,7 +389,7 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "title": "The next wave of fusion power startups promises to do it cheaper and faster",
         "score": 5.5,
         "rating": "Emerging",
@@ -379,31 +413,30 @@
         ]
       },
       {
-        "rank": 3,
-        "title": "Ruby 4.1.0 addresses the RAMpocalypse",
-        "score": 4.5,
+        "rank": 4,
+        "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+        "score": 5.0,
         "rating": "Emerging",
-        "stage": "Launch",
+        "stage": "Development",
         "fields": [
-          "AI & Computing",
-          "Chips & Hardware"
+          "Space"
         ],
         "sources": [
-          "The Register"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-31T12:30:00+00:00",
-        "rationale": "Reported by 1 source (The Register); fields: AI & Computing (quantum); Chips & Hardware (memory); progress signals: release; stage: Launch.",
-        "finding": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support",
+        "latest_utc": "2026-12-31T17:00:05+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (moon, nasa); progress signals: first, new; stage: Development.",
+        "finding": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a...",
         "links": [
           {
-            "source": "The Register",
-            "title": "Ruby 4.1.0 addresses the RAMpocalypse",
-            "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658"
+            "source": "NASA News",
+            "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+            "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
           }
         ]
       },
       {
-        "rank": 4,
+        "rank": 5,
         "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
         "score": 4.0,
         "rating": "Emerging",
@@ -426,48 +459,25 @@
         ]
       },
       {
-        "rank": 5,
-        "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-        "score": 4.0,
-        "rating": "Emerging",
-        "stage": "Development",
-        "fields": [
-          "AI & Computing"
-        ],
-        "sources": [
-          "Wired"
-        ],
-        "latest_utc": "2026-12-31T10:30:00+00:00",
-        "rationale": "Reported by 1 source (Wired); fields: AI & Computing (ai); progress signals: record; stage: Development.",
-        "finding": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
-        "links": [
-          {
-            "source": "Wired",
-            "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-            "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
-          }
-        ]
-      },
-      {
         "rank": 6,
-        "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+        "title": "Artemis III SLS Short Stack Rolls Out",
         "score": 4.0,
         "rating": "Emerging",
-        "stage": "Research",
+        "stage": "Launch",
         "fields": [
           "Space"
         ],
         "sources": [
-          "ScienceDaily Technology"
+          "NASA News"
         ],
-        "latest_utc": "2026-12-31T07:19:32+00:00",
-        "rationale": "Reported by 1 source (ScienceDaily Technology); fields: Space (telescope); progress signals: discover; stage: Research.",
-        "finding": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that sweep away obscuring gas and dust, revealing stars that would otherwise be hidden from view.",
+        "latest_utc": "2026-12-31T15:38:20+00:00",
+        "rationale": "Reported by 1 source (NASA News); fields: Space (nasa, rocket); progress signals: launch; stage: Launch.",
+        "finding": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket...",
         "links": [
           {
-            "source": "ScienceDaily Technology",
-            "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm"
+            "source": "NASA News",
+            "title": "Artemis III SLS Short Stack Rolls Out",
+            "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
           }
         ]
       }
